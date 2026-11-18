@@ -1,0 +1,10 @@
+{
+    "pages": {
+        "general": {
+            "back": "Back",
+            "help_guide": "Documentation",
+            "home": "Home",
+            "search_pages_settings": "Search pages & settings"
+        }
+    }
+}

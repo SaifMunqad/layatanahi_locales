@@ -1,0 +1,20 @@
+{
+    "pages": {
+        "navigation": {
+            "businesses": "کسب‌و‌کارها",
+            "business": "کسب‌و‌کار",
+            "branch": "شعبه",
+            "business_management": "مدیریت کسب‌و‌کار",
+            "business_settings": "تنظیمات کسب‌و‌کار",
+            "restricted_access": "دسترسی محدود شده",
+            "toggle_business_menu": "تغییر وضعیت منوی کسب‌و‌کار",
+            "business_logo": "لوگوی کسب‌و‌کار",
+            "quick_pages": "صفحات",
+            "customize_pages": "سفارشی‌سازی صفحات",
+            "max_pages_hint": "می‌توانید حداکثر :count صفحه را در منو ثابت کنید.",
+            "reset_default": "بازگشت به پیش‌فرض",
+            "pages_error": "نتوانستیم صفحات شما را بارگذاری کنیم.",
+            "retry": "تلاش مجدد"
+        }
+    }
+}

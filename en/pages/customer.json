@@ -1,0 +1,789 @@
+{
+    "pages": {
+        "auth": {
+            "rate_limit": "Too many attempts. Please try again in 10 minutes.",
+            "fields": {
+                "confirm_password": "Confirm Password",
+                "email": "Email",
+                "password": "Password"
+            },
+            "forgot_password": {
+                "back_to_login": "Back to login",
+                "email_help": "Enter the email address for your account.",
+                "instructions": "Forgot your password? Enter your email address and we will send you a reset link.",
+                "send_link": "Email Password Reset Link",
+                "title": "Forgot Password?"
+            },
+            "join_us_today": "Join us today",
+            "layout": {
+                "back_to_home": "Back to home"
+            },
+            "login": {
+                "account_deactivated": "Your account has been deactivated. Please contact support for assistance.",
+                "email_help": "Enter the email address associated with your account.",
+                "google": "Google",
+                "facebook": "Facebook",
+                "passkey": "Continue with Passkey",
+                "passkey_invalid": "The provided passkey is not recognized or is invalid.",
+                "invalid_credentials": "Invalid credentials!",
+                "not_member": "Not a member yet?",
+                "password_help": "Enter your password to continue.",
+                "processing": "Signing in...",
+                "submit": "Sign In",
+                "success": "You are employee",
+                "title": "Login",
+                "welcome_back": "Welcome back! Please sign in to continue.",
+                "wrong_credentials": "The provided credentials are incorrect.",
+                "go_to_login_page": "Go to login page"
+            },
+            "logout": "Logout",
+            "or": "Or",
+            "register": {
+                "already_registered": "Already have an account?",
+                "email_help": "Enter a valid email address.",
+                "first_name_help": "Enter your first name.",
+                "last_name_help": "Enter your last name.",
+                "name_help": "Use your real name as it appears on official documents.",
+                "password_confirmation_help": "Re-enter your password to confirm it.",
+                "password_help": "Use a strong password with at least 8 characters.",
+                "processing": "Creating account...",
+                "submit": "Register",
+                "title": "Register",
+                "welcome": "Create your account to get started."
+            },
+            "remember_me": "Remember me",
+            "reset_password": {
+                "email_help": "Please enter your account email.",
+                "password_help": "Use at least 8 characters with one uppercase letter and one number.",
+                "processing": "Resetting...",
+                "submit": "Reset Password",
+                "subtitle": "Set a new password for your account.",
+                "title": "Reset Password"
+            },
+            "success": "You are employee",
+            "verify_email": {
+                "instructions": "Please verify your email address by clicking on the link we just emailed to you. If you didn't receive the email, we will gladly send you another.",
+                "logout_button": "Log Out",
+                "resend_button": "Resend Verification Email",
+                "title": "Verify Email",
+                "verification_link_sent": "A new verification link has been sent to the email address you provided during registration."
+            },
+            "2fa_challenge": {
+                "title": "Two-Factor Verification",
+                "select_method": "Select Method",
+                "email_desc": "Please enter the 6-digit verification code sent to your email address.",
+                "app_desc": "Please enter the 6-digit verification code from your authenticator app.",
+                "recovery_desc": "Please enter one of your emergency recovery codes.",
+                "code_label": "Verification Code",
+                "recovery_code_label": "Recovery Code",
+                "trust_device": "Trust this device for 30 days",
+                "use_auth_code": "Use an authentication code",
+                "use_recovery_code": "Use a recovery code"
+            }
+        },
+        "customer": {
+            "payment_modal": {
+                "title": "Complete your payment",
+                "loading": "Loading the secure payment page…",
+                "secure_note": "Payments are processed securely by HesabPay.",
+                "open_new_tab": "Open in a new tab",
+                "done": "Done"
+            },
+            "company_join": {
+                "already_employee": "You are already registered as an employee and cannot create a new business join request.",
+                "already_employee_store": "You are already an employee in another business branch and cannot submit this request.",
+                "success_message": "Your business join request has been submitted and is waiting for support review. Please log in again later to check its status.",
+                "error_message": "Something went wrong while submitting your request. Please try again or contact support.",
+                "no_employee_manager": "No employee exists to assign as a temporary branch manager.",
+                "admin_dept_not_configured": "Administration department is not configured.",
+                "section_updated_success": "Section updated successfully.",
+                "business_not_found": "Business not found for this request.",
+                "branch_not_found": "Branch not found for this request.",
+                "branch_username_taken": "The branch username is already taken.",
+                "business_translation_lang_required": "Business translation language is required.",
+                "business_translation_not_found": "Business translation not found.",
+                "branch_translation_lang_required": "Branch translation language is required.",
+                "branch_translation_not_found": "Branch translation not found.",
+                "join_as_supplier": "Business and main branches are the same",
+                "join_as_supplier_desc": "Check this if your business and main branch details are the same. We will automatically create the main branch using your business details so you don't have to fill them.",
+                "phone_number": "Phone Number",
+                "completed": "Completed",
+                "step": "Step",
+                "steps": {
+                    "business_details": "Business Details",
+                    "business_details_desc": "Enter your business profile and information",
+                    "business_translations": "Business Translations",
+                    "business_translations_desc": "Add translations for different languages",
+                    "branch_details": "Branch Details",
+                    "branch_details_desc": "Configure your main branch details",
+                    "branch_translations": "Branch Translations",
+                    "branch_translations_desc": "Add translations for your main branch",
+                    "review_submit": "Review & Submit",
+                    "review_submit_desc": "Accept terms and submit your application"
+                }
+            },
+            "about": "About Us",
+            "contact": "Contact Us",
+            "profile_updated": "Profile updated successfully.",
+            "2fa_challenge": {
+                "title": "Two-Factor Verification",
+                "select_method": "Select Method",
+                "email_desc": "Please enter the 6-digit verification code sent to your email address.",
+                "app_desc": "Please enter the 6-digit verification code from your authenticator app.",
+                "recovery_desc": "Please enter one of your emergency recovery codes.",
+                "code_label": "Verification Code",
+                "recovery_code_label": "Recovery Code",
+                "trust_device": "Trust this device for 30 days",
+                "use_auth_code": "Use an authentication code",
+                "use_recovery_code": "Use a recovery code"
+            },
+            "security": {
+                "two_factor_auth": "Two-Factor Authentication",
+                "security_settings": "Security Settings",
+                "change_password": "Change Password",
+                "password_tip": "Update your password regularly to keep your account secure",
+                "open_password_dialog": "Open password change dialog",
+                "unsecured": "Unsecured",
+                "two_factor_tip": "Add an extra layer of security to your account",
+                "current_method": "Currently secured via: :type",
+                "not_configured_any": "Not configured yet",
+                "account_unsecured_warning": "Your account is currently less secure. We highly recommend enabling two-factor authentication.",
+                "manage_2fa": "Manage 2FA",
+                "enable_2fa": "Enable 2FA",
+                "enable_2fa_aria": "Enable two-factor authentication",
+                "configured": "Configured",
+                "not_configured": "Not Configured",
+                "passkeys": "Passkeys",
+                "passkeys_tip": "Passkeys are a safer and easier alternative to passwords.",
+                "added_on": "Added on",
+                "last_used": "Last used",
+                "add_new_passkey": "Add New Passkey",
+                "recommended": "Recommended",
+                "passkeys_description": "Passkeys allow you to sign in securely without needing a password, using your device's biometrics or screen lock.",
+                "passkeys_count": "You have :count passkey(s) configured.",
+                "manage_passkeys": "Manage Passkeys",
+                "add_passkey": "Add Passkey",
+                "passkey_auth": "Passkey Authentication",
+                "passkey_setup_title": "Secure your account with a Passkey",
+                "passkey_setup_desc": "Use your fingerprint, face, or screen lock to sign in to your account.",
+                "passkey_name": "Passkey Name",
+                "passkey_name_placeholder": "e.g. My Phone, Macbook",
+                "passkey_failed": "Failed to register passkey. Please try again.",
+                "passkey_invalid_domain": "Passkeys require a secure website. For local development, open this page using http://localhost instead of an IP address.",
+                "passkey_deleted_title": "Passkey deleted from your account!",
+                "passkey_deleted_note": "Note: To completely clear this passkey from your device's login prompts, please remove it from your device settings (e.g., iCloud Keychain, Google Password Manager, or Windows Hello).",
+                "connected_accounts": "Connected Accounts",
+                "google": "Google",
+                "facebook": "Facebook",
+                "connected": "Connected",
+                "connect": "Connect",
+                "google_connect_aria": "Connect with Google",
+                "facebook_connect_aria": "Connect with Facebook",
+                "coming_soon": "Coming Soon",
+                "update_password_tooltip": "Update your account password",
+                "current_password": "Current Password",
+                "current_password_title": "Enter your current password",
+                "new_password": "New Password",
+                "new_password_title": "8-20 characters, one uppercase letter, one number",
+                "confirm_new_password": "Confirm New Password",
+                "confirm_new_password_title": "Re-enter your new password",
+                "updating": "Updating...",
+                "update_password": "Update Password",
+                "account_already_registered": "Account already registered",
+                "account_already_registered_tip": "The Google account :email is already linked to another account.",
+                "login_with_this_account": "Login with this account",
+                "login_with_another_account": "Login with another account",
+                "choose_2fa_method": "Choose how you want to receive your authentication codes:",
+                "email_auth": "Email Authentication",
+                "email_auth_desc": "Receive a 6-digit code via your registered email address.",
+                "phone_auth": "Phone SMS Authentication",
+                "phone_auth_desc": "Receive a 6-digit code via SMS to your registered phone number.",
+                "app_auth": "Authenticator App",
+                "app_auth_desc": "Use an app like Google Authenticator or Authy to generate codes.",
+                "generating_secret": "Generating Secret...",
+                "manual_entry_or_scan": "Scan the QR code above or manually enter the key into your authenticator app.",
+                "code_will_be_sent": "A 6-digit verification code will be sent to :email.",
+                "verify_email": "Verify Email",
+                "enter_6_digit_code": "Please enter the 6-digit code sent to your email.",
+                "code_sent_to_email": "We've sent a code to :email.",
+                "less_secure": "Less Secure",
+                "most_secure": "Most Secure",
+                "confirm_email_code": "We've sent a 6-digit code to :email. Please enter it below to confirm.",
+                "confirm_app_code": "Enter the 6-digit code from your authenticator app to confirm.",
+                "scan_with_app": "Scan with your Authenticator App",
+                "setup_key": "Setup Key (Manual Code)",
+                "key_copied": "Setup key copied to clipboard.",
+                "manual_entry_tip": "If you cannot scan the QR code, you can manually enter this key into your app.",
+                "auth_code": "Authentication Code",
+                "2fa_is_enabled": "Two-Factor Authentication is Enabled",
+                "2fa_enabled_desc": "Your account is secured with :type authentication.",
+                "disable_2fa": "Disable Two-Factor Authentication",
+                "disable_2fa_confirm": "Are you sure you want to disable 2FA? This will make your account less secure.",
+                "email": "Email",
+                "phone": "Phone",
+                "app": "Authenticator App",
+                "layatanahi_app_auth": "Layatanahi Mobile App",
+                "layatanahi_app_auth_desc": "Use the Layatanahi app on your mobile device to secure your account.",
+                "recovery_codes": "Recovery Codes",
+                "recovery_codes_desc": "Store these emergency recovery codes in a secure place. They can be used to access your account if you lose your authentication device.",
+                "login_devices": "Login Devices",
+                "login_devices_tip": "Manage your active sessions on different devices and browsers.",
+                "current_session": "Current Session",
+                "other_session": "Other Session",
+                "close_session": "Close Session",
+                "confirm_close_session": "Are you sure you want to close this session?",
+                "session_restriction_tip": "For security reasons, you can only close other sessions after 2 days of activity on this device.",
+                "last_active": "Last active",
+                "no_sessions_found": "No active sessions found.",
+                "unknown_location": "Unknown Location"
+            },
+            "discover": {
+                "branch": {
+                    "list": {
+                        "page_title": "Branches",
+                        "resource_name": "Branches"
+                    },
+                    "view": {
+                        "browse_branches": "Browse Branches",
+                        "columns": {
+                            "amount": "Amount",
+                            "category": "Category",
+                            "customer": "Customer",
+                            "date": "Date",
+                            "invoice_number": "Invoice Number",
+                            "ref": "Ref",
+                            "source": "Source",
+                            "status": "Status",
+                            "total": "Total",
+                            "type": "Type"
+                        },
+                        "fields": {
+                            "address": "Address",
+                            "branch_code": "Branch Code",
+                            "city": "City",
+                            "email": "Email",
+                            "phone": "Phone",
+                            "website": "Website"
+                        },
+                        "incoming_payments": "Incoming Payments",
+                        "no_incoming_transactions": "No incoming transactions found",
+                        "no_outgoing_transactions": "No outgoing transactions found",
+                        "no_purchases": "No purchases found",
+                        "no_sales": "No sales found",
+                        "not_found_message": "Sorry, this branch is not available right now.",
+                        "not_found_title": "Branch not found",
+                        "outgoing_payments": "Outgoing Payments",
+                        "tabs": {
+                            "intro": "Intro",
+                            "purchases": "Purchases",
+                            "sales": "Sales",
+                            "transactions": "Transactions"
+                        },
+                        "profile": {
+                            "parent_business": {
+                                "provided_by": "Provided by",
+                                "view_profile": "View business profile"
+                            },
+                            "actions": {
+                                "call": "Call",
+                                "whatsapp": "WhatsApp",
+                                "email": "Email",
+                                "website": "Website"
+                            }
+                        }
+                    }
+                },
+                "brand": {
+                    "list": {
+                        "country": "Country",
+                        "loading_more": "Loading more brands...",
+                        "page_title": "Brands",
+                        "page_description": "Explore brands and discover products from trusted sellers.",
+                        "view_products": "View Products",
+                        "website": "Website"
+                    }
+                },
+                "business": {
+                    "list": {
+                        "employee": "Employee",
+                        "loading_more": "Loading more businesses...",
+                        "page_title": "Businesses",
+                        "page_description": "Discover businesses, their branches, and products available from local sellers.",
+                        "your_business": "Your business",
+                        "verified": "Verified business",
+                        "branches": "Branches",
+                        "loading_branches": "Loading branches...",
+                        "branches_error": "Couldn't load branches.",
+                        "retry": "Retry",
+                        "no_branches": "No branches listed.",
+                        "view_all_branches": "View all branches",
+                        "no_businesses": "No businesses found."
+                    },
+                    "view": {
+                        "contact": {
+                            "city": "City",
+                            "district": "District",
+                            "email_address": "Email Address",
+                            "home": "Home",
+                            "live_contact": "Live Contact",
+                            "location": "Location",
+                            "phone_number": "Phone Number",
+                            "physical_address": "Physical Address",
+                            "province": "Province",
+                            "website": "Website"
+                        },
+                        "fields": {
+                            "about_us": "About Us",
+                            "business_full_name": "Business Full Name",
+                            "business_name": "Business Name",
+                            "mission": "Mission",
+                            "start_date": "Start Date"
+                        },
+                        "mission_text": "Our mission is to deliver exceptional [products/services] that add real value to our customers' lives. We aim to grow with integrity, embrace innovation, and maintain a strong commitment to quality and customer satisfaction. By putting our customers first, we strive to build trust, create impact, and contribute positively to the community.",
+                        "no_products": "No products available.",
+                        "tabs": {
+                            "branches": "Branches",
+                            "contact": "Contact",
+                            "intro": "Intro"
+                        },
+                        "unnamed_branch": "Unnamed Branch",
+                        "profile": {
+                            "actions": {
+                                "call": "Call",
+                                "whatsapp": "WhatsApp",
+                                "email": "Email",
+                                "website": "Website",
+                                "view_branch": "View branch",
+                                "view_all_products": "View all products"
+                            },
+                            "headings": {
+                                "about": "About",
+                                "contact": "Contact",
+                                "branches": "Branches",
+                                "quick_actions": "Get in touch"
+                            },
+                            "status": {
+                                "verified": "Verified business",
+                                "unverified": "Unverified",
+                                "member_since": "Member since :date",
+                                "branches_count": ":count branches",
+                                "no_branches": "No branches listed yet.",
+                                "no_description": "This business has not added a description yet."
+                            }
+                        }
+                    }
+                },
+                "fallbacks": {
+                    "branch": "Branch",
+                    "no_address": "No address available"
+                },
+                "category": {
+                    "list": {
+                        "page_title": "Categories",
+                        "page_description": "Browse product categories and find products from businesses and sellers."
+                    }
+                },
+                "page_title": "Discover",
+                "product": {
+                    "filters": {
+                        "title": "Filters",
+                        "search": "Search",
+                        "price": "Price",
+                        "sort": "Sort by",
+                        "apply": "Apply filters",
+                        "applying": "Applying...",
+                        "clear": "Clear filters",
+                        "in_stock_only": "In stock only",
+                        "relevance": "Relevance",
+                        "newest": "Newest",
+                        "price_low_high": "Price: Low to High",
+                        "price_high_low": "Price: High to Low",
+                        "results_count": ":count products found"
+                    },
+                    "brand": {
+                        "products_count": ":count products from this brand",
+                        "view_website": "Visit website",
+                        "remove": "Remove brand filter"
+                    },
+                    "list": {
+                        "loading_more": "Loading more products...",
+                        "no_filtered_products": "No products matched your filters. Here are some other products you may like.",
+                        "similar_items": "Similar items",
+                        "page_title": "Products",
+                        "page_description": "Discover products from local businesses and compare options from trusted sellers.",
+                        "search_placeholder": "Search products by name, sku, barcode, code..."
+                    },
+                    "variant": {
+                        "page_description": "Explore details, attributes, reviews, and sellers for {product}{brand}{model}.",
+                        "unavailable": "This product is not currently available from any business, branch, or vendor.",
+                        "model": "Model",
+                        "sku": "SKU",
+                        "brand": "Brand",
+                        "description": "Description",
+                        "other_variants": "Other variants of this product",
+                        "sellers": "Available Sellers",
+                        "view_product": "View product"
+                    },
+                    "view": {
+                        "go_to_products": "Go to Products",
+                        "not_found_message": "Sorry, the page you are looking for is not available right now. or might be deleted.",
+                        "not_found_title": "Product not found",
+                        "reviews": {
+                            "add_review": "Add Review",
+                            "ai_generated_summary": "AI-generated summary",
+                            "empty_message": "Get started by creating a new review.",
+                            "empty_title": "No Reviews",
+                            "loading_more": "Loading more reviews...",
+                            "missing_variant": "Product variant id is missing. Please reload the page and try again.",
+                            "privacy_link": "privacy policy",
+                            "privacy_note": "Your privacy will be changed after review. Read our",
+                            "scroll_for_more": "Scroll for more",
+                            "subtitle": "Read reviews to learn more about this product.",
+                            "title": "Reviews",
+                            "view_more": "View more",
+                            "write_label": "Write your review",
+                            "write_placeholder": "Write your review here..."
+                        }
+                    }
+                },
+                "purchase": {
+                    "cart": {
+                        "afn_summary": "AFN cart summary",
+                        "items": "items",
+                        "line_total": "Line total",
+                        "order_this_product": "Order this product",
+                        "quantity": "Quantity",
+                        "remove_confirm": {
+                            "confirm_button": "Yes, remove",
+                            "message": "This product will be removed from your cart.",
+                            "title": "Remove this item?"
+                        },
+                        "remove_item": "Remove from cart",
+                        "review_checkout": "Review checkout",
+                        "unavailable_items": "Some items are unavailable and were not loaded:",
+                        "unit_price": "Unit price",
+                        "view_product": "View product"
+                    },
+                    "checkout": {
+                        "afn_only_note": "All selected products are paid in AFN after conversion.",
+                        "back_to_cart": "Back to cart",
+                        "clear_all": "Clear all",
+                        "confirm_modal": {
+                            "confirm_button": "Yes, place all orders",
+                            "message": "Review all invoice details below before placing your orders.",
+                            "title": "Confirm Checkout"
+                        },
+                        "created_many_orders": "This checkout created :count orders (grouped by business).",
+                        "created_one_order": "This checkout created one order.",
+                        "currency": "Currency",
+                        "delivery": "Delivery",
+                        "delivery_address": "Delivery Address",
+                        "delivery_method": "Delivery Method",
+                        "errors": {
+                            "checkout_failed": "Checkout failed. Please review your data.",
+                            "invalid_currency": "Selected currency is invalid.",
+                            "only_hesabpay_available": "Only HesabPay is available for orders.",
+                            "payment_method_not_configured": "HesabPay payment method is not configured.",
+                            "product_not_available": "Product is not available for purchase.",
+                            "product_not_found": "Product not found.",
+                            "select_at_least_one_product": "Please select at least one product for checkout.",
+                            "select_delivery_address": "Please select a delivery address.",
+                            "shipment_info_required": "Shipment info is required for delivery orders."
+                        },
+                        "exchange_rate": "Exchange rate",
+                        "excluded": "Excluded",
+                        "included": "Included",
+                        "invoice_summary": {
+                            "order_label": "Order :index",
+                            "orders_count": "This checkout will create :count order(s) (one order per business).",
+                            "split_hint": "Products are grouped by business into separate invoices and orders before payment.",
+                            "unknown_business": "Unknown business"
+                        },
+                        "items": "items",
+                        "line_total": "Line total",
+                        "order_reference": "Order",
+                        "original": "Original",
+                        "original_total": "Original total",
+                        "page_title": "Cart Order Checkout",
+                        "payment_details": "Payment Details",
+                        "payment_method": "Payment Method",
+                        "place_order": "Place order for selected products",
+                        "preparing_payment": "Preparing payment...",
+                        "processing": "Processing...",
+                        "quantity": "Quantity",
+                        "rate_used": "Rate used",
+                        "remove_confirm": {
+                            "confirm_button": "Yes, remove",
+                            "message": "This product will be removed from your cart and checkout list.",
+                            "title": "Remove this item?"
+                        },
+                        "remove_item": "Remove from cart",
+                        "select_address": "Select address",
+                        "select_all": "Select all",
+                        "selected_currency": "Selected currency",
+                        "selected_products": "Selected products",
+                        "shipment_info": {
+                            "add_new": "+ Add New Address",
+                            "address_line_1": "Address Line 1",
+                            "address_line_2": "Address Line 2",
+                            "address_type": "Address Type",
+                            "city": "City",
+                            "delivery_instructions": "Delivery Instructions",
+                            "home": "Home",
+                            "house_number": "House Number",
+                            "landmark": "Landmark",
+                            "no_addresses": "No delivery addresses found. Add one to continue delivery checkout.",
+                            "office": "Office",
+                            "save_address": "Save Address",
+                            "saving_address": "Saving Address...",
+                            "select_address_type": "Select Address Type",
+                            "select_city": "Select City",
+                            "zip_code": "Zip Code"
+                        },
+                        "shipment_methods": {
+                            "delivery_description": "Deliver selected products to your saved address.",
+                            "expert_description": "Priority delivery in 2-7 days.",
+                            "expert_label": "Expert Delivery",
+                            "pickup_description": "Pick up your products from the store.",
+                            "standard_description": "Delivery in 5-15 days.",
+                            "standard_label": "Standard Delivery"
+                        },
+                        "store_pickup": "Store Pickup",
+                        "subtotal": "Subtotal",
+                        "total": "Total",
+                        "unavailable_items": "Some items are unavailable and were not loaded:",
+                        "unit_price": "Unit price",
+                        "view_product": "View product"
+                    },
+                    "customer_purchase": {
+                        "actions": {
+                            "add_first_address": "Add Your First Address",
+                            "add_location": "+ Add Location",
+                            "create_new_order": "Create New Order",
+                            "place_order": "Place Order",
+                            "direct_purchase": "Going to purchase",
+                            "add_wishlist": "Add to wishlist",
+                            "remove_wishlist": "Remove from wishlist",
+                            "add_to_cart": "Add to cart",
+                            "already_in_cart": "Already in cart"
+                        },
+                        "alerts": {
+                            "select_delivery_method": "Please select a delivery method",
+                            "select_or_add_delivery_address": "Please select a delivery address or add a new one"
+                        },
+                        "confirm_purchase": {
+                            "confirm_button": "Yes, place order",
+                            "delivery_address": "Delivery address",
+                            "message": "Review the invoice details below and confirm if you want to place this order.",
+                            "payment_method": "Payment method",
+                            "product_price": "Product price",
+                            "quantity": "Quantity",
+                            "shipment_method": "Delivery method",
+                            "shipping": "Shipping",
+                            "subtotal": "Subtotal",
+                            "title": "Confirm Purchase",
+                            "total": "Total amount"
+                        },
+                        "fields": {
+                            "exchanged_price": "Exchanged Price",
+                            "original_price": "Original Price"
+                        },
+                        "labels": {
+                            "address": "Address",
+                            "original_price_hint": "Original"
+                        },
+                        "order_summary": {
+                            "includes_shipping": "Includes :amount AFN shipping",
+                            "no_shipping_pickup": "No shipping cost - Store pickup",
+                            "title": "Order Summary"
+                        },
+                        "preparing_payment": "Preparing payment...",
+                        "prompts": {
+                            "add_location": "Add your location",
+                            "delivery_methods_available": "to see available delivery methods.",
+                            "no_delivery_methods": "No delivery methods available",
+                            "or_add_new": "or add a new one.",
+                            "select_delivery_address": "Please select a delivery address",
+                            "try_store_pickup": "for your location. Please try store pickup."
+                        },
+                        "sections": {
+                            "more_from_category": "More from this category",
+                            "other_products_same_business": "Other products from this business",
+                            "other_variants": "Other variants from this business"
+                        },
+                        "seller": {
+                            "all_branches": "all branches",
+                            "title": "Seller"
+                        },
+                        "status": {
+                            "already_ordered": "Already ordered",
+                            "not_available": "Not available"
+                        }
+                    }
+                },
+                "variant": {
+                    "sellers": "Available sellers"
+                },
+                "results_for": "Results for \" :search\"",
+                "search_hint": "Type in search to find products, brands, categories, and branches.",
+                "search_placeholder": "e.g. apple...",
+                "sections": {
+                    "branches": "Branches",
+                    "brands": "Brands",
+                    "categories": "Categories",
+                    "products": "Products"
+                }
+            },
+            "home": {
+                "description": "Browse top products and categories.",
+                "top_brands": "Top Brands",
+                "top_businesses": "Top Businesses",
+                "top_products": "Top Products"
+            },
+            "marketplace": "Marketplace",
+            "services": {
+                "coming_soon_message": "We're working hard to bring you something amazing. Stay tuned!"
+            },
+            "support": {
+                "faq": {
+                    "items": {
+                        "international_shipping": {
+                            "answer": "Yes, Layatanahi ships worldwide. Shipping costs and delivery times vary depending on your location.",
+                            "question": "Does Layatanahi offer international shipping?"
+                        },
+                        "return_policy": {
+                            "answer": "Layatanahi offers a 30-day return policy for unused items in their original packaging. Please contact our customer service team to initiate a return.",
+                            "question": "What is Layatanahi's return policy?"
+                        },
+                        "track_order": {
+                            "answer": "Once your Layatanahi order ships, you'll receive a confirmation email with a tracking number that you can use to monitor your delivery status.",
+                            "question": "How can I track my Layatanahi order?"
+                        },
+                        "what_is_layatanahi": {
+                            "answer": "Layatanahi is a premium fashion store offering unique, high-quality clothing and accessories that blend traditional craftsmanship with contemporary design.",
+                            "question": "What is Layatanahi?"
+                        },
+                        "where_products_made": {
+                            "answer": "All Layatanahi products are ethically sourced and handmade by skilled artisans using sustainable materials and practices.",
+                            "question": "Where are Layatanahi products made?"
+                        }
+                    },
+                    "page_title": "Frequently Asked Questions"
+                },
+                "tickets": {
+                    "title": "My support tickets",
+                    "new": "New ticket",
+                    "empty": "You have not created any support tickets yet.",
+                    "reference": "Reference",
+                    "status_label": "Status",
+                    "updated_at": "Last updated",
+                    "create_title": "Create a support ticket",
+                    "back": "Back to tickets",
+                    "subject": "Subject",
+                    "message": "Describe your issue",
+                    "sending": "Sending...",
+                    "submit": "Submit ticket",
+                    "created": "Your support ticket was created.",
+                    "reply_sent": "Your reply was sent.",
+                    "reply": "Add a reply",
+                    "send_reply": "Send reply",
+                    "support_team": "Support team",
+                    "status": {
+                        "open": "Open",
+                        "in_progress": "In progress",
+                        "waiting_on_customer": "Waiting on you",
+                        "resolved": "Resolved",
+                        "closed": "Closed"
+                    }
+                }
+            },
+            "chatbot": {
+                "listening": "Listening...",
+                "live_mode": "Live voice",
+                "live_leave": "Leave live voice",
+                "live_connecting": "Connecting live voice...",
+                "live_listening": "Listening to you...",
+                "live_speaking": "Speaking...",
+                "live_active": "Live voice on",
+                "live_error": "Live voice is unavailable.",
+                "live_started": "Live voice started",
+                "live_unsupported": "This browser does not support live voice.",
+                "voice_message": "Voice message",
+                "ask_placeholder": "Ask anything about products, brands or services...",
+                "thinking": "Thinking...",
+                "history": "History",
+                "new_chat": "New Chat",
+                "untitled_chat": "Untitled Chat",
+                "no_history": "No conversation history",
+                "recent_chats": "Recent Chats",
+                "greeting": "Hello! I am your Layatanahi Shopping Assistant. How can I help you today?",
+                "searching_products": "Searching products...",
+                "clear_history_confirm": "Are you sure you want to clear all chat history?",
+                "assistant_name": "Layatanahi Shopping Assistant",
+                "guest": "Guest",
+                "stop_recording": "Stop recording",
+                "start_voice": "Start voice command",
+                "mic_error": "Could not access microphone",
+                "ai_working": "AI is working",
+                "online_status": "Online & Ready to help",
+                "process_error": "Sorry, I had trouble processing that.",
+                "generic_error": "Something went wrong. Please try again later.",
+                "move_to_start": "Move to start",
+                "move_to_end": "Move to end",
+                "message_copied": "Message copied to clipboard",
+                "clear_history_button": "Clear chat history",
+                "see_all_on_discover": "See all results",
+                "suggested_followups": "Suggested",
+                "welcome_title": "Find products, brands and stores",
+                "welcome_subtitle": "Ask me about a product, a brand, a category or a branch of any store on Layatanahi.",
+                "quick_search_product": "Find a product",
+                "quick_browse_brands": "Show me popular brands",
+                "quick_find_business": "Where is the nearest branch?",
+                "quick_check_price": "How much does the latest phone cost?",
+                "history_today": "Today",
+                "history_yesterday": "Yesterday",
+                "history_earlier": "Earlier",
+                "rename_chat": "Rename chat",
+                "close_history": "Close",
+                "scroll_to_bottom": "Scroll to latest",
+                "send_message": "Send",
+                "search_history": "Search...",
+                "no_search_results": "No matching chats",
+                "keyboard_hint": "Enter to send · Shift+Enter for a new line",
+                "history_pinned": "Pinned",
+                "pin_chat": "Pin chat",
+                "unpin_chat": "Unpin chat"
+            },
+            "go_to_login_page": "Go to login page"
+        }
+    },
+    "components": {
+        "featured_slider": {
+            "aria_label": "Featured promotions",
+            "dot_label": "Show promotion :index",
+            "view_product": "View product"
+        },
+        "share": {
+            "label": "Share",
+            "copied": "Link copied",
+            "copy_link": "Copy this link"
+        },
+        "cart": {
+            "confirm_add_to_cart": {
+                "title": "Confirm Add to Cart",
+                "message": "Are you sure you want to add this item to your cart?",
+                "cancel_button": "Cancel",
+                "confirm_button": "Confirm"
+            }
+        }
+    },
+    "store": {
+        "product_card": {
+            "remove_from_cart": "Remove from Cart",
+            "add_to_cart": "Add to Cart"
+        }
+    },
+    "customer": {
+        "go_to_login_page": "Go to login page"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "pages": {
+        "navigation": {
+            "businesses": "سوداګرۍ",
+            "business_settings": "د سوداګرۍ ترتیبات",
+            "quick_pages": "مخې",
+            "customize_pages": "مخې تنظیم کړئ",
+            "max_pages_hint": "تاسې کولی شئ تر :count پورې مخې په مینیو کې وساتئ.",
+            "reset_default": "د پیش‌فارغ ته بیرته",
+            "pages_error": "ستاسې مخې پورته کیدی نشول.",
+            "retry": "بیا هڅه وکړئ"
+        }
+    }
+}

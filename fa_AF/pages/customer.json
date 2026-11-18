@@ -1,0 +1,765 @@
+{
+    "pages": {
+        "auth": {
+            "rate_limit": "تلاش‌ها بیش از حد مجاز شده است. لطفاً پس از ۱۰ دقیقه دوباره تلاش کنید.",
+            "fields": {
+                "confirm_password": "تایید رمز عبور",
+                "email": "ایمیل",
+                "password": "رمز عبور"
+            },
+            "forgot_password": {
+                "back_to_login": "بازگشت به ورود",
+                "email_help": "ایمیل حساب خود را وارد کنید.",
+                "instructions": "رمز خود را فراموش کرده‌اید؟ ایمیل خود را وارد کنید تا لینک بازنشانی برایتان ارسال شود.",
+                "send_link": "ارسال لینک بازنشانی رمز",
+                "title": "رمز فراموش شده؟"
+            },
+            "join_us_today": "امروز به ما بپیوندید",
+            "layout": {
+                "back_to_home": "برگشت به خانه"
+            },
+            "login": {
+                "account_deactivated": "حساب شما غیرفعال شده است. با پشتیبانی تماس بگیرید.",
+                "email_help": "ایمیل مرتبط با حساب خود را وارد کنید.",
+                "google": "گوگل",
+                "facebook": "فیسبوک",
+                "passkey": "ادامه با کلید عبور",
+                "passkey_invalid": "کلید عبور ارائه شده شناسایی نشد یا نامعتبر است.",
+                "invalid_credentials": "اطلاعات وارد شده نادرست است!",
+                "not_member": "هنوز عضو نیستید؟",
+                "password_help": "رمز عبور خود را برای ادامه وارد کنید.",
+                "processing": "در حال ورود...",
+                "submit": "ورود",
+                "success": "شما کارمند هستید",
+                "title": "ورود",
+                "welcome_back": "خوش آمدید! برای ادامه وارد شوید.",
+                "wrong_credentials": "اطلاعات وارد شده نادرست است.",
+                "go_to_login_page": "رفتن به صفحه ورود"
+            },
+            "logout": "خروج",
+            "or": "یا",
+            "register": {
+                "already_registered": "حساب دارید؟",
+                "email_help": "یک ایمیل معتبر وارد کنید.",
+                "first_name_help": "نام خود را وارد کنید.",
+                "last_name_help": "تخلص خود را وارد کنید.",
+                "name_help": "نام واقعی خود را همان‌طور که در اسناد رسمی است وارد کنید.",
+                "password_confirmation_help": "رمز عبور را دوباره وارد کنید تا تایید شود.",
+                "password_help": "از یک رمز عبور قوی با حداقل ۸ کاراکتر استفاده کنید.",
+                "processing": "در حال ایجاد حساب...",
+                "submit": "ایجاد حساب",
+                "title": "ایجاد حساب",
+                "welcome": "برای شروع، حساب خود را بسازید."
+            },
+            "remember_me": "مرا به خاطر بسپار",
+            "reset_password": {
+                "email_help": "لطفا ایمیل حساب خود را وارد کنید.",
+                "password_help": "حداقل ۸ کاراکتر با یک حرف بزرگ و یک عدد استفاده کنید.",
+                "processing": "در حال بازنشانی...",
+                "submit": "بازنشانی رمز عبور",
+                "subtitle": "یک رمز عبور جدید برای حساب خود تعیین کنید.",
+                "title": "بازنشانی رمز عبور"
+            },
+            "success": "شما کارمند هستید",
+            "2fa_challenge": {
+                "title": "تأیید هویت دو مرحله‌ای",
+                "select_method": "انتخاب روش",
+                "email_desc": "لطفاً کد تایید ۶ رقمی فرستاده شده به ایمیل خود را وارد کنید.",
+                "app_desc": "لطفاً کد تایید ۶ رقمی را از اپلیکیشن احراز هویت خود وارد کنید.",
+                "recovery_desc": "لطفاً یکی از کدهای بازیابی اضطراری خود را وارد کنید.",
+                "code_label": "کد تایید",
+                "recovery_code_label": "کد بازیابی",
+                "trust_device": "این دستگاه را برای ۳۰ روز به خاطر بسپار",
+                "use_auth_code": "استفاده از کد تایید",
+                "use_recovery_code": "استفاده از کد بازیابی"
+            },
+            "verify_email": {
+                "instructions": "لطفاً ایمیل خود را با کلیک روی لینکی که همین حالا برای شما فرستادیم تایید کنید. اگر ایمیل را دریافت نکرده‌اید، با خوشحالی یکی دیگر می‌فرستیم.",
+                "logout_button": "خروج",
+                "resend_button": "ارسال دوباره ایمیل تایید",
+                "title": "تایید ایمیل",
+                "verification_link_sent": "یک لینک تایید جدید به آدرس ایمیل شما ارسال شد."
+            }
+        },
+        "customer": {
+            "payment_modal": {
+                "title": "تادیه خود را تکمیل کنید",
+                "loading": "بارگذاری صفحه امن تادیه…",
+                "secure_note": "تادیات توسط حساب‌پې به صورت امن پروسس می‌شود.",
+                "open_new_tab": "باز کردن در تب جدید",
+                "done": "انجام شد"
+            },
+            "company_join": {
+                "already_employee": "شما قبلاً به عنوان کارمند ثبت‌نام شده‌اید و نمی‌توانید درخواست جدیدی برای پیوستن به فروشگاه ارسال کنید.",
+                "already_employee_store": "شما قبلاً در یک شعبه دیگر کارمند هستید و نمی‌توانید این درخواست را ثبت کنید.",
+                "success_message": "درخواست پیوستن فروشگاه شما ثبت شد و منتظر بررسی پشتیبانی است. لطفاً بعداً برای بررسی وضعیت دوباره وارد شوید.",
+                "error_message": "هنگام ثبت درخواست شما مشکلی پیش آمد. لطفاً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
+                "no_employee_manager": "هیچ کارمندی برای تعیین به عنوان مدیر موقت شعبه وجود ندارد.",
+                "admin_dept_not_configured": "دیپارتمنت مدیریت تنظیم نشده است.",
+                "section_updated_success": "بخش با موفقیت بروزرسانی شد.",
+                "business_not_found": "فروشگاه برای این درخواست یافت نشد.",
+                "branch_not_found": "شعبه برای این درخواست یافت نشد.",
+                "branch_username_taken": "نام کاربری شعبه قبلاً گرفته شده است.",
+                "business_translation_lang_required": "زبان ترجمه فروشگاه الزامی است.",
+                "business_translation_not_found": "ترجمه فروشگاه یافت نشد.",
+                "branch_translation_lang_required": "زبان ترجمه شعبه الزامی است.",
+                "branch_translation_not_found": "ترجمه شعبه یافت نشد.",
+                "join_as_supplier": "معلومات کسب و کار و شعبه اصلی یکسان هستند",
+                "join_as_supplier_desc": "اگر معلومات کسب و کار و شعبه اصلی شما یکسان است، این گزینه را علامت بزنید. ما به طور خودکار شعبه اصلی را با استفاده از جزئیات کسب و کار شما ایجاد می‌کنیم تا نیازی به پر کردن آن‌ها نباشد.",
+                "phone_number": "شماره تماس",
+                "completed": "تکمیل شد",
+                "step": "مرحله",
+                "steps": {
+                    "business_details": "جزئیات کسب و کار",
+                    "business_details_desc": "مشخصات و معلومات کسب و کار خود را وارد کنید",
+                    "business_translations": "ترجمه کسب و کار",
+                    "business_translations_desc": "افزودن ترجمه برای زبان‌های مختلف",
+                    "branch_details": "جزئیات شعبه",
+                    "branch_details_desc": "مشخصات شعبه اصلی خود را تنظیم کنید",
+                    "branch_translations": "ترجمه شعبه",
+                    "branch_translations_desc": "افزودن ترجمه برای شعبه اصلی",
+                    "review_submit": "بررسی و ارسال",
+                    "review_submit_desc": "شرایط را بپذیرید و درخواست خود را ارسال کنید"
+                }
+            },
+            "about": "درباره ما",
+            "contact": "ارتباط با ما",
+            "profile_updated": "پروفایل با موفقیت بروزرسانی شد.",
+            "security": {
+                "two_factor_auth": "تأیید هویت دو مرحله‌ای",
+                "security_settings": "تنظیمات امنیتی",
+                "change_password": "تغییر رمز عبور",
+                "password_tip": "رمز عبور خود را به طور منظم به‌روزرسانی کنید تا حساب شما امن بماند",
+                "open_password_dialog": "باز کردن گفتگوی تغییر رمز عبور",
+                "unsecured": "ناامن",
+                "two_factor_tip": "یک لایه امنیتی اضافی به حساب خود اضافه کنید",
+                "current_method": "در حال حاضر با استفاده از :type محافظت می‌شود",
+                "not_configured_any": "هنوز تنظیم نشده است",
+                "account_unsecured_warning": "حساب شما در حال حاضر امنیت کمتری دارد. ما به شدت توصیه می‌کنیم تأیید هویت دو مرحله‌ای را فعال کنید.",
+                "manage_2fa": "مدیریت ۲FA",
+                "enable_2fa": "فعال‌سازی ۲FA",
+                "enable_2fa_aria": "فعال‌سازی تأیید هویت دو مرحله‌ای",
+                "configured": "تنظیم شده",
+                "not_configured": "تنظیم نشده",
+                "passkeys": "کلیدهای عبور (Passkeys)",
+                "passkeys_tip": "کلیدهای عبور جایگزینی ایمن‌تر و آسان‌تر برای رمز عبور هستند.",
+                "added_on": "اضافه شده در",
+                "last_used": "آخرین استفاده",
+                "add_new_passkey": "افزودن کلید عبور جدید",
+                "recommended": "توصیه شده",
+                "passkeys_description": "کلیدهای عبور به شما امکان می‌دهند بدون نیاز به رمز عبور و با استفاده از بیومتریک دستگاه یا قفل صفحه، به طور ایمن وارد شوید.",
+                "passkeys_count": "شما :count کلید عبور تنظیم کرده‌اید.",
+                "manage_passkeys": "مدیریت کلیدهای عبور",
+                "add_passkey": "افزودن کلید عبور",
+                "passkey_auth": "احراز هویت با کلید عبور",
+                "passkey_setup_title": "حساب خود را با یک کلید عبور ایمن کنید",
+                "passkey_setup_desc": "از اثر انگشت، تشخیص چهره یا قفل صفحه برای ورود به حساب خود استفاده کنید.",
+                "passkey_name": "نام کلید عبور",
+                "passkey_name_placeholder": "مثلاً: گوشی من، مک‌بوک",
+                "passkey_failed": "ثبت کلید عبور ناموفق بود. لطفاً دوباره تلاش کنید.",
+                "passkey_invalid_domain": "کلیدهای عبور به یک وب‌سایت امن نیاز دارند. برای توسعه محلی، این صفحه را با http://localhost به‌جای آدرس IP باز کنید.",
+                "passkey_deleted_title": "کلید عبور از حساب شما حذف شد!",
+                "passkey_deleted_note": "توجه: برای پاک کردن کامل این کلید عبور از اعلان‌های ورود دستگاه خود، لطفاً آن را از تنظیمات دستگاه خود (مانند iCloud Keychain، Google Password Manager یا Windows Hello) حذف کنید.",
+                "connected_accounts": "حساب‌های متصل",
+                "google": "گوگل",
+                "facebook": "فیسبوک",
+                "connected": "متصل شد",
+                "connect": "اتصال",
+                "google_connect_aria": "اتصال با گوگل",
+                "facebook_connect_aria": "اتصال با فیسبوک",
+                "coming_soon": "به زودی",
+                "update_password_tooltip": "به‌روزرسانی رمز عبور حساب",
+                "current_password": "رمز عبور فعلی",
+                "current_password_title": "رمز عبور فعلی خود را وارد کنید",
+                "new_password": "رمز عبور جدید",
+                "new_password_title": "۸ تا ۲۰ کاراکتر، یک حرف بزرگ و یک عدد",
+                "confirm_new_password": "تأیید رمز عبور جدید",
+                "confirm_new_password_title": "رمز عبور جدید خود را دوباره وارد کنید",
+                "updating": "در حال به‌روزرسانی...",
+                "update_password": "به‌روزرسانی رمز عبور",
+                "account_already_registered": "حساب قبلاً ثبت شده است",
+                "account_already_registered_tip": "حساب گوگل :email قبلاً به حساب دیگری متصل شده است.",
+                "login_with_this_account": "ورود با این حساب",
+                "login_with_another_account": "ورود با حساب دیگر",
+                "choose_2fa_method": "انتخاب کنید چگونه می‌خواهید کدهای تأیید را دریافت کنید:",
+                "email_auth": "تأیید از طریق ایمیل",
+                "email_auth_desc": "یک کد ۶ رقمی را از طریق آدرس ایمیل ثبت‌شده خود دریافت کنید.",
+                "phone_auth": "تأیید از طریق پیامک",
+                "phone_auth_desc": "یک کد ۶ رقمی را از طریق پیامک به شماره تلفن ثبت‌شده خود دریافت کنید.",
+                "app_auth": "اپلیکیشن احراز هویت",
+                "app_auth_desc": "از اپلیکیشنی مانند Google Authenticator یا Authy برای تولید کد استفاده کنید.",
+                "generating_secret": "در حال تولید کد امنیتی...",
+                "manual_entry_or_scan": "کد QR بالا را اسکن کنید یا کلید را به صورت دستی در اپلیکیشن احراز هویت خود وارد کنید.",
+                "code_will_be_sent": "یک کد تأیید ۶ رقمی به ایمیل :email ارسال خواهد شد.",
+                "verify_email": "تأیید ایمیل",
+                "enter_6_digit_code": "لطفاً کد ۶ رقمی ارسال شده به ایمیل خود را وارد کنید.",
+                "code_sent_to_email": "ما یک کد به ایمیل :email ارسال کردیم.",
+                "less_secure": "امنیت کمتر",
+                "most_secure": "امنیت بیشتر",
+                "confirm_email_code": "ما یک کد ۶ رقمی به ایمیل :email ارسال کردیم. لطفاً آن را در زیر وارد کنید.",
+                "confirm_app_code": "کد ۶ رقمی را از اپلیکیشن تأییدکننده خود وارد کنید.",
+                "scan_with_app": "با اپلیکیشن تاییدکننده اسکن کنید",
+                "setup_key": "کلید تنظیم (کد دستی)",
+                "key_copied": "کلید تنظیم در کلیپ‌بورد کپی شد.",
+                "manual_entry_tip": "اگر نمی‌توانید کد QR را اسکن کنید، می‌توانید این کلید را به صورت دستی در اپلیکیشن خود وارد کنید.",
+                "auth_code": "کد تأیید",
+                "2fa_is_enabled": "تأیید هویت دو مرحله‌ای فعال است",
+                "2fa_enabled_desc": "حساب شما با تأیید هویت :type محافظت می‌شود.",
+                "disable_2fa": "غیرفعال‌سازی تأیید هویت دو مرحله‌ای",
+                "disable_2fa_confirm": "آیا مطمئن هستید که می‌خواهید ۲FA را غیرفعال کنید؟ این کار امنیت حساب شما را کاهش می‌دهد.",
+                "email": "ایمیل",
+                "phone": "تلفن",
+                "app": "اپلیکیشن احراز هویت",
+                "layatanahi_app_auth": "اپلیکیشن موبایل لایتناهی",
+                "layatanahi_app_auth_desc": "از اپلیکیشن موبایل لایتناهی برای تایید ورود و امنیت بیشتر استفاده کنید.",
+                "recovery_codes": "کدهای بازیابی",
+                "recovery_codes_desc": "این کدهای بازیابی اضطراری را در مکانی امن نگه دارید. اگر به دستگاه احراز هویت خود دسترسی نداشته باشید، می‌توانید از آن‌ها برای ورود استفاده کنید.",
+                "login_devices": "دستگاه‌های متصل",
+                "login_devices_tip": "نشست‌های فعال خود را در دستگاه‌ها و مرورگرهای مختلف مدیریت کنید.",
+                "current_session": "نشست فعلی",
+                "other_session": "نشست دیگر",
+                "close_session": "بستن نشست",
+                "confirm_close_session": "آیا مطمئن هستید که می‌خواهید این نشست را ببندید؟",
+                "session_restriction_tip": "به دلایل امنیتی، شما فقط پس از ۲ روز فعالیت در این دستگاه می‌توانید نشست‌های دیگر را ببندید.",
+                "last_active": "آخرین فعالیت",
+                "no_sessions_found": "هیچ نشست فعالی یافت نشد.",
+                "unknown_location": "موقعیت نامشخص"
+            },
+            "discover": {
+                "branch": {
+                    "list": {
+                        "page_title": "شعبه‌ها",
+                        "resource_name": "شعبه‌ها"
+                    },
+                    "view": {
+                        "browse_branches": "مشاهده شعبه‌ها",
+                        "columns": {
+                            "amount": "مقدار",
+                            "category": "دسته",
+                            "customer": "مشتری",
+                            "date": "تاریخ",
+                            "invoice_number": "نمبر انوایس",
+                            "ref": "مرجع",
+                            "source": "منبع",
+                            "status": "وضعیت",
+                            "total": "مجموع",
+                            "type": "نوع"
+                        },
+                        "fields": {
+                            "address": "آدرس",
+                            "branch_code": "کد شعبه",
+                            "city": "شهر",
+                            "email": "ایمیل",
+                            "phone": "تلیفون",
+                            "website": "وب‌سایت"
+                        },
+                        "incoming_payments": "پرداخت‌های ورودی",
+                        "no_incoming_transactions": "هیچ تراکنش ورودی پیدا نشد",
+                        "no_outgoing_transactions": "هیچ تراکنش خروجی پیدا نشد",
+                        "no_purchases": "هیچ خریدی پیدا نشد",
+                        "no_sales": "هیچ فروشی پیدا نشد",
+                        "not_found_message": "ببخشید، این شعبه فعلاً در دسترس نیست.",
+                        "not_found_title": "شعبه پیدا نشد",
+                        "outgoing_payments": "پرداخت‌های خروجی",
+                        "tabs": {
+                            "intro": "معرفی",
+                            "purchases": "خریدها",
+                            "sales": "فروش‌ها",
+                            "transactions": "تراکنش‌ها"
+                        },
+                        "profile": {
+                            "parent_business": {
+                                "provided_by": "ارائه شده توسط",
+                                "view_profile": "مشاهده پروفایل فروشگاه"
+                            },
+                            "actions": {
+                                "call": "تماس",
+                                "whatsapp": "واتساپ",
+                                "email": "ایمیل",
+                                "website": "وب‌سایت"
+                            }
+                        }
+                    }
+                },
+                "brand": {
+                    "list": {
+                        "country": "کشور",
+                        "loading_more": "در حال بارگذاری برندهای بیشتر...",
+                        "page_title": "برندها",
+                        "view_products": "دیدن محصولات",
+                        "website": "وب‌سایت"
+                    }
+                },
+                "business": {
+                    "list": {
+                        "employee": "کارمند",
+                        "loading_more": "در حال بارگذاری کسب‌وکارهای بیشتر...",
+                        "page_title": "کسب‌وکارها",
+                        "your_business": "فروشگاه شما",
+                        "verified": "شرکت تاییدشده",
+                        "branches": "شعبه‌ها",
+                        "loading_branches": "در حال بارگذاری شعبه‌ها...",
+                        "branches_error": "بارگذاری شعبه‌ها ناموفق بود.",
+                        "retry": "تلاش دوباره",
+                        "no_branches": "شعبه‌ای ثبت نشده است.",
+                        "view_all_branches": "مشاهده همه شعبه‌ها",
+                        "no_businesses": "هیچ کسب‌وکاری یافت نشد."
+                    },
+                    "view": {
+                        "contact": {
+                            "city": "شهر",
+                            "district": "ناحیه",
+                            "email_address": "آدرس ایمیل",
+                            "home": "خانه",
+                            "live_contact": "تماس زنده",
+                            "location": "موقعیت",
+                            "phone_number": "نمبر تلیفون",
+                            "physical_address": "آدرس فزیکی",
+                            "province": "ولایت",
+                            "website": "وب‌سایت"
+                        },
+                        "fields": {
+                            "about_us": "درباره ما",
+                            "business_full_name": "نام کامل فروشگاه",
+                            "business_name": "نام فروشگاه",
+                            "mission": "ماموریت",
+                            "start_date": "تاریخ شروع"
+                        },
+                        "mission_text": "ماموریت ما ارائه محصولات/خدمات عالی است که برای زندگی مشتریان ارزش واقعی ایجاد کند. ما با صداقت رشد می‌کنیم، نوآوری را می‌پذیریم و به کیفیت و رضایت مشتری متعهد می‌مانیم.",
+                        "no_products": "هیچ محصولی موجود نیست.",
+                        "tabs": {
+                            "branches": "شعبه‌ها",
+                            "contact": "تماس",
+                            "intro": "معرفی"
+                        },
+                        "unnamed_branch": "شعبه بدون نام",
+                        "profile": {
+                            "actions": {
+                                "call": "تماس",
+                                "whatsapp": "واتساپ",
+                                "email": "ایمیل",
+                                "website": "وب‌سایت",
+                                "view_branch": "مشاهده شعبه",
+                                "view_all_products": "مشاهده همه محصولات"
+                            },
+                            "headings": {
+                                "about": "درباره",
+                                "contact": "تماس",
+                                "branches": "شعبه‌ها",
+                                "quick_actions": "ارتباط با ما"
+                            },
+                            "status": {
+                                "verified": "کسب‌وکار تاییدشده",
+                                "unverified": "تایید نشده",
+                                "member_since": "عضو از :date",
+                                "branches_count": ":count شعبه",
+                                "no_branches": "هنوز شعبه‌ای ثبت نشده است.",
+                                "no_description": "این کسب‌وکار هنوز توضیحاتی اضافه نکرده است."
+                            }
+                        }
+                    }
+                },
+                "fallbacks": {
+                    "branch": "شعبه",
+                    "no_address": "آدرسی موجود نیست"
+                },
+                "page_title": "کشف",
+                "product": {
+                    "filters": {
+                        "title": "فیلترها",
+                        "search": "جستجو",
+                        "price": "قیمت",
+                        "sort": "مرتب‌سازی",
+                        "apply": "اعمال فیلترها",
+                        "applying": "در حال اعمال...",
+                        "clear": "پاک‌کردن فیلترها",
+                        "in_stock_only": "فقط موجود در انبار",
+                        "relevance": "مرتبط‌ترین",
+                        "newest": "جدیدترین",
+                        "price_low_high": "قیمت: از کم به زیاد",
+                        "price_high_low": "قیمت: از زیاد به کم",
+                        "results_count": ":count محصول یافت شد"
+                    },
+                    "brand": {
+                        "products_count": ":count محصول از این برند",
+                        "view_website": "مشاهده وب‌سایت",
+                        "remove": "حذف فیلتر برند"
+                    },
+                    "list": {
+                        "loading_more": "در حال بارگذاری محصولات بیشتر...",
+                        "no_filtered_products": "هیچ محصولی با فیلترهای شما پیدا نشد. در اینجا چند محصول دیگر را پیشنهاد می‌کنیم.",
+                        "similar_items": "محصولات مشابه",
+                        "page_title": "محصولات",
+                        "search_placeholder": "جستجوی محصول با نام، SKU، بارکد یا کد..."
+                    },
+                    "variant": {
+                        "unavailable": "این محصول در حال حاضر از هیچ فروشگاه، شعبه یا فروشنده‌ای موجود نیست.",
+                        "model": "مدل",
+                        "sku": "SKU",
+                        "brand": "برند",
+                        "description": "توضیحات",
+                        "other_variants": "سایر مدل‌های این محصول",
+                        "page_description": "جزئیات، ویژگی‌ها، نظرات و فروشندگان {product}{brand}{model} را بررسی کنید.",
+                        "sellers": "فروشندگان موجود",
+                        "view_product": "نمایش محصول"
+                    },
+                    "view": {
+                        "go_to_products": "رفتن به محصولات",
+                        "not_found_message": "ببخشید، صفحه‌ای که دنبالش هستید فعلاً موجود نیست یا حذف شده است.",
+                        "not_found_title": "محصول پیدا نشد",
+                        "reviews": {
+                            "add_review": "افزودن نظر",
+                            "ai_generated_summary": "خلاصه تولیدشده توسط هوش مصنوعی",
+                            "empty_message": "با ثبت یک نظر شروع کنید.",
+                            "empty_title": "نظری ثبت نشده",
+                            "loading_more": "در حال بارگذاری نظرات بیشتر...",
+                            "missing_variant": "شناسه واریانت محصول موجود نیست. لطفاً صفحه را دوباره بارگذاری کنید.",
+                            "privacy_link": "سیاست حفظ حریم خصوصی",
+                            "privacy_note": "حریم خصوصی شما پس از بررسی تغییر خواهد کرد. سیاست حفظ حریم خصوصی ما را بخوانید",
+                            "scroll_for_more": "برای موارد بیشتر اسکرول کنید",
+                            "subtitle": "برای آگاهی بیشتر درباره این محصول، نظرات را بخوانید.",
+                            "title": "نظرات",
+                            "view_more": "بیشتر ببینید",
+                            "write_label": "نظر خود را بنویسید",
+                            "write_placeholder": "نظر خود را اینجا بنویسید..."
+                        }
+                    }
+                },
+                "purchase": {
+                    "cart": {
+                        "afn_summary": "خلاصه سبد به افغانی",
+                        "items": "آیتم",
+                        "line_total": "مجموع ردیف",
+                        "order_this_product": "سفارش این محصول",
+                        "quantity": "تعداد",
+                        "remove_confirm": {
+                            "confirm_button": "بلی، حذف شود",
+                            "message": "این محصول از سبد خرید شما حذف خواهد شد.",
+                            "title": "این آیتم حذف شود؟"
+                        },
+                        "remove_item": "حذف از سبد",
+                        "review_checkout": "بررسی نهایی سفارش",
+                        "unavailable_items": "برخی آیتم‌ها موجود نیستند و بارگذاری نشدند:",
+                        "unit_price": "قیمت واحد",
+                        "view_product": "نمایش محصول"
+                    },
+                    "checkout": {
+                        "afn_only_note": "همه محصولات انتخاب‌شده پس از تبدیل با افغانی پرداخت می‌شوند.",
+                        "back_to_cart": "بازگشت به سبد",
+                        "clear_all": "پاک‌کردن همه",
+                        "confirm_modal": {
+                            "confirm_button": "بلی، همه سفارش‌ها ثبت شود",
+                            "message": "لطفا پیش از ثبت، تمام جزئیات فاکتور را بررسی کنید.",
+                            "title": "تایید پرداخت"
+                        },
+                        "created_many_orders": "این تسویه :count سفارش ایجاد کرد (گروه‌بندی‌شده بر اساس فروشگاه).",
+                        "created_one_order": "این تسویه یک سفارش ایجاد کرد.",
+                        "currency": "واحد پول",
+                        "delivery": "ارسال",
+                        "delivery_address": "آدرس تحویل",
+                        "delivery_method": "روش تحویل",
+                        "errors": {
+                            "checkout_failed": "تسویه ناموفق بود. لطفاً داده‌های خود را بررسی کنید.",
+                            "invalid_currency": "واحد پول انتخاب‌شده نامعتبر است.",
+                            "only_hesabpay_available": "برای سفارش‌ها فقط حساب‌پی در دسترس است.",
+                            "payment_method_not_configured": "روش پرداخت حساب‌پی تنظیم نشده است.",
+                            "product_not_available": "محصول برای خرید در دسترس نیست.",
+                            "product_not_found": "محصول یافت نشد.",
+                            "select_at_least_one_product": "لطفاً حداقل یک محصول را برای تسویه انتخاب کنید.",
+                            "select_delivery_address": "لطفاً یک آدرس تحویل انتخاب کنید.",
+                            "shipment_info_required": "اطلاعات ارسال برای سفارش‌های تحویلی الزامی است."
+                        },
+                        "exchange_rate": "نرخ تبدیل",
+                        "excluded": "حذف‌شده",
+                        "included": "شامل",
+                        "invoice_summary": {
+                            "order_label": "سفارش :index",
+                            "orders_count": "این پرداخت :count سفارش ایجاد می‌کند (یک سفارش برای هر فروشگاه).",
+                            "split_hint": "محصولات بر اساس فروشگاه در فاکتور و سفارش جداگانه گروه‌بندی می‌شوند.",
+                            "unknown_business": "فروشگاه نامشخص"
+                        },
+                        "items": "آیتم",
+                        "line_total": "مجموع ردیف",
+                        "order_reference": "مرجع سفارش",
+                        "original": "اصلی",
+                        "original_total": "مجموع اصلی",
+                        "page_title": "تسویه سفارش سبد خرید",
+                        "payment_details": "جزئیات پرداخت",
+                        "payment_method": "روش پرداخت",
+                        "place_order": "ثبت سفارش برای محصولات انتخاب‌شده",
+                        "preparing_payment": "در حال آماده‌سازی پرداخت...",
+                        "processing": "در حال پردازش...",
+                        "quantity": "تعداد",
+                        "rate_used": "نرخ استفاده‌شده",
+                        "remove_confirm": {
+                            "confirm_button": "بلی، حذف شود",
+                            "message": "این محصول از سبد خرید و لیست تسویه شما حذف خواهد شد.",
+                            "title": "این آیتم حذف شود؟"
+                        },
+                        "remove_item": "حذف از سبد",
+                        "select_address": "انتخاب آدرس",
+                        "select_all": "انتخاب همه",
+                        "selected_currency": "واحد پول انتخاب‌شده",
+                        "selected_products": "محصولات انتخاب‌شده",
+                        "shipment_info": {
+                            "add_new": "+ افزودن آدرس جدید",
+                            "address_line_1": "آدرس خط ۱",
+                            "address_line_2": "آدرس خط ۲",
+                            "address_type": "نوع آدرس",
+                            "city": "شهر",
+                            "delivery_instructions": "دستورالعمل تحویل",
+                            "home": "خانه",
+                            "house_number": "شماره خانه",
+                            "landmark": "نشانی",
+                            "no_addresses": "هیچ آدرس تحویلی یافت نشد. برای ادامه، یک آدرس اضافه کنید.",
+                            "office": "دفتر",
+                            "save_address": "ذخیره آدرس",
+                            "saving_address": "در حال ذخیره آدرس...",
+                            "select_address_type": "نوع آدرس را انتخاب کنید",
+                            "select_city": "شهر را انتخاب کنید",
+                            "zip_code": "کد پستی"
+                        },
+                        "shipment_methods": {
+                            "delivery_description": "محصولات انتخاب‌شده به آدرس ذخیره‌شده شما ارسال می‌شود.",
+                            "expert_description": "تحویل اولویت‌دار در ۲ تا ۷ روز.",
+                            "expert_label": "ارسال ویژه",
+                            "pickup_description": "محصولات خود را از فروشگاه تحویل بگیرید.",
+                            "standard_description": "تحویل در ۵ تا ۱۵ روز.",
+                            "standard_label": "ارسال عادی"
+                        },
+                        "store_pickup": "تحویل از فروشگاه",
+                        "subtotal": "جمع فرعی",
+                        "total": "مجموع",
+                        "unavailable_items": "برخی اقلام موجود نیستند و بارگذاری نشدند:",
+                        "unit_price": "قیمت واحد",
+                        "view_product": "نمایش محصول"
+                    },
+                    "customer_purchase": {
+                        "actions": {
+                            "add_first_address": "افزودن اولین آدرس",
+                            "add_location": "+ افزودن موقعیت",
+                            "create_new_order": "ایجاد سفارش جدید",
+                            "place_order": "ثبت سفارش",
+                            "direct_purchase": "رفتن به خرید",
+                            "add_wishlist": "افزودن به لیست علاقه‌مندی‌ها",
+                            "remove_wishlist": "حذف از لیست علاقه‌مندی‌ها",
+                            "add_to_cart": "افزودن به سبد خرید",
+                            "already_in_cart": "قبلاً در سبد خرید موجود است"
+                        },
+                        "alerts": {
+                            "select_delivery_method": "لطفاً یک روش تحویل انتخاب کنید",
+                            "select_or_add_delivery_address": "لطفاً یک آدرس تحویل انتخاب کنید یا آدرس جدید اضافه کنید"
+                        },
+                        "confirm_purchase": {
+                            "confirm_button": "بلی، ثبت سفارش",
+                            "delivery_address": "آدرس تحویل",
+                            "message": "جزئیات صورتحساب زیر را بررسی کنید و اگر مطمئن هستید سفارش را ثبت کنید.",
+                            "payment_method": "روش پرداخت",
+                            "product_price": "قیمت محصول",
+                            "quantity": "تعداد",
+                            "shipment_method": "روش تحویل",
+                            "shipping": "هزینه ارسال",
+                            "subtotal": "جمع فرعی",
+                            "title": "تأیید خرید",
+                            "total": "مجموع کل"
+                        },
+                        "fields": {
+                            "exchanged_price": "قیمت تبدیل‌شده",
+                            "original_price": "قیمت اصلی"
+                        },
+                        "labels": {
+                            "address": "آدرس",
+                            "original_price_hint": "اصلی"
+                        },
+                        "order_summary": {
+                            "includes_shipping": "شامل :amount افغانی هزینه ارسال",
+                            "no_shipping_pickup": "هزینه ارسال ندارد - تحویل از فروشگاه",
+                            "title": "خلاصه سفارش"
+                        },
+                        "preparing_payment": "در حال آماده‌سازی پرداخت...",
+                        "prompts": {
+                            "add_location": "موقعیت خود را اضافه کنید",
+                            "delivery_methods_available": "تا روش‌های تحویل موجود نمایش داده شود.",
+                            "no_delivery_methods": "هیچ روش تحویلی موجود نیست",
+                            "or_add_new": "یا یک آدرس جدید اضافه کنید.",
+                            "select_delivery_address": "لطفاً یک آدرس تحویل انتخاب کنید",
+                            "try_store_pickup": "برای موقعیت شما. لطفاً تحویل از فروشگاه را انتخاب کنید."
+                        },
+                        "sections": {
+                            "more_from_category": "محصولات بیشتر از این دسته",
+                            "other_products_same_business": "سایر محصولات این فروشگاه",
+                            "other_variants": "سایر واریانت‌های این فروشگاه"
+                        },
+                        "seller": {
+                            "all_branches": "تمام شعبه‌ها",
+                            "title": "فروشنده"
+                        },
+                        "status": {
+                            "already_ordered": "قبلاً سفارش شده",
+                            "not_available": "در دسترس نیست"
+                        }
+                    }
+                },
+                "results_for": "نتایج برای \" :search\"",
+                "search_hint": "برای یافتن محصولات، برندها، کتگوری‌ها و شعبه‌ها جستجو کنید.",
+                "search_placeholder": "مثلا: آیفون...",
+                "sections": {
+                    "branches": "شعبه‌ها",
+                    "brands": "برندها",
+                    "categories": "دسته‌بندی‌ها",
+                    "products": "محصولات"
+                }
+            },
+            "home": {
+                "description": "برترین محصولات و دسته‌بندی‌ها را مرور کنید.",
+                "top_brands": "برندهای برتر",
+                "top_businesses": "کسب‌وکارهای برتر",
+                "top_products": "محصولات برتر"
+            },
+            "marketplace": "بازار",
+            "services": {
+                "coming_soon_message": "ما سخت کار می‌کنیم تا چیزی شگفت‌انگیز برای شما آماده کنیم. منتظر بمانید!"
+            },
+            "support": {
+                "faq": {
+                    "items": {
+                        "international_shipping": {
+                            "answer": "بله، لایتناهی به سراسر جهان ارسال دارد. هزینه و زمان تحویل بسته به موقعیت شما متفاوت است.",
+                            "question": "آیا لایتناهی ارسال بین‌المللی دارد؟"
+                        },
+                        "return_policy": {
+                            "answer": "لایتناهی برای اجناس استفاده‌نشده در بسته‌بندی اصلی، پالیسی بازگشت 30 روزه دارد. برای آغاز بازگشت، با تیم خدمات مشتری تماس بگیرید.",
+                            "question": "پالیسی بازگشت لایتناهی چیست؟"
+                        },
+                        "track_order": {
+                            "answer": "پس از ارسال سفارش، ایمیل تایید همراه با شماره رهگیری دریافت می‌کنید که می‌توانید با آن وضعیت تحویل را دنبال کنید.",
+                            "question": "چطور می‌توانم سفارش لایتناهی خود را پیگیری کنم؟"
+                        },
+                        "what_is_layatanahi": {
+                            "answer": "لایتناهی یک فروشگاه فیشن ممتاز است که لباس‌ها و لوازم باکیفیت و ویژه ارائه می‌کند و هنر سنتی را با طراحی معاصر ترکیب می‌نماید.",
+                            "question": "لایتناهی چیست؟"
+                        },
+                        "where_products_made": {
+                            "answer": "تمام محصولات لایتناهی به‌صورت اخلاقی تهیه شده و توسط صنعت‌کاران ماهر با مواد و روش‌های پایدار به‌صورت دستی ساخته می‌شوند.",
+                            "question": "محصولات لایتناهی کجا ساخته می‌شوند؟"
+                        }
+                    },
+                    "page_title": "پرسش‌های متداول"
+                },
+                "tickets": {
+                    "title": "درخواست‌های پشتیبانی من",
+                    "new": "درخواست جدید",
+                    "empty": "هنوز درخواست پشتیبانی ایجاد نکرده‌اید.",
+                    "reference": "شماره پیگیری",
+                    "status_label": "وضعیت",
+                    "updated_at": "آخرین به‌روزرسانی",
+                    "create_title": "ایجاد درخواست پشتیبانی",
+                    "back": "بازگشت به درخواست‌ها",
+                    "subject": "موضوع",
+                    "message": "مشکل خود را شرح دهید",
+                    "sending": "در حال ارسال...",
+                    "submit": "ارسال درخواست",
+                    "created": "درخواست پشتیبانی شما ایجاد شد.",
+                    "reply_sent": "پاسخ شما ارسال شد.",
+                    "reply": "افزودن پاسخ",
+                    "send_reply": "ارسال پاسخ",
+                    "support_team": "تیم پشتیبانی",
+                    "status": {
+                        "open": "باز",
+                        "in_progress": "در حال بررسی",
+                        "waiting_on_customer": "منتظر پاسخ شما",
+                        "resolved": "حل‌شده",
+                        "closed": "بسته‌شده"
+                    }
+                }
+            },
+            "chatbot": {
+                "listening": "در حال شنیدن...",
+                "live_mode": "صدای زنده",
+                "live_leave": "خروج از صدای زنده",
+                "live_connecting": "در حال وصل شدن صدای زنده...",
+                "live_listening": "در حال گوش دادن به شما...",
+                "live_speaking": "در حال صحبت کردن...",
+                "live_active": "صدای زنده فعال است",
+                "live_error": "صدای زنده در دسترس نیست.",
+                "live_started": "صدای زنده شروع شد",
+                "live_unsupported": "این مرورگر از صدای زنده پشتیبانی نمی‌کند.",
+                "voice_message": "پیام صوتی",
+                "ask_placeholder": "درباره محصولات، برندها یا خدمات بپرسید...",
+                "thinking": "در حال فکر کردن...",
+                "history": "تاریخچه",
+                "new_chat": "چت جدید",
+                "untitled_chat": "چت بدون عنوان",
+                "no_history": "هیچ تاریخچه گفتگویی وجود ندارد",
+                "recent_chats": "چت‌های اخیر",
+                "greeting": "سلام! من دستیار خرید لایتناهی هستم. امروز چگونه می‌توانم به شما کمک کنم؟",
+                "searching_products": "در حال جستجوی محصولات...",
+                "clear_history_confirm": "آیا مطمئن هستید که می‌خواهید تمام تاریخچه چت را پاک کنید؟",
+                "assistant_name": "دستیار خرید لایتناهی",
+                "guest": "مهمان",
+                "stop_recording": "توقف ضبط",
+                "start_voice": "شروع فرمان صوتی",
+                "mic_error": "دسترسی به میکروفون امکان‌پذیر نیست",
+                "ai_working": "هوش مصنوعی در حال کار است",
+                "online_status": "آنلاین و آماده کمک",
+                "process_error": "متأسفم، در پردازش آن مشکلی پیش آمد.",
+                "generic_error": "مشکلی پیش آمد. لطفاً بعداً دوباره امتحان کنید.",
+                "move_to_start": "انتقال به ابتدا",
+                "move_to_end": "انتقال به انتها",
+                "message_copied": "پیام در حافظه کپی شد",
+                "clear_history_button": "پاک کردن تاریخچه گفتگو",
+                "see_all_on_discover": "مشاهده همه نتایج",
+                "suggested_followups": "پیشنهادها",
+                "welcome_title": "محصولات، برندها و فروشگاه‌ها را پیدا کنید",
+                "welcome_subtitle": "درباره یک محصول، برند، کتگوری یا شعبه هر کسب‌وکار در Layatanahi بپرسید.",
+                "quick_search_product": "یک محصول پیدا کنید",
+                "quick_browse_brands": "برندهای محبوب را نمایش دهید",
+                "quick_find_business": "نزدیک‌ترین شعبه کجاست؟",
+                "quick_check_price": "آخرین موبایل چقدر قیمت دارد؟",
+                "history_today": "امروز",
+                "history_yesterday": "دیروز",
+                "history_earlier": "پیشتر",
+                "rename_chat": "تغییر نام",
+                "close_history": "بستن",
+                "scroll_to_bottom": "رفتن به پایین",
+                "send_message": "ارسال",
+                "search_history": "جستجو...",
+                "no_search_results": "گفتگویی یافت نشد",
+                "keyboard_hint": "Enter برای ارسال · Shift+Enter برای خط جدید",
+                "history_pinned": "سنجاق‌شده",
+                "pin_chat": "سنجاق کردن",
+                "unpin_chat": "برداشتن سنجاق"
+            },
+            "go_to_login_page": "رفتن به صفحه ورود"
+        }
+    },
+    "components": {
+        "featured_slider": {
+            "aria_label": "تبلیغات ویژه",
+            "dot_label": "نمایش تبلیغ :index",
+            "view_product": "مشاهده محصول"
+        },
+        "share": {
+            "label": "اشتراک‌گذاری",
+            "copied": "پیوند کپی شد",
+            "copy_link": "این پیوند را کپی کنید"
+        },
+        "cart": {
+            "confirm_add_to_cart": {
+                "title": "تایید افزودن به سبد خرید",
+                "message": "آیا مطمئن هستید که می خواهید این محصول را به سبد خرید خود اضافه کنید؟",
+                "cancel_button": "لغو",
+                "confirm_button": "تایید"
+            }
+        }
+    },
+    "store": {
+        "product_card": {
+            "remove_from_cart": "حذف از سبد خرید",
+            "add_to_cart": "افزودن به سبد خرید"
+        }
+    },
+    "customer": {
+        "go_to_login_page": "رفتن به صفحه ورود"
+    }
+}

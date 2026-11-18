@@ -1,0 +1,725 @@
+{
+    "pages": {
+        "auth": {
+            "rate_limit": "هڅې ډېرې شوې. مهرباني وکړئ له ۱۰ دقیقو وروسته بیا هڅه وکړئ.",
+            "fields": {
+                "confirm_password": "پټنوم تایید",
+                "email": "برېښنالیک",
+                "password": "پټنوم"
+            },
+            "forgot_password": {
+                "back_to_login": "ننوتلو ته بیرته",
+                "email_help": "د خپل حساب برېښنالیک پته دننه کړئ.",
+                "instructions": "پټنوم مو هېر شوی؟ خپل برېښنالیک دننه کړئ، موږ به د بیا تنظیم لینک درولېږو.",
+                "send_link": "د پټنوم د بیا تنظیم لینک ولېږئ",
+                "title": "پټنوم هېر شوی؟"
+            },
+            "join_us_today": "نن له موږ سره یوځای شئ",
+            "layout": {
+                "back_to_home": "کور ته بېرته"
+            },
+            "login": {
+                "account_deactivated": "ستاسو حساب تړل شوی دی.",
+                "email_help": "هغه برېښنالیک پته دننه کړئ چې ستاسو له حساب سره تړلې ده.",
+                "google": "ګوګل",
+                "facebook": "فیسبوک",
+                "passkey": "له پاسکې سره دوام ورکړئ",
+                "passkey_invalid": "وړاندې شوې پاسکې ونه پېژندل شوه یا ناسمه ده.",
+                "invalid_credentials": "ورکړل شوي د ننوتلو معلومات ناسم دي.",
+                "not_member": "لا غړی نه یاست؟",
+                "password_help": "د دوام لپاره خپل پټنوم دننه کړئ.",
+                "processing": "ننوتل روان دي...",
+                "submit": "لیږل",
+                "success": "بریالیتوب",
+                "title": "ننوتل",
+                "welcome_back": "بیا ښه راغلاست! د دوام لپاره مهرباني وکړئ ننوځئ.",
+                "wrong_credentials": "ورکړل شوي د ننوتلو معلومات ناسم دي.",
+                "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ"
+            },
+            "logout": "وتل",
+            "or": "یا",
+            "register": {
+                "already_registered": "له مخکې حساب لرئ؟",
+                "email_help": "یوه معتبره برېښنالیک پته دننه کړئ.",
+                "first_name_help": "خپل لومړی نوم دننه کړئ.",
+                "last_name_help": "خپل تخلص دننه کړئ.",
+                "name_help": "خپل اصلي نوم وکاروئ لکه څنګه چې په رسمي اسنادو کې دی.",
+                "password_confirmation_help": "د تایید لپاره خپل پټنوم بیا دننه کړئ.",
+                "password_help": "پیاوړی پټنوم وکاروئ چې لږ تر لږه ۸ توري ولري.",
+                "processing": "حساب جوړېږي...",
+                "submit": "لیږل",
+                "title": "راجستر",
+                "welcome": "د پیل لپاره خپل حساب جوړ کړئ."
+            },
+            "remember_me": "ما په یاد وساتئ",
+            "reset_password": {
+                "email_help": "مهرباني وکړئ د خپل حساب برېښنالیک دننه کړئ.",
+                "password_help": "لږ تر لږه ۸ توري، یو لوی حرف او یو عدد وکاروئ.",
+                "processing": "بیا تنظیمیږي...",
+                "submit": "لیږل",
+                "subtitle": "د خپل حساب لپاره نوی پټنوم وټاکئ.",
+                "title": "پټنوم بیا تنظیمول"
+            },
+            "success": "بریالیتوب",
+            "2fa_challenge": {
+                "title": "دوه مرحله ای تایید",
+                "select_method": "طریقه وټاکئ",
+                "email_desc": "مهرباني وکړئ هغه ۶ عددي کوډ دننه کړئ چې ستاسو برېښنالیک ته لیږل شوی.",
+                "app_desc": "مهرباني وکړئ د خپل اپلیکیشن څخه ۶ عددي تایید کوډ دننه کړئ.",
+                "recovery_desc": "مهرباني وکړئ خپل یو بیړنی کوډ دننه کړئ.",
+                "code_label": "تایید کوډ",
+                "recovery_code_label": "بیا رغونې کوډ",
+                "trust_device": "دا وسیله د ۳۰ ورځو لپاره په یاد وساتئ",
+                "use_auth_code": "د تایید کوډ وکاروئ",
+                "use_recovery_code": "د بیا رغونې کوډ وکاروئ"
+            },
+            "verify_email": {
+                "instructions": "مهرباني وکړئ د هغه لینک په کلیک کولو خپل برېښنالیک تایید کړئ چې موږ درلېږلی. که برېښنالیک مو نه وي ترلاسه کړی، موږ به یې بیا درولېږو.",
+                "logout_button": "وتل",
+                "resend_button": "د تایید برېښنالیک بیا ولېږئ",
+                "title": "برېښنالیک تایید",
+                "verification_link_sent": "ستاسو برېښنالیک ته د تایید نوی لینک ولېږل شو."
+            }
+        },
+        "customer": {
+            "payment_modal": {
+                "title": "خپله تادیه بشپړه کړئ",
+                "loading": "د تادیې خوندي پاڼه پرانیستل کېږي…",
+                "secure_note": "تادیې د HesabPay لخوا په خوندي ډول پروسس کېږي.",
+                "open_new_tab": "په نوې ټب کې پرانیزئ",
+                "done": "سره شو"
+            },
+            "company_join": {
+                "already_employee": "تاسو دمخه د کارمند په توګه راجستر شوي یاست او نشئ کولی د سوداګرۍ سره د یوځای کیدو نوې غوښتنه وسپارئ.",
+                "already_employee_store": "تاسو دمخه په بلې څانګه کې کارمند یاست او نشئ کولی دا غوښتنه وسپارئ.",
+                "success_message": "ستاسو د سوداګرۍ سره د یوځای کیدو غوښتنه سپارل شوې او د ملاتړ ټیم بیاکتنې ته انتظار باسي. مهرباني وکړئ وروسته بیا ننوځئ ترڅو خپل حالت وګورئ.",
+                "error_message": "ستاسو د غوښتنې سپارلو پرمهال کومه ستونزه رامنځته شوه. مهرباني وکړئ بیا هڅه وکړئ یا له ملاتړ سره اړیکه ونیسئ.",
+                "no_employee_manager": "د لنډمهاله څانګې مدیر په توګه د ټاکلو لپاره هیڅ کارمند شتون نلري.",
+                "admin_dept_not_configured": "اداري ډیپارټمنټ تنظیم شوی نه دی.",
+                "section_updated_success": "برخه په بریالیتوب سره تازه شوه.",
+                "business_not_found": "د دې غوښتنې لپاره سوداګرۍ ونه موندل شوه.",
+                "branch_not_found": "د دې غوښتنې لپاره څانګه ونه موندل شوه.",
+                "branch_username_taken": "د څانګې کارن نوم دمخه اخیستل شوی.",
+                "business_translation_lang_required": "د سوداګرۍ ژباړې ژبه اړینه ده.",
+                "business_translation_not_found": "د سوداګرۍ ژباړه ونه موندل شوه.",
+                "branch_translation_lang_required": "د څانګې ژباړې ژبه اړینه ده.",
+                "branch_translation_not_found": "د څانګې ژباړه ونه موندل شوه.",
+                "join_as_supplier": "د سوداګرۍ او اصلي څانګې معلومات ورته دي",
+                "join_as_supplier_desc": "دا غوراوی په نښه کړئ که ستاسو د سوداګرۍ او اصلي څانګې توضیحات ورته وي. موږ به په اوتومات ډول ستاسو د سوداګرۍ توضیحاتو په کارولو سره اصلي څانګه رامینته کړو ترڅو تاسو یې ډکولو ته اړتیا ونلرئ.",
+                "phone_number": "د تلیفون شمیره",
+                "completed": "بشپړ شو",
+                "step": "پړاو",
+                "steps": {
+                    "business_details": "د سوداګرۍ توضیحات",
+                    "business_details_desc": "خپل سوداګریز پروفایل او معلومات دننه کړئ",
+                    "business_translations": "د سوداګرۍ ژباړې",
+                    "business_translations_desc": "د بیلابیلو ژبو لپاره ژباړې اضافه کړئ",
+                    "branch_details": "د څانګې توضیحات",
+                    "branch_details_desc": "د خپلې اصلي څانګې توضیحات تنظیم کړئ",
+                    "branch_translations": "د څانګې ژباړې",
+                    "branch_translations_desc": "د خپلې اصلي څانګې لپاره ژباړې اضافه کړئ",
+                    "review_submit": "کتنه او سپارل",
+                    "review_submit_desc": "شرایط ومنئ او خپل غوښتنلیک وسپارئ"
+                }
+            },
+            "about": "زموږ په اړه",
+            "contact": "اړیکه",
+            "profile_updated": "پروفایل په بریالیتوب سره تازه شو.",
+            "security": {
+                "two_factor_auth": "دوه مرحلې تایید",
+                "security_settings": "امنیتی تنظیمات",
+                "change_password": "پټنوم بدلول",
+                "password_tip": "خپل حساب د خوندي ساتلو لپاره په منظم ډول خپل پټنوم تازه کړئ",
+                "open_password_dialog": "د پټنوم د بدلولو ډیالوګ خلاص کړئ",
+                "unsecured": "غیر خوندي",
+                "two_factor_tip": "خپل حساب ته د امنیت یو اضافي لایحه اضافه کړئ",
+                "current_method": "اوس مهال د :type له لارې خوندي شوی",
+                "not_configured_any": "لا تر اوسه تنظیم شوی نه دی",
+                "account_unsecured_warning": "ستاسو حساب اوس مهال لږ خوندي دی. موږ په کلکه وړاندیز کوو چې دوه مرحله ای تایید فعال کړئ.",
+                "manage_2fa": "۲FA اداره کړئ",
+                "enable_2fa": "۲FA فعال کړئ",
+                "enable_2fa_aria": "دوه مرحله ای تایید فعال کړئ",
+                "configured": "تنظیم شوی",
+                "not_configured": "تنظیم شوی نه دی",
+                "passkeys": "پاسکې (Passkeys)",
+                "passkeys_tip": "پاسکې د پټنوم لپاره یو خوندي او اسانه بدیل دی.",
+                "added_on": "اضافه شوی په",
+                "last_used": "وروستی ځل کارول شوی",
+                "add_new_passkey": "نوې پاسکې اضافه کړئ",
+                "recommended": "وړاندیز شوی",
+                "passkeys_description": "پاسکې تاسو ته اجازه درکوي چې د پټنوم پرته او د خپلې وسیلې د بیومتریک یا سکرین لاک په کارولو سره په خوندي ډول ننوځئ.",
+                "passkeys_count": "تاسو :count پاسکې تنظیم کړې دي.",
+                "manage_passkeys": "پاسکې اداره کړئ",
+                "add_passkey": "پاسکې اضافه کړئ",
+                "passkey_auth": "له پاسکې سره احراز هویت",
+                "passkey_setup_title": "خپل حساب له پاسکې سره خوندي کړئ",
+                "passkey_setup_desc": "خپل حساب ته د ننوتلو لپاره له خپلې ګوتې نښې، مخ، یا سکرین لاک څخه کار واخلئ.",
+                "passkey_name": "د پاسکې نوم",
+                "passkey_name_placeholder": "مثلاً: زما تلیفون، ماکبوک",
+                "passkey_failed": "د پاسکې په راجستر کولو کې تېروتنه وشوه. مهرباني وکړئ بیا هڅه وکړئ.",
+                "passkey_invalid_domain": "پاسکي خوندي وېب‌پاڼې ته اړتیا لري. د محلي پراختیا لپاره دا پاڼه د IP پتې پر ځای د http://localhost له لارې پرانیزئ.",
+                "passkey_deleted_title": "پاسکې ستاسو له حساب څخه حذف شوه!",
+                "passkey_deleted_note": "یادونه: ستاسو د وسیلې د ننوتلو پرامپټونو څخه د دې پاسکې په بشپړ ډول پاکولو لپاره، مهرباني وکړئ دا د خپلې وسیلې تنظیماتو (لکه iCloud Keychain، Google Password Manager، یا Windows Hello) څخه لرې کړئ.",
+                "connected_accounts": "تړل شوي حسابونه",
+                "google": "ګوګل",
+                "facebook": "فیسبوک",
+                "connected": "تړل شوی",
+                "connect": "تړل",
+                "google_connect_aria": "له ګوګل سره وصل شئ",
+                "facebook_connect_aria": "له فیسبوک سره وصل شئ",
+                "coming_soon": "ډیر ژر",
+                "update_password_tooltip": "د خپل حساب پټنوم تازه کړئ",
+                "current_password": "اوسنی پټنوم",
+                "current_password_title": "خپل اوسنی پټنوم دننه کړئ",
+                "new_password": "نوی پټنوم",
+                "new_password_title": "۸ تر ۲۰ توري، یو لوی حرف او یو عدد",
+                "confirm_new_password": "نوی پټنوم تایید کړئ",
+                "confirm_new_password_title": "خپل نوی پټنوم بیا دننه کړئ",
+                "updating": "تازه کیږي...",
+                "update_password": "پټنوم تازه کړئ",
+                "account_already_registered": "حساب دمخه راجستر شوی",
+                "account_already_registered_tip": "د ګوګل حساب :email دمخه له بل حساب سره تړلی دی.",
+                "login_with_this_account": "له دې حساب سره ننوځئ",
+                "login_with_another_account": "له بل حساب سره ننوځئ",
+                "choose_2fa_method": "غوره کړئ چې تاسو څنګه غواړئ خپل تایید کوډونه ترلاسه کړئ:",
+                "email_auth": "د بریښنالیک له لارې تایید",
+                "email_auth_desc": "خپل راجستر شوي بریښنالیک ته یو ۶ عددي کوډ ترلاسه کړئ.",
+                "phone_auth": "د موبایل له لارې تایید",
+                "phone_auth_desc": "خپل راجستر شوي تلیفون شمیرې ته د SMS له لارې یو ۶ عددي کوډ ترلاسه کړئ.",
+                "app_auth": "د تایید اپلیکیشن",
+                "app_auth_desc": "د کوډونو جوړولو لپاره د ګوګل اتینټیکټر یا اډي په څیر اپلیکیشن وکاروئ.",
+                "generating_secret": "د پټ کوډ جوړول...",
+                "manual_entry_or_scan": "پورته QR کوډ سکین کړئ یا کیلي په لاسي ډول خپل اپلیکیشن ته دننه کړئ.",
+                "code_will_be_sent": "یو ۶ عددي تایید کوډ به :email ته ولېږل شي.",
+                "verify_email": "برېښنالیک تایید کړئ",
+                "enter_6_digit_code": "مهرباني وکړئ هغه ۶ عددي کوډ دننه کړئ چې ستاسو برېښنالیک ته لیږل شوی.",
+                "code_sent_to_email": "موږ :email ته کوډ ولېږه.",
+                "less_secure": "کم امنیت",
+                "most_secure": "ډیر امنیت",
+                "confirm_email_code": "موږ :email ته یو ۶ عددي کوډ لیږلی دی. مهرباني وکړئ د تایید لپاره یې لاندې دننه کړئ.",
+                "confirm_app_code": "د تایید لپاره ستاسو د تاییدونکي اپلیکیشن څخه ۶ عددي کوډ دننه کړئ.",
+                "scan_with_app": "د تاییدونکي اپلیکیشن سره سکین کړئ",
+                "setup_key": "د تنظیم کیلي (لاسي کوډ)",
+                "key_copied": "د تنظیم کیلي کلیپ‌بورډ ته کاپي شو.",
+                "manual_entry_tip": "که تاسو د QR کوډ سکین نشئ کولی، تاسو کولی شئ دا کیلي په لاسي ډول خپل اپلیکیشن ته دننه کړئ.",
+                "auth_code": "د تایید کوډ",
+                "2fa_is_enabled": "دوه مرحلې تایید فعال دی",
+                "2fa_enabled_desc": "ستاسو حساب د :type تایید سره خوندي دی.",
+                "disable_2fa": "دوه مرحلې تایید غیر فعال کړئ",
+                "disable_2fa_confirm": "آیا ډاډه یاست چې غواړئ 2FA غیر فعال کړئ؟ دا به ستاسو حساب لږ خوندي کړي.",
+                "email": "بریښنالیک",
+                "phone": "تلیفون",
+                "app": "د تایید اپلیکیشن",
+                "layatanahi_app_auth": "لایتناهي موبایل اپلیکیشن",
+                "layatanahi_app_auth_desc": "خپل حساب د خوندي کولو لپاره د لایتناهي موبایل اپلیکیشن وکاروئ.",
+                "login_devices": "تړل شوي وسایل",
+                "login_devices_tip": "په مختلفو وسایلو او براوزرونو کې خپل فعال ناستې اداره کړئ.",
+                "current_session": "اوسنۍ ناسته",
+                "other_session": "بله ناسته",
+                "close_session": "ناسته تړل",
+                "confirm_close_session": "ایا تاسو ډاډه یاست چې غواړئ دا ناسته وتړئ؟",
+                "session_restriction_tip": "د امنیتي دلایلو له امله، تاسو کولی شئ یوازې په دې وسیله کې د ۲ ورځو فعالیت وروسته نورې ناستې وتړئ.",
+                "last_active": "وروستی فعالیت",
+                "no_sessions_found": "هیڅ فعاله ناسته ونه موندل شوه.",
+                "unknown_location": "نامعلوم موقعیت"
+            },
+            "discover": {
+                "branch": {
+                    "list": {
+                        "page_title": "څانګې",
+                        "resource_name": "څانګې"
+                    },
+                    "view": {
+                        "browse_branches": "څانګې وګورئ",
+                        "columns": {
+                            "amount": "مقدار",
+                            "category": "کټګوري",
+                            "customer": "پېرودونکی",
+                            "date": "نېټه",
+                            "invoice_number": "د انوایس شمیره",
+                            "ref": "مرجع",
+                            "source": "سرچینه",
+                            "status": "حالت",
+                            "total": "ټول",
+                            "type": "ډول"
+                        },
+                        "fields": {
+                            "address": "ادرس",
+                            "branch_code": "د څانګې کوډ",
+                            "city": "ښار",
+                            "email": "برېښنالیک",
+                            "phone": "تلیفون",
+                            "website": "ویب پاڼه"
+                        },
+                        "incoming_payments": "راغلې تادیې",
+                        "no_incoming_transactions": "هیڅ راتلونکې تبادله ونه موندل شوه",
+                        "no_outgoing_transactions": "هیڅ وتلې تبادله ونه موندل شوه",
+                        "no_purchases": "هیڅ پیرود ونه موندل شو",
+                        "no_sales": "هیڅ پلور ونه موندل شو",
+                        "not_found_message": "بخښنه غواړو، دا څانګه اوس مهال شتون نلري.",
+                        "not_found_title": "څانګه ونه موندل شوه",
+                        "outgoing_payments": "وتلې تادیې",
+                        "tabs": {
+                            "intro": "پیژندنه",
+                            "purchases": "پیرود",
+                            "sales": "پلور",
+                            "transactions": "تبادلې"
+                        }
+                    }
+                },
+                "brand": {
+                    "list": {
+                        "country": "هیواد",
+                        "loading_more": "د نورو برانډونو بارول...",
+                        "page_title": "برانډونه",
+                        "view_products": "محصولات وګورئ",
+                        "website": "ویب پاڼه"
+                    }
+                },
+                "business": {
+                    "list": {
+                        "employee": "کارمند",
+                        "loading_more": "د نورو سوداګریو بارول...",
+                        "page_title": "سوداګرۍ",
+                        "your_business": "ستاسو سوداګري",
+                        "verified": "تایید شوې شرکت",
+                        "branches": "څانګې",
+                        "loading_branches": "د څانګو بارول...",
+                        "branches_error": "د څانګو بارول ناکام شول.",
+                        "retry": "بیا هڅه وکړئ",
+                        "no_branches": "هیڅ څانګه نه ده ثبت شوې.",
+                        "view_all_branches": "ټولې څانګې وګورئ",
+                        "no_businesses": "هیڅ سوداګري ونه موندل شوه."
+                    },
+                    "view": {
+                        "contact": {
+                            "city": "ښار",
+                            "district": "ولسوالۍ",
+                            "email_address": "برېښنالیک ادرس",
+                            "home": "کور",
+                            "live_contact": "ژوندۍ اړیکه",
+                            "location": "موقعیت",
+                            "phone_number": "د تلیفون شمیره",
+                            "physical_address": "فزیکی ادرس",
+                            "province": "ولایت",
+                            "website": "ویب پاڼه"
+                        },
+                        "fields": {
+                            "about_us": "زموږ په اړه",
+                            "business_full_name": "د سوداګرۍ بشپړ نوم",
+                            "business_name": "د سوداګرۍ نوم",
+                            "mission": "موخه",
+                            "start_date": "د پیل نېټه"
+                        },
+                        "mission_text": "زموږ موخه د غوره محصولاتو/خدماتو وړاندې کول دي چې زموږ د پېرودونکو ژوند ته ریښتینی ارزښت ورزیاتوي. موږ د صداقت سره وده کوو، نوښت منو او کیفیت او د پېرودونکو رضایت ته ژمن یو.",
+                        "no_products": "هیڅ محصول شتون نلري.",
+                        "tabs": {
+                            "branches": "څانګې",
+                            "contact": "اړیکه",
+                            "intro": "پیژندنه"
+                        },
+                        "unnamed_branch": "بې نومه څانګه",
+                        "profile": {
+                            "actions": {
+                                "call": "زنګ وهل",
+                                "whatsapp": "واټساپ",
+                                "email": "برېښنالیک",
+                                "website": "ویب پاڼه",
+                                "view_branch": "څانګه وګورئ",
+                                "view_all_products": "ټول محصولات وګورئ"
+                            },
+                            "headings": {
+                                "about": "په اړه",
+                                "contact": "اړیکه",
+                                "branches": "څانګې",
+                                "quick_actions": "اړیکه ونیسئ"
+                            },
+                            "status": {
+                                "verified": "تایید شوې سوداګري",
+                                "unverified": "نه ده تایید شوې",
+                                "member_since": "له :date راهیسې غړی",
+                                "branches_count": ":count څانګې",
+                                "no_branches": "تر اوسه هېڅ څانګه نه ده ثبت شوې.",
+                                "no_description": "دې سوداګرۍ تر اوسه کومه پېژندنه نه ده زیاته کړې."
+                            }
+                        }
+                    }
+                },
+                "fallbacks": {
+                    "branch": "څانګه",
+                    "no_address": "هیڅ ادرس شتون نلري"
+                },
+                "page_title": "موندنه",
+                "product": {
+                    "list": {
+                        "loading_more": "د نورو محصولاتو بارول...",
+                        "no_filtered_products": "ستاسو له فلټرونو سره هېڅ محصول پیدا نه شو. دلته ځینې نور وړاندیز شوي محصولات دي.",
+                        "similar_items": "ورته توکي",
+                        "page_title": "محصولات",
+                        "search_placeholder": "د نوم، SKU، بارکوډ یا کوډ له مخې محصولات ولټوئ..."
+                    },
+                    "variant": {
+                        "page_description": "د {product}{brand}{model} جزیات، ځانګړنې، نظرونه او پلورونکي وپلټئ.",
+                        "sellers": "شته پلورونکي",
+                        "view_product": "محصول وګورئ"
+                    },
+                    "view": {
+                        "go_to_products": "محصولاتو ته لاړ شئ",
+                        "not_found_message": "بخښنه غواړو، هغه مخ چې تاسو یې لټوئ اوس مهال شتون نلري یا ړنګ شوی دی.",
+                        "not_found_title": "محصول ونه موندل شو",
+                        "reviews": {
+                            "add_review": "نظر اضافه کړئ",
+                            "ai_generated_summary": "د مصنوعي ځیرکتیا له خوا جوړ شوی لنډیز",
+                            "empty_message": "د یو نظر ثبتولو سره پیل وکړئ.",
+                            "empty_title": "هیڅ نظر ثبت شوی ندی",
+                            "loading_more": "د نورو نظرونو بارول...",
+                            "missing_variant": "د محصول د واریانټ پیژند شتون نلري. مهرباني وکړئ مخ بیا بار کړئ.",
+                            "privacy_link": "د محرمیت پالیسي",
+                            "privacy_note": "ستاسو محرمیت به له بیاکتنې وروسته بدل شي. زموږ د محرمیت پالیسي ولولئ",
+                            "scroll_for_more": "د نورو لپاره سکرول کړئ",
+                            "subtitle": "د دې محصول په اړه د نورو معلوماتو لپاره نظرونه ولولئ.",
+                            "title": "نظرونه",
+                            "view_more": "نور وګورئ",
+                            "write_label": "خپل نظر ولیکئ",
+                            "write_placeholder": "خپل نظر دلته ولیکئ..."
+                        }
+                    }
+                },
+                "purchase": {
+                    "cart": {
+                        "afn_summary": "د کارټ لنډیز په افغانیو کې",
+                        "items": "توکي",
+                        "line_total": "د کرښې ټولټال",
+                        "order_this_product": "دا محصول سفارش کړئ",
+                        "quantity": "تعداد",
+                        "remove_confirm": {
+                            "confirm_button": "هو، لرې کړئ",
+                            "message": "دا محصول به ستاسو له کارټ څخه لرې شي.",
+                            "title": "دا توکی لرې کړئ؟"
+                        },
+                        "remove_item": "له کارټ څخه لرې کړئ",
+                        "review_checkout": "د سفارش بیاکتنه",
+                        "unavailable_items": "ځینې توکي شتون نلري او بار نه شول: ",
+                        "unit_price": "د واحد بیه",
+                        "view_product": "محصول وګورئ"
+                    },
+                    "checkout": {
+                        "afn_only_note": "ټول غوره شوي محصولات د تبادلې وروسته په افغانیو تادیه کیږي.",
+                        "back_to_cart": "کارټ ته بیرته",
+                        "clear_all": "ټول پاک کړئ",
+                        "confirm_modal": {
+                            "confirm_button": "هو، ټول سفارشونه ثبت کړئ",
+                            "message": "مهرباني وکړئ د ثبت کولو مخکې د انوایس ټول جزئیات وګورئ.",
+                            "title": "تسویه تایید کړئ"
+                        },
+                        "created_many_orders": "دې تسویې :count سفارشونه جوړ کړل (د سوداګرۍ له مخې ډلبندي شوي).",
+                        "created_one_order": "دې تسویې یو سفارش جوړ کړ.",
+                        "currency": "اسعار",
+                        "delivery": "لیږد",
+                        "delivery_address": "د تحویلي ادرس",
+                        "delivery_method": "د تحویلي طریقه",
+                        "errors": {
+                            "checkout_failed": "تسویه پاتې راغله. مهرباني وکړئ خپل معلومات وګورئ.",
+                            "invalid_currency": "غوره شوی اسعار نامعتبر دی.",
+                            "only_hesabpay_available": "د سفارشونو لپاره یوازې حساب‌پي شتون لري.",
+                            "payment_method_not_configured": "د حساب‌پي د تادیې طریقه نه ده تنظیم شوې.",
+                            "product_not_available": "محصول د پیرودلو لپاره شتون نه لري.",
+                            "product_not_found": "محصول ونه موندل شو.",
+                            "select_at_least_one_product": "مهرباني وکړئ لږترلږه یو محصول د تسویې لپاره غوره کړئ.",
+                            "select_delivery_address": "مهرباني وکړئ د تحویلي ادرس غوره کړئ.",
+                            "shipment_info_required": "د تحویلي سفارشونو لپاره د لیږد معلومات اړین دي."
+                        },
+                        "exchange_rate": "د تبادلې نرخ",
+                        "excluded": "مستثنی",
+                        "included": "شامل",
+                        "invoice_summary": {
+                            "order_label": "سفارش :index",
+                            "orders_count": "دا تسویه به :count سفارش(ونه) جوړ کړي (د هرې سوداګرۍ لپاره یو سفارش).",
+                            "split_hint": "محصولات د سوداګرۍ له مخې جلا انوایسونو او سفارشونو ته ډلبندي کیږي.",
+                            "unknown_business": "نامعلومه سوداګري"
+                        },
+                        "items": "توکي",
+                        "line_total": "د کرښې ټولټال",
+                        "order_reference": "د سفارش مرجع",
+                        "original": "اصلي",
+                        "original_total": "اصلي ټولټال",
+                        "page_title": "د کارټ سفارش تسویه",
+                        "payment_details": "د تادیې جزئیات",
+                        "payment_method": "د تادیې طریقه",
+                        "place_order": "د غوره شویو محصولاتو لپاره سفارش ثبت کړئ",
+                        "preparing_payment": "تادیه چمتو کیږي...",
+                        "processing": "پروسس کیږي...",
+                        "quantity": "تعداد",
+                        "rate_used": "کارول شوی نرخ",
+                        "remove_confirm": {
+                            "confirm_button": "هو، لرې کړئ",
+                            "message": "دا محصول به ستاسو له کارټ او تسویې لیست څخه لرې شي.",
+                            "title": "دا توکی لرې کړئ؟"
+                        },
+                        "remove_item": "له کارټ څخه لرې کړئ",
+                        "select_address": "ادرس غوره کړئ",
+                        "select_all": "ټول غوره کړئ",
+                        "selected_currency": "غوره شوی اسعار",
+                        "selected_products": "غوره شوي محصولات",
+                        "shipment_info": {
+                            "add_new": "+ نوی ادرس اضافه کړئ",
+                            "address_line_1": "د ادرس لومړۍ کرښه",
+                            "address_line_2": "د ادرس دویمه کرښه",
+                            "address_type": "د ادرس ډول",
+                            "city": "ښار",
+                            "delivery_instructions": "د تحویلي لارښوونې",
+                            "home": "کور",
+                            "house_number": "د کور شمېره",
+                            "landmark": "نښه",
+                            "no_addresses": "د تحویلي لپاره هیڅ ادرس ونه موندل شو. د دوام لپاره یو ادرس اضافه کړئ.",
+                            "office": "دفتر",
+                            "save_address": "ادرس خوندي کړئ",
+                            "saving_address": "ادرس خوندي کیږي...",
+                            "select_address_type": "د ادرس ډول وټاکئ",
+                            "select_city": "ښار وټاکئ",
+                            "zip_code": "پوستي کوډ"
+                        },
+                        "shipment_methods": {
+                            "delivery_description": "غوره شوي محصولات به ستاسو خوندي شوي ادرس ته واستول شي.",
+                            "expert_description": "لومړیتوب تحویلي په ۲ تر ۷ ورځو کې.",
+                            "expert_label": "ماهر لیږد",
+                            "pickup_description": "خپل محصولات له پلورنځي څخه واخلئ.",
+                            "standard_description": "تحویلي په ۵ تر ۱۵ ورځو کې.",
+                            "standard_label": "معیاري لیږد"
+                        },
+                        "store_pickup": "له پلورنځي څخه اخیستل",
+                        "subtotal": "فرعي ټول",
+                        "total": "ټول",
+                        "unavailable_items": "ځینې توکي شتون نلري او بار نه شول: ",
+                        "unit_price": "د واحد بیه",
+                        "view_product": "محصول وګورئ"
+                    },
+                    "customer_purchase": {
+                        "actions": {
+                            "add_first_address": "خپل لومړی ادرس اضافه کړئ",
+                            "add_location": "+ موقعیت اضافه کړئ",
+                            "create_new_order": "نوی سفارش جوړ کړئ",
+                            "place_order": "سفارش ثبت کړئ",
+                            "direct_purchase": "پیرودلو ته لاړ شئ",
+                            "add_wishlist": "د خوښې لیست ته اضافه کړئ",
+                            "remove_wishlist": "د خوښې لیست څخه لرې کړئ",
+                            "add_to_cart": "کڅوړې ته اضافه کړئ",
+                            "already_in_cart": "دمخه په کڅوړه کې شتون لري"
+                        },
+                        "alerts": {
+                            "select_delivery_method": "مهرباني وکړئ د تحویلي طریقه غوره کړئ",
+                            "select_or_add_delivery_address": "مهرباني وکړئ د تحویلي ادرس غوره کړئ یا نوی اضافه کړئ"
+                        },
+                        "confirm_purchase": {
+                            "confirm_button": "هو، سفارش ثبت کړئ",
+                            "delivery_address": "د تحویلي ادرس",
+                            "message": "لاندې د رسید جزئیات وګورئ او که ډاډه یاست نو سفارش ثبت کړئ.",
+                            "payment_method": "د تادیې طریقه",
+                            "product_price": "د محصول بیه",
+                            "quantity": "تعداد",
+                            "shipment_method": "د لیږد طریقه",
+                            "shipping": "د لیږد لګښت",
+                            "subtotal": "فرعي ټول",
+                            "title": "پیرود تایید کړئ",
+                            "total": "ټول مقدار"
+                        },
+                        "fields": {
+                            "exchanged_price": "تبدیل شوې بیه",
+                            "original_price": "اصلي بیه"
+                        },
+                        "labels": {
+                            "address": "ادرس",
+                            "original_price_hint": "اصلي"
+                        },
+                        "order_summary": {
+                            "includes_shipping": "پکې :amount AFN د لیږد لګښت شامل دی",
+                            "no_shipping_pickup": "د لیږد لګښت نشته - له پلورنځي اخیستل",
+                            "title": "د سفارش لنډیز"
+                        },
+                        "preparing_payment": "تادیه چمتو کیږي...",
+                        "prompts": {
+                            "add_location": "خپل موقعیت اضافه کړئ",
+                            "delivery_methods_available": "تر څو د تحویلي موجودې طریقې وښودل شي.",
+                            "no_delivery_methods": "هیڅ د تحویلي طریقه نشته",
+                            "or_add_new": "یا نوی ادرس اضافه کړئ.",
+                            "select_delivery_address": "مهرباني وکړئ د تحویلي ادرس وټاکئ",
+                            "try_store_pickup": "ستاسو د موقعیت لپاره. مهرباني وکړئ له پلورنځي اخیستل وټاکئ."
+                        },
+                        "sections": {
+                            "more_from_category": "له دې کټګورۍ نور",
+                            "other_products_same_business": "د دې سوداګرۍ نور محصولات",
+                            "other_variants": "د دې سوداګرۍ نور واریانټونه"
+                        },
+                        "seller": {
+                            "all_branches": "ټولې څانګې",
+                            "title": "پلورونکي"
+                        },
+                        "status": {
+                            "already_ordered": "مخکې سفارش شوی",
+                            "not_available": "شتون نلري"
+                        }
+                    }
+                },
+                "results_for": "د \":search\" لپاره پایلې",
+                "search_hint": "د محصولاتو، برانډونو، کټګوریو او څانګو موندلو لپاره لټون وکړئ.",
+                "search_placeholder": "مثلا: آیفون...",
+                "sections": {
+                    "branches": "څانګې",
+                    "brands": "برانډونه",
+                    "categories": "کټګورۍ",
+                    "products": "محصولات"
+                }
+            },
+            "home": {
+                "description": "توضیحات",
+                "top_brands": "غوره برانډونه",
+                "top_businesses": "غوره سوداګرۍ",
+                "top_products": "غوره محصولات"
+            },
+            "marketplace": "بازار",
+            "services": {
+                "coming_soon_message": "موږ سخت کار کوو ترڅو تاسو ته یو څه حیرانوونکی راوړو. منتظر اوسئ!"
+            },
+            "support": {
+                "faq": {
+                    "items": {
+                        "international_shipping": {
+                            "answer": "هو، لایتناهي ټولې نړۍ ته لیږد لري. د لیږد لګښت او د تحویلي وخت ستاسو د موقعیت پورې اړه لري.",
+                            "question": "آیا لایتناهي نړیوال لیږد لري؟"
+                        },
+                        "return_policy": {
+                            "answer": "لایتناهي د نه کارول شویو توکو لپاره چې په اصلي بسته بندۍ کې وي، د ۳۰ ورځو بیرته ستنولو پالیسي لري. د بیرته ستنولو پیل کولو لپاره مهرباني وکړئ زموږ د پیرودونکو خدماتو ټیم سره اړیکه ونیسئ.",
+                            "question": "د لایتناهي د بیرته ستنولو پالیسي څه ده؟"
+                        },
+                        "track_order": {
+                            "answer": "کله چې ستاسو سفارش واستول شي، تاسو به د تایید بریښنالیک ترلاسه کړئ چې د تعقیب شمیره لري، تاسو کولی شئ د دې شمیرې په کارولو سره د تحویلي حالت وګورئ.",
+                            "question": "زه څنګه خپل د لایتناهي سفارش تعقیب کړم؟"
+                        },
+                        "what_is_layatanahi": {
+                            "answer": "لایتناهي یو پریمیوم فیشن پلورنځی دی چې لوړ کیفیت لرونکي او ځانګړي کالي او لوازم وړاندې کوي، چې دودیز هنر له معاصر ډیزاین سره یوځای کوي.",
+                            "question": "لایتناهي څه شی دی؟"
+                        },
+                        "where_products_made": {
+                            "answer": "ټول د لایتناهي محصولات په اخلاقي ډول چمتو شوي او د ماهره صنعتګرو لخوا د پایښت وړ موادو او میتودونو په کارولو سره په لاس جوړ شوي دي.",
+                            "question": "د لایتناهي محصولات چیرې جوړیږي؟"
+                        }
+                    },
+                    "page_title": "پوښتل شوي پوښتنې"
+                },
+                "tickets": {
+                    "title": "زما د ملاتړ غوښتنې",
+                    "new": "نوې غوښتنه",
+                    "empty": "تاسو تر اوسه د ملاتړ غوښتنه نه ده جوړه کړې.",
+                    "reference": "د تعقیب شمېره",
+                    "status_label": "حالت",
+                    "updated_at": "وروستی تازه شوی",
+                    "create_title": "د ملاتړ غوښتنه جوړه کړئ",
+                    "back": "غوښتنو ته بېرته ستنېدل",
+                    "subject": "موضوع",
+                    "message": "خپله ستونزه بیان کړئ",
+                    "sending": "لېږل کېږي...",
+                    "submit": "غوښتنه ولېږئ",
+                    "created": "ستاسو د ملاتړ غوښتنه جوړه شوه.",
+                    "reply_sent": "ستاسو ځواب ولېږل شو.",
+                    "reply": "ځواب زیات کړئ",
+                    "send_reply": "ځواب ولېږئ",
+                    "support_team": "د ملاتړ ټیم",
+                    "status": {
+                        "open": "پرانیستی",
+                        "in_progress": "تر کار لاندې",
+                        "waiting_on_customer": "ستاسو ځواب ته انتظار",
+                        "resolved": "حل شوی",
+                        "closed": "تړل شوی"
+                    }
+                }
+            },
+            "chatbot": {
+                "listening": "اوریدل...",
+                "live_mode": "ژوندۍ اواز",
+                "live_leave": "له ژوندۍ اوازه وتل",
+                "live_connecting": "ژونده اواز نښلول کیږي...",
+                "live_listening": "ستاسو اوریدل کیږي...",
+                "live_speaking": "په خبرو کې...",
+                "live_active": "ژونده اواز فعال دی",
+                "live_error": "ژونده اواز شتون نلري.",
+                "live_started": "ژونده اواز پیل شو",
+                "live_unsupported": "دا مرورگر د ژوندۍ اواز ملاتړ نه کوي.",
+                "voice_message": "د غږ پیغام",
+                "ask_placeholder": "د محصولاتو، برانډونو یا خدماتو په اړه پوښتنه وکړئ...",
+                "thinking": "فکر کول...",
+                "history": "تاریخچه",
+                "new_chat": "نوې خبرې",
+                "untitled_chat": "بې سرلیکه خبرې",
+                "no_history": "د خبرو اترو تاریخ نشته",
+                "recent_chats": "وروستۍ خبرې",
+                "greeting": "سلام! زه ستاسو د لایتناهي پیرود معاون یم. نن زه څنګه ستاسو سره مرسته کولی شم؟",
+                "searching_products": "د محصولاتو لټون...",
+                "clear_history_confirm": "ایا تاسو ډاډه یاست چې غواړئ د چټ ټول تاریخ پاک کړئ؟",
+                "assistant_name": "د لایتناهي پیرود معاون",
+                "guest": "میلمه",
+                "stop_recording": "د ثبتولو مخه ونیسئ",
+                "start_voice": "غږیز کمانډ پیل کړئ",
+                "mic_error": "مایکروفون ته لاسرسی نشي کیدی",
+                "ai_working": "AI کار کوي",
+                "online_status": "آنلاین او مرستې ته چمتو دی",
+                "process_error": "بښنه غواړم، د دې په پروسس کولو کې ستونزه وه.",
+                "generic_error": "کومه ستونزه رامنځته شوه. مهرباني وکړئ وروسته بیا هڅه وکړئ.",
+                "move_to_start": "پیل ته حرکت ورکړئ",
+                "move_to_end": "پای ته حرکت ورکړئ",
+                "message_copied": "پیغام کاپي شو",
+                "clear_history_button": "تاریخ پاک کڕئ",
+                "see_all_on_discover": "ݼولې پایلې وگورئ",
+                "suggested_followups": "نورې پایلې",
+                "welcome_title": "محصول، برانډ و پلورنځي وپلټئ",
+                "welcome_subtitle": "د محصول، برانډ، کټگورۍ یا څانگې په اڕه پوښتنه وکڕئ.",
+                "quick_search_product": "یو محصول پیدا کڕئ",
+                "quick_browse_brands": "محبوب برانډونه وښایئ",
+                "quick_find_business": "نژدې څانگه کومه ده؟",
+                "quick_check_price": "بیه یې څومره ده؟",
+                "history_today": "نن",
+                "history_yesterday": "پرون",
+                "history_earlier": "پخوا",
+                "rename_chat": "نوم بدلول",
+                "close_history": "بندول",
+                "scroll_to_bottom": "ښکته",
+                "send_message": "لیږل",
+                "search_history": "پلټنه...",
+                "no_search_results": "هیڅ پایله ونه موندل شوه",
+                "keyboard_hint": "د لېږلو لپاره Enter · د نوې کرښې لپاره Shift+Enter",
+                "history_pinned": "پین شوي",
+                "pin_chat": "پین کول",
+                "unpin_chat": "پین لرې کول"
+            },
+            "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ"
+        }
+    },
+    "components": {
+        "featured_slider": {
+            "aria_label": "ځانګړي اعلانات",
+            "dot_label": "اعلان :index وښیئ",
+            "view_product": "محصول وګورئ"
+        },
+        "share": {
+            "label": "شریکول",
+            "copied": "لینک کاپي شو",
+            "copy_link": "دا لینک کاپي کړئ"
+        },
+        "cart": {
+            "confirm_add_to_cart": {
+                "title": "په کارټ کې اضافه کول تایید کړئ",
+                "message": "ایا تاسو ډاډه یاست چې دا محصول په خپل کارټ کې اضافه کړئ؟",
+                "cancel_button": "لغوه کول",
+                "confirm_button": "تایید"
+            }
+        }
+    },
+    "store": {
+        "product_card": {
+            "remove_from_cart": "له کارټ څخه لرې کړئ",
+            "add_to_cart": "کارټ ته اضافه کړئ"
+        }
+    },
+    "customer": {
+        "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ"
+    }
+}

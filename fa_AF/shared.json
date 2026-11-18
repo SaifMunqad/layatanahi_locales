@@ -1,0 +1,299 @@
+{
+    "Sales_15day_view": "فروشات 15 روزه",
+    "actions": {
+        "back": "بازگشت",
+        "cancel": "لغو",
+        "close": "بستن",
+        "confirm_delete": "بله، حذف کن",
+        "copy": "کپی",
+        "delete": "حذف",
+        "edit": "ویرایش",
+        "remove": "حذف",
+        "resend_code": "ارسال دوباره کد",
+        "save": "ذخیره",
+        "save_changes": "ذخیره تغییرات",
+        "saving": "در حال ذخیره...",
+        "send_code": "ارسال کد",
+        "verify": "تایید",
+        "warning": "هشدار"
+    },
+    "amount": "مقدار",
+    "general": {
+        "loading_more": "در حال بارگذاری موارد بیشتر...",
+        "total": "مجموع",
+        "final_total": "مجموع نهایی"
+    },
+    "common": {
+        "coming_soon": {
+            "days": "روز",
+            "description": "برای یک تجربه فوق‌العاده آماده شوید!",
+            "fa": "به زودی...",
+            "hours": "ساعت",
+            "minutes": "دقیقه",
+            "seconds": "ثانیه",
+            "title": "به زودی"
+        },
+        "form_errors_title": "لطفاً پیش از ذخیره این موارد را برطرف کنید:",
+        "na": "ناموجود",
+        "notification": "اطلاع",
+        "unsaved_changes": {
+            "confirm": "دور ریختن تغییرات",
+            "message": "شما تغییرات ذخیره نشده دارید. از این صفحه خارج شوید و آنها را از دست بدهید؟",
+            "title": "تغییرات ذخیره نشده دور ریخته شود؟"
+        }
+    },
+    "components": {
+        "media_image": {
+            "change": "تغییر",
+            "remove": "حذف تصویر",
+            "remove_confirm_title": "حذف تصویر؟",
+            "remove_confirm_message": "با این کار تصویر فعلی حذف می‌شود.",
+            "remove_confirm_button": "حذف",
+            "uploading": "در حال آپلود...",
+            "upload_failed": "آپلود ناموفق بود. لطفاً دوباره تلاش کنید.",
+            "save_failed": "ذخیره ناموفق بود. لطفاً دوباره تلاش کنید."
+        },
+        "identity_card": {
+            "verified_badge_label": "تجارت تایید شده",
+            "verified_modal": {
+                "close_button": "بستن",
+                "message": "این تجارت از تاریخ :date تایید شده است.",
+                "title": "تجارت تایید شده",
+                "unknown_date": "تاریخ نامشخص"
+            }
+        },
+        "notifications": {
+            "notifications": "اطلاعیه‌ها",
+            "added": "اضافه شد",
+            "delete": "حذف",
+            "deleted": "حذف شد",
+            "empty": "پیام ندارید",
+            "loading": "در حال بارگذاری...",
+            "loading_more": "در حال بارگذاری موارد بیشتر...",
+            "mark_all_read": "همه را خوانده علامت بزن",
+            "delete_all_read": "حذف همه اعلان‌های خوانده‌شده",
+            "returned": "مسترد شد",
+            "sections": {
+                "order": "سفارش"
+            },
+            "types": {
+                "order": {
+                    "created": {
+                        "body": "از :from_branch حدود :amount :currency_code",
+                        "title": "سفارش جدید"
+                    }
+                }
+            },
+            "updating": "در حال بروزرسانی..."
+        },
+        "photo_browse": {
+            "auth_required": "لازمه لاگین است. لطفاً وارد شوید.",
+            "delete": "حذف",
+            "drag_and_drop": "بکشید و رها کنید",
+            "file_types": "PNG, JPG, GIF تا 200KB / عکس",
+            "or_browse": "یا مرور کنید",
+            "permission_denied": "شما اجازه تغییر این تصویر را ندارید.",
+            "session_expired": "نشست منقضی شده است. صفحه تازه می‌شود...",
+            "to_upload": "برای آپلود",
+            "unsupported_file_type": "نوع فایل آپلود شده پشتیبانی نمی شود.",
+            "upload_failed": "آپلود ناکام ماند",
+            "uploading": "در حال آپلود..."
+        },
+        "sidebar": {
+            "hide": "پنهان"
+        },
+        "tabs": {
+            "more": "بیشتر"
+        }
+    },
+    "customer": {
+        "about": {
+            "about_platform": "اینجا پلتفرم تجارت الکترونیک پیشرفته است که به منظور رفع نیازهای تجاری تاجران و مشتریان در سراسر افغانستان طراحی شده است. این وبسایت با ارائه امکانات گسترده و کاربرپسند، فرآیند خرید و فروش کالاها را برای فروشگاه ها و تاجران آسان تر و سریع تر می کند. با استفاده از این پلتفرم، تاجران می توانند محصولات خود را به صورت آنلاین به نمایش بگذارند، با مشتریان در ارتباط باشند و تراکنش های امن و مطمئن انجام دهند. این وبسایت گامی مهم در جهت توسعه تجارت الکترونیک در افغانستان است و به رشد اقتصادی کشور کمک شایانی خواهد کرد. همچنین، این پلتفرم با توجه به نیازهای خاص بازار افغانستان طراحی شده.",
+            "back_to_sales": "Back to Sales",
+            "download_app": {
+                "download_on": "دانلود کنید از",
+                "get_on": "بدست بیاورید از",
+                "use_anywhere": "همه جا استفاده کنید",
+                "use_anywhere_note": "با سهولت کامل از اپلیکیشن لایتناهی در موبایل استفاده کنید."
+            },
+            "email_description": "برای دسترسی به آخرین اخبار، به روزترین اطلاعات، و جدیدترین تحولات در حوزه های مختلف، می توانید اشتراک کنید.",
+            "email_title": "اشتراک کنید",
+            "privacy_note": "برای دانستن بیشتر در مورد معلومات شما. لطفا سیاست حفظ حریم را ",
+            "read": "مطالعه کنید",
+            "subscribe": "اشتراک",
+            "table": {
+                "ordered_quantity": "Quantity",
+                "product_name": "Product",
+                "sku": "Model",
+                "total_price": "Total",
+                "unit_price": "Price"
+            },
+            "target_platform": "با ایجاد یک محیط تجاری امن و کارآمد، فرصت های جدیدی برای تاجران و فروشندگان سراسر کشور فراهم شود و دسترسی به بازارهای بزرگ تر را تسهیل بخشیم. با این وبسایت، تجارت در افغانستان وارد مرحله جدیدی می شود که در آن سرعت، امنیت و سهولت در اولویت قرار دارد.",
+            "view": {
+                "branch_label": "Branch:",
+                "currency_label": "Currency:",
+                "customer_contact_label": "Customer Contact:",
+                "customer_info": "Customer Info",
+                "customer_invoice": "Customer Sale Invoice",
+                "customer_label": "Customer:",
+                "customer_sale": "Customer Sale",
+                "date_label": "Date:",
+                "external_label": "External",
+                "grand_total_label": "Grand Total:",
+                "internal_invoice": "Internal Sale Invoice",
+                "internal_label": "Internal",
+                "internal_sale": "Internal Sale",
+                "invoice_number_label": "Invoice #:",
+                "invoice_type_label": "Invoice Type:",
+                "issuing_branch_label": "Issuing Branch:",
+                "na": "N/A",
+                "not_found": "Sale Not Found",
+                "not_found_message": "The sale you are looking for does not exist or was deleted or you don't have permission to access it.",
+                "payment_info": "Payment Info",
+                "receiving_branch_info": "Receiving Branch Info",
+                "receiving_branch_label": "Receiving Branch:",
+                "sale_id_label": "Sale ID:",
+                "sale_info": "Sale Info",
+                "status_label": "Status:",
+                "sub_total_label": "Sub Total:",
+                "tax_label": "Tax:",
+                "title": "View Sale",
+                "total_amount_label": "Total Amount:"
+            },
+            "what_is": "چیست؟",
+            "why_created": "چرا ساخته شد؟"
+        },
+        "coming_soon": "به زودی...",
+        "contact": {
+            "description": "صفحه تماس ما به عنوان پلی میان کاربران، فروشندگان و تیم پشتیبانی طراحی شده تا ارتباطات را ساده تر و مؤثرتر کند. از طریق این صفحه می توانید سوالات، پیشنهادات یا مشکلات خود را با ما در میان بگذارید. ما همواره آماده ایم تا به نیازهای شما پاسخ دهیم و تجربه ی بهتری برای شما فراهم کنیم. این صفحه بخشی از تعهد ما به شفافیت و بهبود تجارت الکترونیک در افغانستان است. برای هر سوال یا پیشنهاد، تیم پشتیبانی ما آماده ی همکاری است.",
+            "form_description": "برای تماس با تیم پشتیبانی این فورم را پر کنید",
+            "why": "چرا؟"
+        },
+        "profile": "پروفایل شما",
+        "search_placeholder": "جستوجو کنید",
+        "welcome": "خوش آمدید، مشتری!"
+    },
+    "customer_list": "مشتریان",
+    "customer_nav": {
+        "about": "درباره ما",
+        "back_to_top": "بازگشت به بالا",
+        "contact": "ارتباط با ما",
+        "discover": "جستوجو کنید",
+        "go_to_business": "رفتن به تجارت",
+        "go_to_cart": "رفتن به سبد خرید",
+        "home": "خانه",
+        "language": "زبان",
+        "login": "ورود",
+        "marketplace": "بازار",
+        "products": "محصولات",
+        "go_to_login_page": "رفتن به صفحه ورود"
+    },
+    "daily_activity": "فعالیت های روزانه",
+    "daily_sales": "فروشات روزانه",
+    "daily_sales_views": "Daily Sales views",
+    "daily_view": "مشاهده های روزانه",
+    "description": "یک دنیای محصولات قابل تنظیم را با طراحی های زیبا و تجربه کاربری آسان استفاده کنید، که برای بهبود خرید شما طراحی شده است.",
+    "footer": {
+        "company": {
+            "about": "درباره ما",
+            "company": "شرکت",
+            "jobs": "فرصت‌های شغلی",
+            "join_b2b": "به عنوان تامین‌کننده بپیوندید",
+            "join_store": "به عنوان فروشگاه بپیوندید"
+        },
+        "copyright": "© 2026 ",
+        "help": {
+            "contact": "تماس با ما",
+            "dari": "دری",
+            "faqs": "سوالات متداول",
+            "help": "حل مشکلات",
+            "live_chat": "چت زنده"
+        },
+        "languages": {
+            "dari": "دری",
+            "english": "انگلیسی",
+            "languages": "زبان‌ها",
+            "pashto": "پشتو"
+        },
+        "legal": {
+            "accessibility": "دسترسی‌پذیری",
+            "legal": "قانونی",
+            "privacy": "سیاست حفظ حریم خصوصی",
+            "returns": "سیاست بازگشت کالا",
+            "terms": "شرایط استفاده از خدمات"
+        },
+        "services": {
+            "company_review": "بررسی شرکت",
+            "e_commerce": "تجارت الکترونیکی",
+            "optimisations": "سیاست بازگشت",
+            "services": "خدمات"
+        }
+    },
+    "form": {
+        "company": "شرکت",
+        "email": "ایمیل",
+        "err_phone_required": "لطفا شماره تماس را درست و کامل وارید کنید!",
+        "err_required": "لازمی است!",
+        "firstname": "اسم",
+        "lastname": "تخلص",
+        "message": "پیام",
+        "messages": {
+            "debug": {},
+            "errors": {
+                "required": {
+                    "company": "Company name is required.",
+                    "email": "Email address is required.",
+                    "firstname": "First name is required.",
+                    "lastname": "Last name is required.",
+                    "phone": "Phone number is required."
+                }
+            },
+            "success": {}
+        },
+        "phone": "شماره تماس",
+        "privacy_note": "برای دانستن بیشتر در مورد حریم معلومات تان، لطفاً سیاست حفظ حریم ما را ",
+        "read": "مطالعه کنید",
+        "send": "ارسال"
+    },
+    "inventory_list": "گدام",
+    "layatanahi": "لایتناهی",
+    "monthly_activity": "فعالیت 30 روزه مشتری ها",
+    "product_list": "محصولات",
+    "records": {
+        "Date": "date",
+        "number": "نمبر انوایس",
+        "supplier": "supplier",
+        "total": "total"
+    },
+    "search": {
+        "business_branch": "نمایندگی ها را جستجو کنید...",
+        "essential": "لوازم دفتر را جستجو کنید...",
+        "inventory_branch": "گدام ها را جستجو کنید..."
+    },
+    "store": {
+        "cart": "سبد خرید شما",
+        "product_card": {
+            "add_to_cart": "افزودن به سبد خرید",
+            "buy_now": "سفارش",
+            "like": "لایک",
+            "view": "نمایش جزئیات",
+            "view_business": "مشاهده پروفایل کسب‌وکار",
+            "product": "محصول"
+        },
+        "products": "محصولات ما"
+    },
+    "table": {
+        "actions": "عملیات",
+        "no_data": "هیچ داده‌ای برای نمایش وجود ندارد"
+    },
+    "user_activity": "فعالیت ها",
+    "user_role": "صلاحیت",
+    "view": "نمایش",
+    "view_all": "دیدن همه",
+    "welcome": "خوش آمدید",
+    "pages": {
+        "customer": {
+            "go_to_login_page": "رفتن به صفحه ورود"
+        }
+    }
+}

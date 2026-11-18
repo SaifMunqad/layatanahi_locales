@@ -1,0 +1,10 @@
+{
+    "pages": {
+        "setting": {
+            "addresses": "Addresses",
+            "notifications": "Activity Notifications",
+            "payment_methods": "Payment Methods",
+            "profile": "Your Account"
+        }
+    }
+}

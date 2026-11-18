@@ -1,0 +1,20 @@
+{
+    "pages": {
+        "navigation": {
+            "businesses": "Businesses",
+            "business": "Business",
+            "branch": "Branch",
+            "business_management": "Business Management",
+            "business_settings": "Business settings",
+            "restricted_access": "Restricted Access",
+            "toggle_business_menu": "Toggle business menu",
+            "business_logo": "Business Logo",
+            "quick_pages": "Pages",
+            "customize_pages": "Customize pages",
+            "max_pages_hint": "You can pin up to :count pages in the dropdown.",
+            "reset_default": "Reset to defaults",
+            "pages_error": "Couldn't load your pages.",
+            "retry": "Retry"
+        }
+    }
+}

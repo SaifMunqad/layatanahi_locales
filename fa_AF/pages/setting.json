@@ -1,0 +1,10 @@
+{
+    "pages": {
+        "setting": {
+            "addresses": "آدرس ها",
+            "notifications": "پیام فعالیت",
+            "payment_methods": "نوعیت پرداخت",
+            "profile": "حساب شما"
+        }
+    }
+}

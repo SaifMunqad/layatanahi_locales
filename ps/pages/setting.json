@@ -1,0 +1,10 @@
+{
+    "pages": {
+        "setting": {
+            "addresses": "ادرسونه",
+            "notifications": "د فعالیت پیغامونه",
+            "payment_methods": "د تادیې ډولونه",
+            "profile": "پروفایل"
+        }
+    }
+}

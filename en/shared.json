@@ -1,0 +1,299 @@
+{
+    "Sales_15day_view": "15 Days Sales",
+    "actions": {
+        "back": "Back",
+        "cancel": "Cancel",
+        "close": "Close",
+        "confirm_delete": "Yes, Delete",
+        "copy": "Copy",
+        "delete": "Delete",
+        "edit": "Edit",
+        "remove": "Remove",
+        "resend_code": "Resend Code",
+        "save": "Save",
+        "save_changes": "Save Changes",
+        "saving": "Saving...",
+        "send_code": "Send Code",
+        "verify": "Verify",
+        "warning": "Warning"
+    },
+    "amount": "Amount",
+    "general": {
+        "loading_more": "Loading more...",
+        "total": "Total",
+        "final_total": "Final Total"
+    },
+    "common": {
+        "coming_soon": {
+            "days": "days",
+            "description": "Get ready for an extraordinary experience!",
+            "fa": "Coming soon...",
+            "hours": "hrs",
+            "minutes": "mins",
+            "seconds": "secs",
+            "title": "Coming Soon"
+        },
+        "form_errors_title": "Please fix the following before saving:",
+        "na": "N/A",
+        "notification": "Notification",
+        "unsaved_changes": {
+            "confirm": "Discard changes",
+            "message": "You have edits that were not saved yet. Leave this page and lose them?",
+            "title": "Discard unsaved changes?"
+        }
+    },
+    "components": {
+        "media_image": {
+            "change": "Change",
+            "remove": "Remove image",
+            "remove_confirm_title": "Remove image?",
+            "remove_confirm_message": "This will remove the current image.",
+            "remove_confirm_button": "Remove",
+            "uploading": "Uploading...",
+            "upload_failed": "Upload failed. Please try again.",
+            "save_failed": "Failed to save. Please try again."
+        },
+        "identity_card": {
+            "verified_badge_label": "Verified business",
+            "verified_modal": {
+                "close_button": "Close",
+                "message": "This business has been verified since :date.",
+                "title": "Verified business",
+                "unknown_date": "an unknown date"
+            }
+        },
+        "notifications": {
+            "notifications": "Notifications",
+            "added": "added",
+            "delete": "Delete",
+            "deleted": "deleted",
+            "empty": "No notifications yet.",
+            "loading": "Loading...",
+            "loading_more": "Loading more...",
+            "mark_all_read": "Mark all as read",
+            "delete_all_read": "Delete all read notifications",
+            "returned": "returned",
+            "sections": {
+                "order": "Order"
+            },
+            "types": {
+                "order": {
+                    "created": {
+                        "body": "From :from_branch around :amount :currency_code",
+                        "title": "New Order"
+                    }
+                }
+            },
+            "updating": "updating..."
+        },
+        "photo_browse": {
+            "auth_required": "Authentication required. Please log in.",
+            "delete": "Delete",
+            "drag_and_drop": "Drag and drop",
+            "file_types": "PNG, JPG, GIF up to 200KB / Photo",
+            "or_browse": "or browse",
+            "permission_denied": "You do not have permission to change this image.",
+            "session_expired": "Session expired. Refreshing page...",
+            "to_upload": "to upload",
+            "unsupported_file_type": "The uploaded file type is not supported.",
+            "upload_failed": "Upload failed",
+            "uploading": "Uploading..."
+        },
+        "sidebar": {
+            "hide": "Hide"
+        },
+        "tabs": {
+            "more": "More"
+        }
+    },
+    "customer": {
+        "about": {
+            "about_platform": "This is an advanced e-commerce platform designed to meet the business needs of merchants and customers across Afghanistan. The website offers extensive, user-friendly features to simplify and expedite the buying and selling process for shops and merchants. Through this platform, merchants can showcase their products online, communicate with customers, and conduct secure transactions. This website represents a significant step in developing e-commerce in Afghanistan and will greatly contribute to the country's economic growth. Additionally, the platform is tailored to the specific needs of the Afghan market.",
+            "back_to_sales": "Back to Sales",
+            "download_app": {
+                "download_on": "Download on",
+                "get_on": "Get on",
+                "use_anywhere": "Use anywhere",
+                "use_anywhere_note": "Enjoy seamless use of the Layatanahi app on your mobile device."
+            },
+            "email_description": "Subscribe to receive the latest news, updates, and developments across various fields.",
+            "email_title": "Subscribe",
+            "privacy_note": "To learn more about your information. Please read our privacy policy ",
+            "read": "Read",
+            "subscribe": "Subscribe",
+            "table": {
+                "ordered_quantity": "Quantity",
+                "product_name": "Product",
+                "sku": "Model",
+                "total_price": "Total",
+                "unit_price": "Price"
+            },
+            "target_platform": "By creating a secure and efficient business environment, we aim to provide new opportunities for merchants and sellers nationwide and facilitate access to larger markets. With this website, commerce in Afghanistan enters a new phase where speed, security, and ease are prioritized.",
+            "view": {
+                "branch_label": "Branch:",
+                "currency_label": "Currency:",
+                "customer_contact_label": "Customer Contact:",
+                "customer_info": "Customer Info",
+                "customer_invoice": "Customer Sale Invoice",
+                "customer_label": "Customer:",
+                "customer_sale": "Customer Sale",
+                "date_label": "Date:",
+                "external_label": "External",
+                "grand_total_label": "Grand Total:",
+                "internal_invoice": "Internal Sale Invoice",
+                "internal_label": "Internal",
+                "internal_sale": "Internal Sale",
+                "invoice_number_label": "Invoice #:",
+                "invoice_type_label": "Invoice Type:",
+                "issuing_branch_label": "Issuing Branch:",
+                "na": "N/A",
+                "not_found": "Sale Not Found",
+                "not_found_message": "The sale you are looking for does not exist or was deleted or you don't have permission to access it.",
+                "payment_info": "Payment Info",
+                "receiving_branch_info": "Receiving Branch Info",
+                "receiving_branch_label": "Receiving Branch:",
+                "sale_id_label": "Sale ID:",
+                "sale_info": "Sale Info",
+                "status_label": "Status:",
+                "sub_total_label": "Sub Total:",
+                "tax_label": "Tax:",
+                "title": "View Sale",
+                "total_amount_label": "Total Amount:"
+            },
+            "what_is": "What is it?",
+            "why_created": "Why was it created?"
+        },
+        "coming_soon": "Coming soon...",
+        "contact": {
+            "description": "Our contact page serves as a bridge between users, sellers, and the support team, designed to make communication simpler and more effective. Through this page, you can share your questions, suggestions, or concerns with us. We are always ready to address your needs and provide you with a better experience. This page reflects our commitment to transparency and improving e-commerce in Afghanistan. For any questions or suggestions, our support team is ready to assist.",
+            "form_description": "Fill out this form to contact our support team",
+            "why": "Why?"
+        },
+        "profile": "Your Profile",
+        "search_placeholder": "Search",
+        "welcome": "Welcome, Customer!"
+    },
+    "customer_list": "Customers",
+    "customer_nav": {
+        "about": "About Us",
+        "back_to_top": "Back to top",
+        "contact": "Contact Us",
+        "discover": "Discover",
+        "go_to_business": "Go to Business",
+        "go_to_cart": "Go to Cart",
+        "home": "Home",
+        "language": "Language",
+        "login": "Login",
+        "marketplace": "Marketplace",
+        "products": "Products",
+        "go_to_login_page": "Go to login page"
+    },
+    "daily_activity": "Daily User Activity",
+    "daily_sales": "Daily Sales Chart",
+    "daily_sales_views": "Daily Sales views",
+    "daily_view": "Daily Views",
+    "description": "Explore a world of customizable products with beautiful designs and user-friendly experiences, crafted to enhance your shopping journey.",
+    "footer": {
+        "company": {
+            "about": "About Us",
+            "company": "Company",
+            "jobs": "Career Opportunities",
+            "join_b2b": "Join as a Supplier",
+            "join_store": "Join as a Store"
+        },
+        "copyright": "© 2026 ",
+        "help": {
+            "contact": "Contact Us",
+            "dari": "Dari",
+            "faqs": "FAQs",
+            "help": "Support",
+            "live_chat": "Live Chat"
+        },
+        "languages": {
+            "dari": "Dari",
+            "english": "English",
+            "languages": "Languages",
+            "pashto": "Pashto"
+        },
+        "legal": {
+            "accessibility": "Accessibility",
+            "legal": "Legal",
+            "privacy": "Privacy Policy",
+            "returns": "Return Policy",
+            "terms": "Terms of Service"
+        },
+        "services": {
+            "company_review": "Company Review",
+            "e_commerce": "E-commerce",
+            "optimisations": "Return Policy",
+            "services": "Services"
+        }
+    },
+    "form": {
+        "company": "Company",
+        "email": "Email",
+        "err_phone_required": "Please enter a complete and valid phone number!",
+        "err_required": "Required!",
+        "firstname": "First Name",
+        "lastname": "Last Name",
+        "message": "Message",
+        "messages": {
+            "debug": {},
+            "errors": {
+                "required": {
+                    "company": "Company name is required.",
+                    "email": "Email address is required.",
+                    "firstname": "First name is required.",
+                    "lastname": "Last name is required.",
+                    "phone": "Phone number is required."
+                }
+            },
+            "success": {}
+        },
+        "phone": "Phone Number",
+        "privacy_note": "To learn more about your information, please read our privacy policy ",
+        "read": "Read",
+        "send": "Send"
+    },
+    "inventory_list": "Inventory",
+    "layatanahi": "Layatanahi",
+    "monthly_activity": "30 Days User Activity",
+    "product_list": "Products",
+    "records": {
+        "Date": "date",
+        "number": "invoice number",
+        "supplier": "supplier",
+        "total": "total"
+    },
+    "search": {
+        "business_branch": "search business branches...",
+        "essential": "search store essentials...",
+        "inventory_branch": "search inventory branches..."
+    },
+    "store": {
+        "cart": "Your Cart",
+        "product_card": {
+            "add_to_cart": "Add to Cart",
+            "buy_now": "Order Now",
+            "like": "Like",
+            "view": "View Details",
+            "view_business": "View business profile",
+            "product": "Product"
+        },
+        "products": "Our Products"
+    },
+    "table": {
+        "actions": "Actions",
+        "no_data": "No Data Found"
+    },
+    "user_activity": "Activities",
+    "user_role": "Role",
+    "view": "view",
+    "view_all": "View all",
+    "welcome": "Welcome",
+    "pages": {
+        "customer": {
+            "go_to_login_page": "Go to login page"
+        }
+    }
+}
