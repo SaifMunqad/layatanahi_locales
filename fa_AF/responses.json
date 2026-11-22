@@ -1,0 +1,477 @@
+{
+    "auth": {
+        "success": "با موفقیت خارج شدید."
+    },
+    "bonus_added": "پاداش با موفقیت اضافه شد.",
+    "common": {
+        "action_completed": "عملیات تکمیل شد.",
+        "created": "با موفقیت ایجاد شد.",
+        "deleted": "با موفقیت حذف شد.",
+        "saved": "با موفقیت ذخیره شد.",
+        "unexpected_error": "مشکلی پیش آمد. لطفاً دوباره تلاش کنید.",
+        "updated": "با موفقیت به‌روزرسانی شد."
+    },
+    "components": {
+        "notifications": {
+            "added": "اضافه شد",
+            "deleted": "حذف شد",
+            "operation_failed": "عملیات ناموفق بود. لطفاً دوباره تلاش کنید.",
+            "returned": "مسترد شد",
+            "types": {
+                "order": {
+                    "created": {
+                        "body": "از :from_branch حدود :amount :currency_code",
+                        "title": "سفارش جدید"
+                    }
+                }
+            }
+        },
+        "photo_browse": {
+            "permission_denied": "شما اجازه تغییر این تصویر را ندارید."
+        }
+    },
+    "deduction_added": "کسرات با موفقیت اضافه شد.",
+    "delete_success": "با موفقیت حذف شد.",
+    "layatanahi": "لایتناهی",
+    "pages": {
+        "auth": {
+            "login": {
+                "account_deactivated": "حساب شما غیرفعال شده است. با پشتیبانی تماس بگیرید.",
+                "invalid_credentials": "اطلاعات وارد شده نادرست است!",
+                "passkey_invalid": "کلید عبور ارائه شده شناسایی نشد یا نامعتبر است."
+            },
+            "rate_limit": "تلاش‌ها بیش از حد مجاز شده است. لطفاً پس از ۱۰ دقیقه دوباره تلاش کنید."
+        },
+        "business": {
+            "access": {
+                "activation_required": "حساب یا شعبه تجارتی شما نیاز به پرداخت فیس فعال‌سازی دارد. لطفا با پشتیبانی تماس بگیرید.",
+                "audit": {
+                    "ops": {
+                        "assignment_grant": ":role به :employee تخصیص یافت",
+                        "assignment_revoke": ":role از :employee لغو شد",
+                        "generic": "تغییر دسترسی: :operation",
+                        "permissions_sync": "صلاحیت‌ها همگام شد - نقش: :role",
+                        "role_delete": "نقش حذف شد: :role (:permissions صلاحیت، :assignments تخصیص)",
+                        "role_upsert": "نقش ذخیره شد: :role"
+                    }
+                },
+                "employee_profile_not_resolved": "پروفایل کارمند قابل حل نیست.",
+                "messages": {
+                    "last_admin_cannot_be_removed": "آخرین مدیر دسترسی را نمی‌توان حذف کرد.",
+                    "role_assigned": "نقش تخصیص یافت.",
+                    "role_created": "نقش ایجاد شد.",
+                    "role_deleted": "نقش حذف شد.",
+                    "role_revoked": "نقش لغو شد.",
+                    "role_updated": "نقش به‌روزرسانی شد."
+                },
+                "no_permission": "شما اجازه دسترسی به این بخش را ندارید."
+            },
+            "analytics": {
+                "incomes": "عایدات",
+                "sales": "فروشات"
+            },
+            "api_integrations": {
+                "created": "اعتبارنامه API ایجاد شد.",
+                "oauth_created": "برنامه OAuth 2.0 ایجاد شد.",
+                "oauth_revoked": "برنامه OAuth 2.0 باطل شد.",
+                "revoked": "اعتبارنامه API لغو شد.",
+                "rotated": "کلید API تعویض شد.",
+                "updated": "اعتبارنامه API به‌روزرسانی شد."
+            },
+            "chatbot": {
+                "adjust_hint": "می‌خواهید اول تخفیف یا هزینه اضافی در نظر بگیرید؟ فقط بگویید.",
+                "ask_product_name": "کدام محصول را می‌خواهید بفروشید؟ لطفاً نام محصول را بگویید.",
+                "ask_purchase_price": "بهای تمام‌شده را برای :product چقدر ثبت کنم؟",
+                "ask_quantity": "چند عدد از :product می‌خواهید بفروشید؟",
+                "ask_receiver_name": "این را به چه کسی می‌فروشید؟ لطفاً نام مشتری یا نمایندگی را بگویید.",
+                "ask_supplier_name": "این خرید از کدام تأمین‌کننده است؟ لطفاً نام تأمین‌کننده را بگویید.",
+                "confirm_purchase_prompt": "می‌خواهید این خرید را ثبت کنم؟ تأیید کنید تا ذخیره شود.",
+                "confirm_sale_prompt": "می‌خواهید این فروش را ثبت کنم؟ تأیید کنید تا موجودی کم شود، حساب نمایندگی افزایش یابد و درخواست تأیید برای نمایندگی فرستاده شود.",
+                "draft_expired": "این تأیید دیگر قابل استفاده نیست. لطفاً درخواست را از نو شروع کنید.",
+                "insufficient_stock": "تنها :available عدد از :product موجود است. لطفاً مقدار را کاهش دهید.",
+                "missing_session_context": "اطلاعات نمایندگی یا کارمند شما موجود نیست. لطفاً دوباره وارد شوید.",
+                "multiple_products": "چند محصول مطابق \":product\" پیدا کردم. لطفاً بگویید کدام را منظور دارید:",
+                "no_approval_needed": "نیاز به تأیید ندارد",
+                "not_authorized": "شما اجازه ثبت این را ندارید. لطفاً از یک مدیر با دسترسی به این بخش بخواهید.",
+                "payment_account_invalid": "حساب پرداخت انتخاب‌شده در دسترس نیست یا ارز متفاوتی دارد.",
+                "product_not_found": "محصولی مطابق \":product\" پیدا نکردم. لطفاً نام یا املا دیگری را امتحان کنید.",
+                "product_out_of_stock": "\":product\" در حال حاضر موجود نیست، بنابراین فعلاً قابل فروش نیست.",
+                "purchase_failed": "نتوانستم این خرید را ثبت کنم. دوباره تلاش کنید یا از فورم خرید استفاده کنید.",
+                "purchase_not_found": "خرید پیدا نشد.",
+                "purchase_recorded": "خرید با موفقیت ثبت شد.",
+                "receiver_add_customer_option": "اگر می‌خواهید \":name\" یک مشتری اختصاصی باشد، بگویید \":name\" را به عنوان مشتری اضافه کن.",
+                "receiver_ambiguous": "چند مشتری/نمایندگی مطابق \":name\" پیدا کردم. لطفاً بگویید کدام را منظور دارید.",
+                "receiver_branch_of": "نمایندگی از :business",
+                "receiver_branch_options": "\":name\" با یک کسب‌وکار یا نمایندگی مطابقت دارد. کدام نمایندگی باید این را دریافت کند؟",
+                "receiver_is_customer": "مشتری اختصاصی",
+                "receiver_not_found": "مشتری‌ای با نام \":name\" پیدا نکردم. باید مشتری جدید اضافه کنم یا شخص دیگری را منظور دارید؟",
+                "requires_branch_approval": "نیاز به تأیید نمایندگی دریافت‌کننده دارد",
+                "sale_failed": "نتوانستم این فروش را ثبت کنم. لطفاً جزئیات را بررسی کنید یا از فورم فروش استفاده نمایید.",
+                "sale_recorded": "فروش با موفقیت ثبت شد.",
+                "sale_sent_for_approval": "فروش ثبت شد و برای تأیید به نمایندگی دریافت‌کننده ارسال گردید.",
+                "supplier_ambiguous": "چند تأمین‌کننده مطابق \":supplier\" پیدا کردم. لطفاً بگویید کدام را منظور دارید.",
+                "supplier_not_found": "آن تأمین‌کننده را پیدا نکردم. آیا اول یک تأمین‌کننده جدید اضافه کنم؟",
+                "transaction_cancelled": "باشه، این معامله لغو شد. هیچ چیزی ثبت نشد.",
+                "view_purchase": "مشاهده خرید",
+                "view_sale": "مشاهده فروش"
+            },
+            "components": {
+                "photo_browse": {
+                    "delete_failed": "حذف تصویر ناموفق بود.",
+                    "deleted_successfully": "تصویر با موفقیت حذف شد.",
+                    "duplicate_detected": "این تصویر قبلاً وجود دارد.",
+                    "duplicate_reused": "از تصویر موجود استفاده شد.",
+                    "file_not_found": "فایل تصویر پیدا نشد.",
+                    "image_verification_failed": "تأیید تصویر ناموفق بود.",
+                    "upload_failed": "بارگذاری تصویر ناموفق بود.",
+                    "uploaded_successfully": "تصویر با موفقیت بارگذاری شد.",
+                    "validation_failed": "اعتبارسنجی تصویر ناموفق بود."
+                }
+            },
+            "customer": {
+                "ad_slide": {
+                    "created": "اسلاید تبلیغاتی با موفقیت ایجاد شد.",
+                    "deactivated": "اسلاید تبلیغاتی با موفقیت غیرفعال شد.",
+                    "reordered": "ترتیب اسلایدهای تبلیغاتی با موفقیت به‌روز شد.",
+                    "updated": "اسلاید تبلیغاتی با موفقیت به‌روز شد."
+                },
+                "company": {
+                    "join_request_deleted": "درخواست عضویت با موفقیت حذف شد.",
+                    "join_request_reviewed": "درخواست عضویت با موفقیت بررسی شد.",
+                    "section_updated": "بخش با موفقیت به‌روز شد."
+                },
+                "contact": {
+                    "thanks": "از پیام شما سپاسگزاریم!"
+                },
+                "product": {
+                    "review_saved": "نظر با موفقیت ذخیره شد."
+                },
+                "profile": {
+                    "already_employee": "کاربر قبلاً به عنوان کارمند ثبت شده است",
+                    "preferences_updated": "تنظیمات ترجیحات به‌روز شد!",
+                    "request_approve_failed": "تأیید درخواست ناموفق بود!",
+                    "request_approved": "درخواست با موفقیت تأیید شد!",
+                    "request_not_found": "درخواست پیدا نشد!",
+                    "settings_updated": "تنظیمات به‌روز شد!"
+                }
+            },
+            "finance": {
+                "accounts": "حساب‌ها",
+                "payment_requests": {
+                    "fields": {
+                        "exchange_amount": "مقدار تبادل"
+                    },
+                    "incoming_rejected": "درخواست پرداخت ورودی رد شد.",
+                    "outgoing_rejected": "درخواست پرداخت خروجی رد شد."
+                }
+            },
+            "finance_accounts": {
+                "account_not_found": "حساب یافت نشد.",
+                "added_successfully": "موفقانه اضافه شد!",
+                "capital_update_failed": "بروزرسانی سرمایه حساب ناموفق بود.",
+                "capital_updated_successfully": "سرمایه حساب با موفقیت بروزرسانی شد!",
+                "insufficient_balance": "موجودی حساب شعبه برای این تراکنش کافی نیست.",
+                "update_failed": "بروزرسانی حساب ناموفق بود.",
+                "updated_successfully": "حساب با موفقیت بروزرسانی شد!"
+            },
+            "inventory": {
+                "image": {
+                    "deleted": "تصویر گدام با موفقیت حذف شد.",
+                    "removed": "تصویر انبار با موفقیت حذف شد.",
+                    "updated": "تصویر انبار با موفقیت به‌روزرسانی شد."
+                },
+                "view_product": {
+                    "messages": {
+                        "success": {
+                            "global_updated": "وضعیت عمومی موجودی با موفقیت بروزرسانی شد."
+                        }
+                    }
+                }
+            },
+            "inventory_configuration": {
+                "reasons": {
+                    "added": "اضافه کردن :qty عدد به موجودی گودام",
+                    "combined": ":user_reason (:auto_reason)",
+                    "merged": "مقدار موجودی ادغام شد",
+                    "moved": "انتقال :qty عدد از :from به :to",
+                    "price_changed": "قیمت از :old به :new تغییر کرد",
+                    "reduced": "کاهش :qty عدد از موجودی گودام"
+                }
+            },
+            "inventory_view": {
+                "access_granted": "دسترسی با موفقیت اعطا شد.",
+                "access_revoked": "دسترسی با موفقیت لغو شد."
+            },
+            "presentation": {
+                "branch_create_failed": "ایجاد نمایندگی ناموفق بود",
+                "branch_created": "نمایندگی با موفقیت ایجاد شد",
+                "branch_not_found": "نمایندگی پیدا نشد",
+                "branch_pinned": "نمایندگی با موفقیت پین شد.",
+                "branch_unpinned": "پین نمایندگی با موفقیت برداشته شد.",
+                "branch_update_failed": "به‌روزرسانی نمایندگی ناموفق بود",
+                "branch_updated": "نمایندگی با موفقیت به‌روز شد",
+                "business_update_failed": "به‌روزرسانی فروشگاه ناموفق بود.",
+                "business_updated": "فروشگاه با موفقیت به‌روز شد.",
+                "image_removed": "تصویر فروشگاه با موفقیت حذف شد.",
+                "image_updated": "تصویر فروشگاه با موفقیت به‌روزرسانی شد.",
+                "no_business_session": "فروشگاه در نشست پیدا نشد.",
+                "unable_to_pin": "قادر به پین کردن این نمایندگی نیست.",
+                "unable_to_unpin": "قادر به برداشتن پین این نمایندگی نیست.",
+                "unauthorized_branch_update": "درخواست به‌روزرسانی نمایندگی غیرمجاز!",
+                "unauthorized_business_update": "درخواست به‌روزرسانی فروشگاه غیرمجاز."
+            },
+            "purchase": {
+                "make_purchase": {
+                    "notifications": {
+                        "success_text_fallback": "خرید با موفقیت انجام شد.",
+                        "update_error": "Failed to update purchase. Please check your input and try again.",
+                        "update_success": "Purchase has been updated successfully."
+                    }
+                },
+                "requests": {
+                    "accepted_successfully": "درخواست خرید با موفقیت پذیرفته شد.",
+                    "rejected_successfully": "درخواست خرید با موفقیت رد شد."
+                }
+            },
+            "purchase_records": {
+                "account_name": "حساب",
+                "invoice_number": "نمبر انوایس",
+                "payment_amount": "مقدار پرداخت شده",
+                "payment_success": "پرداخت با موفقیت ثبت شد."
+            },
+            "sale": {
+                "actions": {
+                    "delete_failed": "حذف فروش ناموفق بود."
+                },
+                "messages": {
+                    "creation_failed": "خطا در پردازش ایجاد فروش. لطفاً دوباره تلاش کنید.",
+                    "currency_mismatch": "واحد پول انتخابی باید با واحد پول تمام محصولات انتخاب شده مطابقت داشته باشد.",
+                    "discount_too_high": "تخفیف نمی‌تواند بیشتر از مبلغ کل باشد.",
+                    "final_total_mismatch": "عدم تطابق جمع کل نهایی. لطفاً صفحه را رفرش کرده و دوباره تلاش کنید.",
+                    "insufficient_allocation": "تخصیص موجودی ناکافی برای هویت رکورد: :id.",
+                    "insufficient_stock": "موجودی ناکافی برای محصول: :id.",
+                    "invalid_assignment": "تخصیص محصول نامعتبر در حین پردازش بروزرسانی.",
+                    "invalid_reference": "مرجع محصول نامعتبر است.",
+                    "invalid_reserve": "حساب انتخاب شده برای این واحد پول یا نمایندگی نامعتبر است.",
+                    "invalid_stock": "انتخاب موجودی نامعتبر است.",
+                    "missing_context": "اطلاعات مورد نیاز کسب و کار موجود نیست. لطفاً دوباره وارد شوید.",
+                    "multiple_payments_exist": "این فاکتور دارای چندین پرداخت است و قابل ویرایش نیست.",
+                    "not_available": "یک یا چند محصول انتخاب شده دیگر موجود نیستند.",
+                    "not_editable": "فروش انتخاب شده قابل ویرایش نیست.",
+                    "sell_to_self_error": "شما نمی‌توانید به نمایندگی خودتان بفروشید.",
+                    "successfully_sold": "فروش با موفقیت انجام شد",
+                    "successfully_updated": "فروش با موفقیت بروزرسانی شد",
+                    "total_mismatch": "عدم تطابق مبلغ کل. لطفاً صفحه را رفرش کرده و دوباره تلاش کنید.",
+                    "total_paid_mismatch": "مبلغ کل جدید (:total) نمی‌تواند کمتر از مبلغ پرداخت شده فعلی (:paid) باشد.",
+                    "update_failed": "خطا در پردازش تغییرات فروش انتخاب شده."
+                }
+            },
+            "sale_customers": {
+                "added_successfully": "مشتری با موفقیت اضافه شد!",
+                "deleted": "حذف شد",
+                "view": {
+                    "not_found": "مشتری یافت نشد."
+                }
+            },
+            "sale_records": {
+                "delete_failed": "امکان حذف پرداخت وجود ندارد. ممکن است به یک رکورد بسته یا محدود متصل باشد.",
+                "delete_success": "پرداخت با موفقیت حذف شد."
+            },
+            "store": {
+                "activities": "فعالیت ها",
+                "assets": {
+                    "add_failed": "افزودن دارایی ناموفق بود.",
+                    "added_successfully": "دارایی با موفقیت اضافه شد.",
+                    "disposal_recorded": "اسقاط دارایی با موفقیت ثبت شد.",
+                    "maintenance_added": "سابقه نگهداری با موفقیت ثبت شد.",
+                    "serial_updated": "شماره سریال دارایی با موفقیت به‌روزرسانی شد.",
+                    "transferred_successfully": "دارایی با موفقیت منتقل شد."
+                },
+                "employee": {
+                    "invalid_branch": "شعبه تجارتی نامعتبر است.",
+                    "messages": {
+                        "already_registered": "کاربر قبلاً به عنوان کارمند ثبت شده است.",
+                        "success": "درخواست کارمند با موفقیت ارسال شد.",
+                        "user_not_found": "کاربر پیدا نشد. لطفاً ایمیل و شماره تماس را بررسی کنید."
+                    },
+                    "not_found": "کارمند پیدا نشد."
+                },
+                "employee_edit": {
+                    "messages": {
+                        "updated_successfully": "اطلاعات کارمند با موفقیت بروزرسانی شد."
+                    }
+                },
+                "employee_view": {
+                    "messages": {
+                        "cannot_remove_last_admin": "امکان حذف آخرین مدیر سیستم وجود ندارد.",
+                        "fired_successfully": "کارمند با موفقیت اخراج شد.",
+                        "not_found": "کارمند پیدا نشد.",
+                        "transferred_successfully": "کارمند با موفقیت منتقل شد."
+                    }
+                },
+                "expenses": {
+                    "category_created": "دسته‌بندی مصرف با موفقیت ایجاد شد.",
+                    "created_successfully": "مصرف با موفقیت ثبت شد.",
+                    "creation_failed": "ثبت مصرف ناموفق بود.",
+                    "deleted_successfully": "مصرف با موفقیت حذف شد.",
+                    "update_failed": "به‌روزرسانی مصرف ناموفق بود.",
+                    "updated_successfully": "مصرف با موفقیت به‌روزرسانی شد."
+                },
+                "reports": "راپور ها"
+            },
+            "support": {
+                "attribute": {
+                    "create_failed": "ایجاد ویژگی ناموفق بود.",
+                    "created": "ویژگی با موفقیت ایجاد شد!",
+                    "delete_failed": "حذف ویژگی ناموفق بود.",
+                    "deleted": "ویژگی با موفقیت حذف شد!",
+                    "update_failed": "به‌روزرسانی ویژگی ناموفق بود.",
+                    "updated": "ویژگی با موفقیت به‌روز شد!"
+                },
+                "auth_image": {
+                    "created": "تصویر احراز هویت با موفقیت اضافه شد.",
+                    "deleted": "تصویر احراز هویت با موفقیت حذف شد.",
+                    "updated": "تصویر احراز هویت با موفقیت به‌روزرسانی شد."
+                },
+                "brand": {
+                    "create_failed": "ایجاد برند ناموفق بود.",
+                    "created": "برند با موفقیت ایجاد شد!",
+                    "delete_failed": "حذف برند ناموفق بود.",
+                    "deleted": "برند با موفقیت حذف شد!",
+                    "update_failed": "به‌روزرسانی برند ناموفق بود.",
+                    "updated": "برند با موفقیت به‌روز شد!"
+                },
+                "business": {
+                    "status_updated": "وضعیت فروشگاه با موفقیت به‌روز شد."
+                },
+                "category": {
+                    "create_failed": "ایجاد دسته‌بندی ناموفق بود.",
+                    "created": "دسته‌بندی با موفقیت ایجاد شد!",
+                    "delete_failed": "حذف دسته‌بندی ناموفق بود.",
+                    "deleted": "دسته‌بندی با موفقیت حذف شد!",
+                    "update_failed": "به‌روزرسانی دسته‌بندی ناموفق بود.",
+                    "updated": "دسته‌بندی با موفقیت به‌روز شد!"
+                },
+                "contact": {
+                    "deleted_successfully": "درخواست تماس با موفقیت حذف شد.",
+                    "reply_already_sent": "پاسخ برای این درخواست تماس قبلاً ارسال شده است.",
+                    "reply_sent": "پاسخ با موفقیت ارسال شد.",
+                    "status_updated": "وضعیت درخواست تماس با موفقیت به‌روز شد."
+                },
+                "delivery_team": {
+                    "added_successfully": "عضو تیم توزیع با موفقیت اضافه شد.",
+                    "already_active": "این کاربر همین حالا عضو فعال تیم توزیع است.",
+                    "removed_successfully": "عضو تیم توزیع با موفقیت حذف شد.",
+                    "restored_successfully": "عضو تیم توزیع با موفقیت بازیابی شد."
+                },
+                "employee": {
+                    "deleted_successfully": "کارمند با موفقیت حذف شد",
+                    "restored_successfully": "کارمند با موفقیت بازیابی شد"
+                },
+                "product": {
+                    "create_failed": "ایجاد محصول ناموفق بود.",
+                    "created": "محصول با موفقیت ایجاد شد!",
+                    "delete_failed": "حذف محصول ناموفق بود.",
+                    "deleted": "محصول با موفقیت حذف شد!",
+                    "update_failed": "به‌روزرسانی محصول ناموفق بود.",
+                    "updated": "محصول با موفقیت به‌روز شد!"
+                },
+                "product_variant": {
+                    "created": "واریانت محصول با موفقیت ایجاد شد!",
+                    "updated": "واریانت محصول با موفقیت به‌روز شد!"
+                },
+                "subcategory": {
+                    "create_failed": "ایجاد زیردسته ناموفق بود.",
+                    "created": "زیردسته با موفقیت ایجاد شد!",
+                    "delete_failed": "حذف زیردسته ناموفق بود.",
+                    "deleted": "زیردسته با موفقیت حذف شد!",
+                    "update_failed": "به‌روزرسانی زیردسته ناموفق بود.",
+                    "updated": "زیردسته با موفقیت به‌روز شد!"
+                },
+                "subscription": {
+                    "activated": "اشتراک با موفقیت فعال شد!",
+                    "deleted": "اشتراک با موفقیت حذف شد!",
+                    "updated": "اشتراک با موفقیت به‌روز شد!"
+                },
+                "tax_category": {
+                    "create_failed": "ایجاد دسته‌بندی مالیات ناموفق بود.",
+                    "created": "دسته‌بندی مالیات با موفقیت ایجاد شد!",
+                    "delete_failed": "حذف دسته‌بندی مالیات ناموفق بود.",
+                    "deleted": "دسته‌بندی مالیات با موفقیت حذف شد!",
+                    "update_failed": "به‌روزرسانی دسته‌بندی مالیات ناموفق بود.",
+                    "updated": "دسته‌بندی مالیات با موفقیت به‌روز شد!"
+                },
+                "tickets": {
+                    "email_change_requested": "آدرس ایمیل به‌روزرسانی شد و لینک تأیید به آدرس جدید ارسال گردید.",
+                    "email_change_unavailable": "آدرس ایمیل این حساب قابل تغییر نیست. ممکن است قبلاً تأیید شده یا متعلق به حساب دیگری باشد.",
+                    "reply_sent": "پاسخ شما ارسال شد.",
+                    "reset_link_unavailable": "ارسال لینک بازیابی ممکن نشد. لطفاً تأیید کنید حساب دارای ایمیل تأییدشده است و بعداً دوباره تلاش کنید.",
+                    "status_updated": "وضعیت تیکت به‌روزرسانی شد."
+                },
+                "unit": {
+                    "create_failed": "ایجاد واحد ناموفق بود.",
+                    "created": "واحد با موفقیت ایجاد شد!",
+                    "delete_failed": "حذف واحد ناموفق بود.",
+                    "deleted": "واحد با موفقیت حذف شد!",
+                    "update_failed": "به‌روزرسانی واحد ناموفق بود.",
+                    "updated": "واحد با موفقیت به‌روز شد!"
+                },
+                "user": {
+                    "deleted_successfully": "حساب کاربری با موفقیت حذف شد.",
+                    "restored_successfully": "حساب کاربری با موفقیت بازیابی شد."
+                }
+            }
+        },
+        "customer": {
+            "company_join": {
+                "admin_dept_not_configured": "دیپارتمنت مدیریت تنظیم نشده است.",
+                "already_employee": "شما قبلاً به عنوان کارمند ثبت‌نام شده‌اید و نمی‌توانید درخواست جدیدی برای پیوستن به فروشگاه ارسال کنید.",
+                "already_employee_store": "شما قبلاً در یک شعبه دیگر کارمند هستید و نمی‌توانید این درخواست را ثبت کنید.",
+                "error_message": "هنگام ثبت درخواست شما مشکلی پیش آمد. لطفاً دوباره تلاش کنید یا با پشتیبانی تماس بگیرید.",
+                "success_message": "درخواست پیوستن فروشگاه شما ثبت شد و منتظر بررسی پشتیبانی است. لطفاً بعداً برای بررسی وضعیت دوباره وارد شوید."
+            },
+            "discover": {
+                "purchase": {
+                    "checkout": {
+                        "failed": "ثبت سفارش ناموفق بود. لطفاً دوباره تلاش کنید.",
+                        "success_no_payment": "سفارش با موفقیت ثبت شد. جلسه پرداخت ایجاد نشد.",
+                        "success_with_payment": "سفارش با موفقیت ثبت شد. لطفاً برای پرداخت به افغانی اقدام کنید."
+                    }
+                }
+            },
+            "profile_updated": "پروفایل با موفقیت بروزرسانی شد.",
+            "purchase": {
+                "checkout": {
+                    "errors": {
+                        "only_hesabpay_available": "در حال حاضر فقط پرداخت حساب‌پی در دسترس است.",
+                        "payment_method_not_configured": "روش پرداخت انتخاب‌شده پیکربندی نشده است.",
+                        "product_not_found": "محصول پیدا نشد.",
+                        "shipment_info_required": "اطلاعات ارسال الزامی است."
+                    }
+                }
+            },
+            "support": {
+                "tickets": {
+                    "created": "درخواست پشتیبانی شما ایجاد شد.",
+                    "reply_sent": "پاسخ شما ارسال شد."
+                }
+            }
+        },
+        "general": {
+            "home": "خانه"
+        },
+        "profile": {
+            "privacy": {
+                "data_export_queued_note": "اطلاعات شما پس از ایجاد به ایمیل شما ارسال خواهد شد..."
+            },
+            "requests": {
+                "department_change_page": "صفحه درخواست‌های تغییر بخش",
+                "join_page": "صفحه درخواست‌های پیوستن",
+                "leave_page": "صفحه درخواست‌های ترک"
+            }
+        }
+    },
+    "salary_created": "معاش با موفقیت ایجاد شد.",
+    "salary_payment_posted": "پرداخت معاش با موفقیت ثبت شد.",
+    "salary_slips_generated": "فیش‌های معاش با موفقیت ایجاد شد."
+}

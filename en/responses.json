@@ -1,0 +1,519 @@
+{
+    "auth": {
+        "success": "Signed out successfully."
+    },
+    "bonus_added": "Bonus added successfully.",
+    "common": {
+        "action_completed": "Action completed.",
+        "created": "Created successfully.",
+        "deleted": "Deleted successfully.",
+        "saved": "Saved successfully.",
+        "unexpected_error": "Something went wrong. Please try again.",
+        "updated": "Updated successfully."
+    },
+    "components": {
+        "notifications": {
+            "added": "added",
+            "deleted": "deleted",
+            "operation_failed": "Operation failed. Please try again.",
+            "returned": "returned",
+            "types": {
+                "order": {
+                    "created": {
+                        "body": "From :from_branch around :amount :currency_code",
+                        "title": "New Order"
+                    }
+                }
+            }
+        },
+        "photo_browse": {
+            "permission_denied": "You do not have permission to change this image."
+        }
+    },
+    "deduction_added": "Deduction added successfully.",
+    "delete_success": "Deleted successfully.",
+    "layatanahi": "Layatanahi",
+    "pages": {
+        "auth": {
+            "login": {
+                "account_deactivated": "Your account has been deactivated. Please contact support for assistance.",
+                "invalid_credentials": "Invalid credentials!",
+                "passkey_invalid": "The provided passkey is not recognized or is invalid."
+            },
+            "rate_limit": "Too many attempts. Please try again in 10 minutes."
+        },
+        "business": {
+            "access": {
+                "activation_required": "Activation or payment is required for your business account or branch. Please contact support to activate.",
+                "audit": {
+                    "ops": {
+                        "assignment_grant": "Assigned :role to :employee",
+                        "assignment_revoke": "Revoked :role from :employee",
+                        "generic": "Access change: :operation",
+                        "permissions_sync": "Permissions synced - Role: :role",
+                        "role_delete": "Role deleted: :role (:permissions permissions, :assignments assignments)",
+                        "role_upsert": "Role saved: :role"
+                    }
+                },
+                "employee_profile_not_resolved": "Employee profile could not be resolved.",
+                "messages": {
+                    "last_admin_cannot_be_removed": "The last access administrator cannot be removed.",
+                    "role_assigned": "Role assigned.",
+                    "role_created": "Role created.",
+                    "role_deleted": "Role deleted.",
+                    "role_revoked": "Role revoked.",
+                    "role_updated": "Role updated."
+                },
+                "no_permission": "You do not have permission to access this section."
+            },
+            "analytics": {
+                "incomes": "Incomes",
+                "sales": "Sales"
+            },
+            "api_integrations": {
+                "created": "API credential created.",
+                "oauth_created": "OAuth 2.0 application created.",
+                "oauth_revoked": "OAuth 2.0 application revoked.",
+                "revoked": "API credential revoked.",
+                "rotated": "API key rotated.",
+                "updated": "API credential updated."
+            },
+            "auth": {
+                "passkey": {
+                    "added": "Passkey added successfully.",
+                    "removed": "Passkey removed successfully."
+                }
+            },
+            "chatbot": {
+                "adjust_hint": "Want to add a discount or an extra charge first? Just tell me.",
+                "ask_product_name": "Which product would you like to sell? Please tell me the product name.",
+                "ask_purchase_price": "What cost price should I record for :product?",
+                "ask_quantity": "How many units of :product would you like to sell?",
+                "ask_receiver_name": "Who are you selling this to? Please tell me the customer or branch name.",
+                "ask_supplier_name": "Which supplier is this purchase from? Please tell me the supplier name.",
+                "confirm_purchase_prompt": "Do you want me to record this purchase? Confirm to save it.",
+                "confirm_sale_prompt": "Do you want me to record this sale? Confirm to deduct the stock, credit your branch account, and send the branch approval request.",
+                "draft_expired": "That confirmation is no longer available. Please start the request again.",
+                "insufficient_stock": "Only :available unit(s) of :product are available. Please lower the quantity.",
+                "missing_session_context": "I'm missing your branch or employee context. Please sign in again.",
+                "multiple_products": "I found several products matching \":product\". Please tell me which one you mean:",
+                "no_approval_needed": "No approval needed",
+                "not_authorized": "You don't have permission to record this. Please ask a manager with access to this area.",
+                "payment_account_invalid": "The selected payment account is unavailable or uses a different currency.",
+                "product_not_found": "I couldn't find a product matching \":product\". Please try another name or spelling.",
+                "product_out_of_stock": "\":product\" is currently out of stock, so I can't sell it right now.",
+                "purchase_failed": "I couldn't record that purchase. Please try again or use the purchase form.",
+                "purchase_not_found": "Purchase not found.",
+                "purchase_recorded": "Purchase recorded successfully.",
+                "receiver_add_customer_option": "If \":name\" should be a private customer instead, tell me to add \":name\" as a customer.",
+                "receiver_ambiguous": "I found several customers/branches matching \":name\". Please tell me which one you mean.",
+                "receiver_branch_of": "Branch of :business",
+                "receiver_branch_options": "\":name\" matches a business or branch. Which branch should receive this?",
+                "receiver_is_customer": "Private customer",
+                "receiver_not_found": "I couldn't find a customer named \":name\". Should I add a new customer, or did you mean someone else?",
+                "requires_branch_approval": "Needs the receiving branch's approval",
+                "sale_failed": "I couldn't record that sale. Please check the details or use the sell form.",
+                "sale_recorded": "Sale recorded successfully.",
+                "sale_sent_for_approval": "Sale recorded and sent to the receiving branch for approval.",
+                "supplier_ambiguous": "I found several suppliers matching \":supplier\". Please tell me which one you mean.",
+                "supplier_not_found": "I couldn't find that supplier. Would you like me to add a new supplier first?",
+                "transaction_cancelled": "OK, I've cancelled this transaction. Nothing was recorded.",
+                "view_purchase": "View purchase",
+                "view_sale": "View sale"
+            },
+            "components": {
+                "photo_browse": {
+                    "delete_failed": "Failed to delete image.",
+                    "deleted_successfully": "Image deleted successfully.",
+                    "duplicate_detected": "This image already exists.",
+                    "duplicate_reused": "Existing image reused.",
+                    "file_not_found": "Image file not found.",
+                    "image_verification_failed": "Image verification failed.",
+                    "upload_failed": "Failed to upload image.",
+                    "uploaded_successfully": "Image uploaded successfully.",
+                    "validation_failed": "Image validation failed."
+                }
+            },
+            "customer": {
+                "ad_slide": {
+                    "created": "Ad slide created successfully.",
+                    "deactivated": "Ad slide deactivated successfully.",
+                    "reordered": "Ad slide order updated successfully.",
+                    "updated": "Ad slide updated successfully."
+                },
+                "company": {
+                    "join_request_deleted": "Join request deleted successfully.",
+                    "join_request_reviewed": "Join request reviewed successfully.",
+                    "section_updated": "Section updated successfully."
+                },
+                "contact": {
+                    "thanks": "Thanks for your message!"
+                },
+                "product": {
+                    "review_saved": "Review saved successfully."
+                },
+                "profile": {
+                    "already_employee": "User is already an employee",
+                    "preferences_updated": "Preferences updated!",
+                    "request_approve_failed": "Failed to approve request!",
+                    "request_approved": "Request approved successfully!",
+                    "request_not_found": "Request not found!",
+                    "settings_updated": "Settings updated!"
+                }
+            },
+            "finance": {
+                "accounts": "Accounts",
+                "payment_requests": {
+                    "fields": {
+                        "exchange_amount": "Exchange Amount"
+                    },
+                    "incoming_rejected": "Incoming payment request rejected.",
+                    "outgoing_rejected": "Outgoing payment request rejected."
+                }
+            },
+            "finance_accounts": {
+                "account_not_found": "Account not found.",
+                "added_successfully": "Added Successfully!",
+                "capital_update_failed": "Failed to update account capital.",
+                "capital_updated_successfully": "Account capital updated successfully!",
+                "insufficient_balance": "Insufficient branch account balance for this transaction.",
+                "update_failed": "Failed to update account.",
+                "updated_successfully": "Account updated successfully!"
+            },
+            "inventory": {
+                "image": {
+                    "deleted": "Inventory image deleted successfully.",
+                    "removed": "Inventory image removed successfully.",
+                    "updated": "Inventory image updated successfully."
+                },
+                "view_product": {
+                    "messages": {
+                        "success": {
+                            "global_updated": "Stock global status updated successfully."
+                        }
+                    }
+                }
+            },
+            "inventory_configuration": {
+                "reasons": {
+                    "added": "Added :qty units to stock",
+                    "combined": ":user_reason (:auto_reason)",
+                    "merged": "Merged stock quantities",
+                    "moved": "Moved :qty units from :from to :to",
+                    "price_changed": "Price changed from :old to :new",
+                    "reduced": "Reduced :qty units from stock"
+                }
+            },
+            "inventory_view": {
+                "access_granted": "Access granted successfully.",
+                "access_revoked": "Access revoked successfully."
+            },
+            "presentation": {
+                "branch_create_failed": "Failed to create branch",
+                "branch_created": "Branch created successfully",
+                "branch_not_found": "Branch not found",
+                "branch_pinned": "Branch pinned successfully.",
+                "branch_unpinned": "Branch unpinned successfully.",
+                "branch_update_failed": "Failed to update branch",
+                "branch_updated": "Branch updated successfully",
+                "business_update_failed": "Failed to update business.",
+                "business_updated": "Business updated successfully.",
+                "image_removed": "Business image removed successfully.",
+                "image_updated": "Business image updated successfully.",
+                "no_business_session": "Business not found in session.",
+                "unable_to_pin": "Unable to pin this branch.",
+                "unable_to_unpin": "Unable to unpin this branch.",
+                "unauthorized_branch_update": "Unauthorized branch update request!",
+                "unauthorized_business_update": "Unauthorized business update request."
+            },
+            "purchase": {
+                "actions": {
+                    "locked_cannot_edit": "This purchase is locked and cannot be edited.",
+                    "missing_session_data": "Missing required session data. Please try again.",
+                    "not_found": "Purchase not found.",
+                    "status_updated": "Purchase status updated"
+                },
+                "make_purchase": {
+                    "notifications": {
+                        "success_text_fallback": "Purchase has been made successfully.",
+                        "update_error": "Failed to update purchase. Please check your input and try again.",
+                        "update_success": "Purchase has been updated successfully."
+                    }
+                },
+                "requests": {
+                    "accepted_successfully": "Purchase request accepted successfully.",
+                    "rejected_successfully": "Purchase request rejected successfully."
+                },
+                "supplier": {
+                    "create_failed": "Failed to create supplier.",
+                    "delete_failed": "Failed to delete supplier.",
+                    "deleted_successfully": "Supplier deleted successfully.",
+                    "no_session": "No active business session found.",
+                    "update_failed": "Failed to update supplier.",
+                    "updated_successfully": "Supplier updated successfully"
+                }
+            },
+            "purchase_records": {
+                "account_name": "Account",
+                "delete_failed": "Unable to delete payment. It may be linked to a closed record or restricted.",
+                "delete_success": "Payment deleted successfully.",
+                "invoice_number": "Invoice Number",
+                "payment_amount": "Payment Amount",
+                "payment_success": "Payment recorded successfully."
+            },
+            "sale": {
+                "actions": {
+                    "accept_failed": "Failed to accept orders",
+                    "delete_failed": "Failed to delete sale.",
+                    "deleted_successfully": "Sale deleted successfully.",
+                    "no_valid_orders": "No valid orders found to delete.",
+                    "no_valid_pending_orders": "No valid pending orders found to accept.",
+                    "not_found": "Sale not found",
+                    "order_not_found": "Order not found or you do not have access.",
+                    "orders_accepted": "order(s) accepted successfully.",
+                    "orders_delete_failed": "Failed to delete orders.",
+                    "orders_deleted": "Order(s) deleted successfully.",
+                    "payment_success": "Payment recorded successfully.",
+                    "return_failed": "Failed to process return",
+                    "return_success": "Return processed successfully",
+                    "status_updated": "Sale status updated"
+                },
+                "messages": {
+                    "creation_failed": "Failed to process sale creation. Please try again.",
+                    "currency_mismatch": "Selected currency must match the currency of all selected products.",
+                    "discount_too_high": "The discount cannot be greater than the total amount.",
+                    "final_total_mismatch": "Final total mismatch. Please refresh and try again.",
+                    "insufficient_allocation": "Insufficient stock allocation for record identity: :id.",
+                    "insufficient_stock": "Insufficient stock available for product: :id.",
+                    "invalid_assignment": "Invalid product assignment referenced during payload update processing.",
+                    "invalid_reference": "Product reference is invalid.",
+                    "invalid_reserve": "Selected account is invalid for this currency or branch.",
+                    "invalid_stock": "Invalid stock selection.",
+                    "missing_context": "Missing required business context. Please sign in again.",
+                    "multiple_payments_exist": "This invoice has multiple payments and cannot be edited.",
+                    "not_available": "One or more selected products are not available anymore.",
+                    "not_editable": "The selected sale is not editable.",
+                    "sell_to_self_error": "You cannot sell to your own branch.",
+                    "successfully_sold": "Sold Successfully",
+                    "successfully_updated": "Sale Updated Successfully",
+                    "total_mismatch": "Total amount mismatch. Please refresh and try again.",
+                    "total_paid_mismatch": "The new total amount (:total) cannot be less than the already paid amount (:paid).",
+                    "update_failed": "Failed to process modifications on the selected sale."
+                }
+            },
+            "sale_customers": {
+                "added_successfully": "Customer added successfully!",
+                "deleted": "Deleted!",
+                "view": {
+                    "not_found": "Customer not found."
+                }
+            },
+            "sale_records": {
+                "delete_failed": "Unable to delete payment. It may be linked to a closed record or restricted.",
+                "delete_success": "Payment deleted successfully."
+            },
+            "store": {
+                "activities": "Activities",
+                "assets": {
+                    "add_failed": "Failed to add asset.",
+                    "added_successfully": "Asset added successfully.",
+                    "disposal_recorded": "Asset disposal recorded successfully.",
+                    "maintenance_added": "Maintenance record added successfully.",
+                    "serial_updated": "Asset serial number updated successfully.",
+                    "transferred_successfully": "Asset transferred successfully."
+                },
+                "employee": {
+                    "invalid_branch": "Invalid business branch.",
+                    "messages": {
+                        "already_registered": "User is already registered as an employee.",
+                        "success": "Employee request submitted successfully.",
+                        "user_not_found": "User not found. Please ensure email and phone are correct."
+                    },
+                    "not_found": "Employee not found."
+                },
+                "employee_edit": {
+                    "messages": {
+                        "updated_successfully": "Employee updated successfully!"
+                    }
+                },
+                "employee_view": {
+                    "messages": {
+                        "cannot_remove_last_admin": "Cannot remove the last administrator of the business.",
+                        "fired_successfully": "Employee has been fired successfully.",
+                        "not_found": "Employee not found.",
+                        "transferred_successfully": "Employee has been transferred successfully."
+                    }
+                },
+                "expenses": {
+                    "category_created": "Expense category created successfully.",
+                    "created_successfully": "Expense created successfully.",
+                    "creation_failed": "Failed to create expense.",
+                    "deleted_successfully": "Expense deleted successfully.",
+                    "update_failed": "Failed to update expense.",
+                    "updated_successfully": "Expense updated successfully."
+                },
+                "incomes": {
+                    "category_created": "Income category created successfully!",
+                    "created_successfully": "Income created successfully!",
+                    "deleted_successfully": "Income deleted successfully!",
+                    "updated_successfully": "Income updated successfully!"
+                },
+                "reports": "Reports"
+            },
+            "support": {
+                "attribute": {
+                    "create_failed": "Failed to create attribute.",
+                    "created": "Attribute created successfully!",
+                    "delete_failed": "Failed to delete attribute.",
+                    "deleted": "Attribute deleted successfully!",
+                    "update_failed": "Failed to update attribute.",
+                    "updated": "Attribute updated successfully!"
+                },
+                "auth_image": {
+                    "created": "Authentication image added.",
+                    "deleted": "Authentication image deleted.",
+                    "updated": "Authentication image updated."
+                },
+                "brand": {
+                    "create_failed": "Failed to create brand.",
+                    "created": "Brand created successfully!",
+                    "delete_failed": "Failed to delete brand.",
+                    "deleted": "Brand deleted successfully!",
+                    "update_failed": "Failed to update brand.",
+                    "updated": "Brand updated successfully!"
+                },
+                "business": {
+                    "status_updated": "Business status updated successfully."
+                },
+                "category": {
+                    "create_failed": "Failed to create category.",
+                    "created": "Category created successfully!",
+                    "delete_failed": "Failed to delete category.",
+                    "deleted": "Category deleted successfully!",
+                    "update_failed": "Failed to update category.",
+                    "updated": "Category updated successfully!"
+                },
+                "contact": {
+                    "deleted_successfully": "Contact request deleted successfully.",
+                    "reply_already_sent": "A reply has already been sent for this contact request.",
+                    "reply_sent": "Reply sent successfully.",
+                    "status_updated": "Contact request status updated successfully."
+                },
+                "delivery_team": {
+                    "added_successfully": "Delivery team member added successfully.",
+                    "already_active": "This user is already an active delivery team member.",
+                    "removed_successfully": "Delivery team member removed successfully.",
+                    "restored_successfully": "Delivery team member restored successfully."
+                },
+                "employee": {
+                    "deleted_successfully": "Employee deleted successfully",
+                    "restored_successfully": "Employee restored successfully"
+                },
+                "product": {
+                    "create_failed": "Failed to create product.",
+                    "created": "Product created successfully!",
+                    "delete_failed": "Failed to delete product.",
+                    "deleted": "Product deleted successfully!",
+                    "update_failed": "Failed to update product.",
+                    "updated": "Product updated successfully!"
+                },
+                "product_variant": {
+                    "created": "Product variant created successfully!",
+                    "updated": "Product variant updated successfully!"
+                },
+                "subcategory": {
+                    "create_failed": "Failed to create subcategory.",
+                    "created": "Subcategory created successfully!",
+                    "delete_failed": "Failed to delete subcategory.",
+                    "deleted": "Subcategory deleted successfully!",
+                    "update_failed": "Failed to update subcategory.",
+                    "updated": "Subcategory updated successfully!"
+                },
+                "subscription": {
+                    "activated": "Subscription activated successfully!",
+                    "deleted": "Subscription deleted successfully!",
+                    "updated": "Subscription updated successfully!"
+                },
+                "tax_category": {
+                    "create_failed": "Failed to create tax category.",
+                    "created": "Tax category created successfully!",
+                    "delete_failed": "Failed to delete tax category.",
+                    "deleted": "Tax category deleted successfully!",
+                    "update_failed": "Failed to update tax category.",
+                    "updated": "Tax category updated successfully!"
+                },
+                "tickets": {
+                    "email_change_requested": "The address was updated and a verification link was sent to the new address.",
+                    "email_change_unavailable": "The email address cannot be changed for this account. It may already be verified or belong to another account.",
+                    "reply_sent": "Your reply was sent.",
+                    "reset_link_sent": "A password reset link was sent to the account’s verified email address.",
+                    "reset_link_unavailable": "A reset link could not be sent. Confirm that the account has a verified email address and try again later.",
+                    "status_updated": "Ticket status updated."
+                },
+                "unit": {
+                    "create_failed": "Failed to create unit.",
+                    "created": "Unit created successfully!",
+                    "delete_failed": "Failed to delete unit.",
+                    "deleted": "Unit deleted successfully!",
+                    "update_failed": "Failed to update unit.",
+                    "updated": "Unit updated successfully!"
+                },
+                "user": {
+                    "deleted_successfully": "User account deleted successfully.",
+                    "restored_successfully": "User account restored successfully."
+                }
+            }
+        },
+        "customer": {
+            "company_join": {
+                "admin_dept_not_configured": "Administration department is not configured.",
+                "already_employee": "You are already registered as an employee and cannot create a new business join request.",
+                "already_employee_store": "You are already an employee in another business branch and cannot submit this request.",
+                "error_message": "Something went wrong while submitting your request. Please try again or contact support.",
+                "success_message": "Your business join request has been submitted and is waiting for support review. Please log in again later to check its status."
+            },
+            "discover": {
+                "purchase": {
+                    "checkout": {
+                        "failed": "Failed to create order. Please try again.",
+                        "success_no_payment": "Order created successfully. Payment session could not be created.",
+                        "success_with_payment": "Order created successfully. Please proceed to payment in AFN."
+                    }
+                }
+            },
+            "profile_updated": "Profile updated successfully.",
+            "purchase": {
+                "checkout": {
+                    "errors": {
+                        "only_hesabpay_available": "Only HesabPay payment is available right now.",
+                        "payment_method_not_configured": "Selected payment method is not configured.",
+                        "product_not_found": "Product not found.",
+                        "shipment_info_required": "Shipment information is required."
+                    }
+                }
+            },
+            "support": {
+                "tickets": {
+                    "created": "Your support ticket was created.",
+                    "reply_sent": "Your reply was sent."
+                }
+            }
+        },
+        "general": {
+            "home": "Home"
+        },
+        "profile": {
+            "privacy": {
+                "data_export_queued_note": "Your data will be sent to your email when it's created..."
+            },
+            "requests": {
+                "department_change_page": "Department Change Requests",
+                "join_page": "Join Requests",
+                "leave_page": "Leave Requests"
+            }
+        }
+    },
+    "salary_created": "Salary created successfully.",
+    "salary_payment_posted": "Salary payment posted successfully.",
+    "salary_slips_generated": "Salary slips generated successfully."
+}

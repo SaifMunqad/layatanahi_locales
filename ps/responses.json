@@ -1,0 +1,443 @@
+{
+    "auth": {
+        "success": "په بریالیتوب سره ووتلئ."
+    },
+    "bonus_added": "بخششي په بریالیتوب سره زیاته شوه.",
+    "common": {
+        "action_completed": "کړنه بشپړه شوه.",
+        "created": "په بریالیتوب سره جوړ شو.",
+        "deleted": "په بریالیتوب سره ړنګ شو.",
+        "saved": "په بریالیتوب سره خوندي شو.",
+        "unexpected_error": "یوه ستونزه رامنځته شوه. مهرباني وکړئ بیا هڅه وکړئ.",
+        "updated": "په بریالیتوب سره تازه شو."
+    },
+    "components": {
+        "notifications": {
+            "added": "زیات شوی",
+            "deleted": "ړنګ شوی",
+            "operation_failed": "عملیات ناکام شول. مهرباني وکړئ بیا هڅه وکړئ.",
+            "returned": "بیرته راګرځول شوی",
+            "types": {
+                "order": {
+                    "created": {
+                        "body": "له :from_branch څخه شاوخوا :amount :currency_code",
+                        "title": "نوی سفارش"
+                    }
+                }
+            }
+        },
+        "photo_browse": {
+            "permission_denied": "تاسو د دې انځور د بدلون اجازه نلرئ."
+        }
+    },
+    "deduction_added": "کسرات په بریالیتوب سره زیات شول.",
+    "delete_success": "په بریالیتوب سره ړنګ شو.",
+    "layatanahi": "لایتناهي",
+    "pages": {
+        "auth": {
+            "login": {
+                "account_deactivated": "ستاسو حساب تړل شوی دی.",
+                "invalid_credentials": "ورکړل شوي د ننوتلو معلومات ناسم دي.",
+                "passkey_invalid": "وړاندې شوې پاسکې ونه پېژندل شوه یا ناسمه ده."
+            },
+            "rate_limit": "هڅې ډېرې شوې. مهرباني وکړئ له ۱۰ دقیقو وروسته بیا هڅه وکړئ."
+        },
+        "business": {
+            "access": {
+                "activation_required": "ستاسو سوداګریز حساب یا څانګه د فعالولو فیس تادیې ته اړتیا لري. مهرباني وکړئ د ملاتړ سره اړیکه ونیسئ.",
+                "audit": {
+                    "ops": {
+                        "assignment_grant": ":role :employee ته ورکړل شو",
+                        "assignment_revoke": ":role له :employee څخه لرې شو",
+                        "generic": "د لاسرسي بدلون: :operation",
+                        "permissions_sync": "واکونه همګام شول - رول: :role",
+                        "role_delete": "رول وړنګول شو: :role (:permissions واکونه، :assignments ټاکنې)",
+                        "role_upsert": "رول خوندي شو: :role"
+                    }
+                },
+                "employee_profile_not_resolved": "پروفایل کارمند قابل حل نیست.",
+                "messages": {
+                    "last_admin_cannot_be_removed": "وروستی د لاسرسي مدیر نشي لرې کېدای.",
+                    "role_assigned": "رول وټاکل شو.",
+                    "role_created": "رول جوړ شو.",
+                    "role_deleted": "رول وړنګول شو.",
+                    "role_revoked": "رول ليرې شو.",
+                    "role_updated": "رول تازه شو."
+                },
+                "no_permission": "شما اجازه دسترسی به این بخش را ندارید."
+            },
+            "analytics": {
+                "incomes": "عایدات",
+                "sales": "پلور"
+            },
+            "api_integrations": {
+                "created": "د API سند جوړ شو.",
+                "oauth_created": "OAuth 2.0 پروګرام جوړ شو.",
+                "oauth_revoked": "OAuth 2.0 پروګرام لغوه شو.",
+                "revoked": "د API سند لغوه شو.",
+                "rotated": "د API کیلي بدله شوه.",
+                "updated": "د API سند تازه شو."
+            },
+            "chatbot": {
+                "adjust_hint": "مخکې تخفیف یا اضافي لګښت اضافه کول غواړئ؟ یوازې ووایئ.",
+                "ask_product_name": "کوم محصول غواړئ وپلورئ؟ مهرباني وکړئ د محصول نوم ووایئ.",
+                "ask_purchase_price": "د :product لګښت څومره ثبت کړم؟",
+                "ask_quantity": "د :product څو عددونه غواړئ وپلورئ؟",
+                "ask_receiver_name": "دا چا ته پلورئ؟ مهرباني وکړئ د پیرودونکي یا څانګې نوم ووایئ.",
+                "ask_supplier_name": "دا پیرود له کوم عرضه کوونکي څخه دی؟ مهرباني وکړئ د عرضه کوونکي نوم ووایئ.",
+                "confirm_purchase_prompt": "غواړئ دا پیرود ثبت کړم؟ تایید کړئ چې خوندي شي.",
+                "confirm_sale_prompt": "غواړئ دا پلور ثبت کړم؟ تایید وکړئ چې زېرمه کمه، د څانګې حساب زیات، او د څانګې د تایید غوښتنه واستول شي.",
+                "draft_expired": "دا تایید نور شتون نلري. مهرباني وکړئ غوښتنه بیا پیل کړئ.",
+                "insufficient_stock": "یوازې د :product :available عددونه شتون لري. مهرباني وکړئ مقدار کم کړئ.",
+                "missing_session_context": "ستاسو د څانګې یا کارمند معلومات نشته. مهرباني وکړئ بیا ننوځئ.",
+                "multiple_products": "څو محصولات د \":product\" سره وموندل شول. مهرباني وکړئ ووایئ کوم موخه لري:",
+                "no_approval_needed": "تایید نه غواړي",
+                "not_authorized": "تاسو د دې ثبتولو اجازه نلرئ. مهرباني وکړئ د دې بخش له لاسرسی لرونکي مدیر څخه وغواړئ.",
+                "payment_account_invalid": "ټاکل شوی د تادیې حساب شتون نه لري یا بله کرنسي لري.",
+                "product_not_found": "د \":product\" سره سمون لګ محصول ونه موندل شو. مهرباني وکړئ بل نوم یا ایملا وازمویئ.",
+                "product_out_of_stock": "\":product\" اوس شتون نلري، نو پدې وخت کې نشي پلوریدلی.",
+                "purchase_failed": "زه نشو کولی دا پیرود ثبت کړم. بیا هڅه وکړئ یا د پیرود فورم وکاروئ.",
+                "purchase_not_found": "پیرود ونه موندل شو.",
+                "purchase_recorded": "پیرود په بریالیتوب سره ثبت شو.",
+                "receiver_add_customer_option": "که غواړئ \":name\" شخصي پیرودونکی وي، ووایئ چې \":name\" د پیرودونکي په توګه اضافه کړم.",
+                "receiver_ambiguous": "څو پیرودونکي/څانګې د \":name\" سره وموندل شول. مهرباني وکړئ ووایئ کوم موخه لري.",
+                "receiver_branch_of": "د :business څانګه",
+                "receiver_branch_options": "\":name\" د یوې سوداګرۍ یا څانګې سره سمون لري. کومه څانګه باید دا ترلاسه کړي؟",
+                "receiver_is_customer": "شخصي پیرودونکی",
+                "receiver_not_found": "د \":name\" په نوم پیرودونکی ونه موندل شو. آیا نوی پیرودونکی اضافه کړم یا بل چا موخه لرئ؟",
+                "requires_branch_approval": "د اخیستونکې څانګې تایید غواړي",
+                "sale_failed": "زه نشو کولی دا پلور ثبت کړم. مهرباني وکړئ جزئیات وګورئ یا د پلور فورم وکاروئ.",
+                "sale_recorded": "پلور په بریالیتوب سره ثبت شو.",
+                "sale_sent_for_approval": "پلور ثبت شو او د تایید لپاره اخیستونکې څانګې ته واستول شو.",
+                "supplier_ambiguous": "څو عرضه کوونکي د \":supplier\" سره وموندل شول. مهرباني وکړئ ووایئ کوم موخه لري.",
+                "supplier_not_found": "هغه عرضه کوونکی ونه موندل شو. آیا لومړی نوی عرضه کوونکی اضافه کړم؟",
+                "transaction_cancelled": "ښه، دا معامله لغوه شوه. هیڅ څه ونه ثبت شول.",
+                "view_purchase": "پیرود وګورئ",
+                "view_sale": "پلور وګورئ"
+            },
+            "components": {
+                "photo_browse": {
+                    "delete_failed": "د انځور ړنګول ناکام شول.",
+                    "deleted_successfully": "انځور په بریالیتوب سره ړنګ شو.",
+                    "duplicate_detected": "دا انځور مخکې شتون لري.",
+                    "duplicate_reused": "موجوده انځور بیا وکارول شو.",
+                    "file_not_found": "د انځور فایل ونه موندل شو.",
+                    "image_verification_failed": "د انځور تایید ناکام شو.",
+                    "upload_failed": "د انځور پورته کول ناکام شول.",
+                    "uploaded_successfully": "انځور په بریالیتوب سره پورته شو.",
+                    "validation_failed": "د انځور اعتبارسنجونه ناکامه شوه."
+                }
+            },
+            "customer": {
+                "ad_slide": {
+                    "created": "د اعلان سلایډ په بریالیتوب سره جوړ شو.",
+                    "deactivated": "د اعلان سلایډ په بریالیتوب سره غیر فعال شو.",
+                    "reordered": "د اعلان سلایډونو ترتیب په بریالیتوب سره تازه شو.",
+                    "updated": "د اعلان سلایډ په بریالیتوب سره تازه شو."
+                },
+                "company": {
+                    "join_request_deleted": "د غړیتوب غوښتنه په بریالیتوب سره ړنګه شوه.",
+                    "join_request_reviewed": "د غړیتوب غوښتنه په بریالیتوب سره وکتل شوه.",
+                    "section_updated": "برخه په بریالیتوب سره تازه شوه."
+                },
+                "contact": {
+                    "thanks": "د پیغام لپاره مننه!"
+                },
+                "product": {
+                    "review_saved": "نظر په بریالیتوب سره خوندي شو."
+                },
+                "profile": {
+                    "already_employee": "کارن دمخه د کارمند په توګه ثبت شوی دی",
+                    "preferences_updated": "ترجیحات تازه شول!",
+                    "request_approve_failed": "د غوښتنې منل ناکام شول!",
+                    "request_approved": "غوښتنه په بریالیتوب سره ومنل شوه!",
+                    "request_not_found": "غوښتنه ونه موندل شوه!",
+                    "settings_updated": "تنظیمات تازه شول!"
+                }
+            },
+            "finance": {
+                "accounts": "حسابونه",
+                "payment_requests": {
+                    "fields": {
+                        "exchange_amount": "د تبادلې مقدار"
+                    },
+                    "incoming_rejected": "راغلې د تادیې غوښتنه رد شوه.",
+                    "outgoing_rejected": "لېږل شوې د تادیې غوښتنه رد شوه."
+                }
+            },
+            "finance_accounts": {
+                "account_not_found": "حساب ونه موندل شو.",
+                "added_successfully": "په بریالیتوب سره اضافه شو!",
+                "capital_update_failed": "د حساب د سرمایې تازه کول پاتې راغلل.",
+                "capital_updated_successfully": "د حساب سرمایه په بریالیتوب سره تازه شوه!",
+                "insufficient_balance": "د دې معاملې لپاره د حساب بیلانس کافي نه دی.",
+                "update_failed": "د حساب تازه کول پاتې راغلل.",
+                "updated_successfully": "حساب په بریالیتوب سره تازه شو!"
+            },
+            "inventory": {
+                "image": {
+                    "deleted": "د ګودام انځور په بریالیتوب سره ړنګ شو.",
+                    "removed": "د انبار انځور په بریالیتوب سره لرې شو.",
+                    "updated": "د انبار انځور په بریالیتوب سره تازه شو."
+                },
+                "view_product": {
+                    "messages": {
+                        "success": {
+                            "global_updated": "د موجودي عمومي حالت په بریالیتوب سره تازه شو."
+                        }
+                    }
+                }
+            },
+            "inventory_configuration": {
+                "reasons": {
+                    "added": "ګودام ته د :qty واحدونو اضافه کول",
+                    "combined": ":user_reason (:auto_reason)",
+                    "merged": "د زېرمې مقدارونه یوځای شول",
+                    "moved": "له :from څخه :to ته د :qty واحدونو انتقال",
+                    "price_changed": "قیمت له :old څخه :new ته بدل شو",
+                    "reduced": "له ګودام څخه د :qty واحدونو کمول"
+                }
+            },
+            "presentation": {
+                "branch_create_failed": "د څانګې جوړول ناکام شول",
+                "branch_created": "څانګه په بریالیتوب سره جوړه شوه",
+                "branch_not_found": "څانګه ونه موندل شوه",
+                "branch_pinned": "څانګه په بریالیتوب سره پن شوه.",
+                "branch_unpinned": "د څانګې پن په بریالیتوب سره لرې شو.",
+                "branch_update_failed": "د څانګې تازه کول ناکام شول",
+                "branch_updated": "څانګه په بریالیتوب سره تازه شوه",
+                "business_update_failed": "د سوداګرۍ تازه کول ناکام شول.",
+                "business_updated": "سوداګري په بریالیتوب سره تازه شوه.",
+                "image_removed": "د سوداګرۍ انځور په بریالیتوب سره لرې شو.",
+                "image_updated": "د سوداګرۍ انځور په بریالیتوب سره تازه شو.",
+                "no_business_session": "سوداګري په ناسته کې ونه موندل شوه.",
+                "unable_to_pin": "د دې څانګې پن کول ممکن نه دي.",
+                "unable_to_unpin": "د دې څانګې پن لرې کول ممکن نه دي.",
+                "unauthorized_branch_update": "د څانګې د تازه کولو غیرمجاز غوښتنه!",
+                "unauthorized_business_update": "د سوداګرۍ د تازه کولو غیرمجاز غوښتنه."
+            },
+            "purchase": {
+                "make_purchase": {
+                    "notifications": {
+                        "success_text_fallback": "پیرود په بریالیتوب سره ترسره شو.",
+                        "update_error": "د پیرود تازه کول پاتې راغلل. مهرباني وکړئ معلومات مو وګورئ او بیا هڅه وکړئ.",
+                        "update_success": "پیرود په بریالیتوب سره تازه شو."
+                    }
+                },
+                "requests": {
+                    "accepted_successfully": "د پیرود غوښتنه په بریالیتوب سره ومنل شوه.",
+                    "rejected_successfully": "د پیرود غوښتنه په بریالیتوب سره رد شوه."
+                }
+            },
+            "purchase_records": {
+                "account_name": "حساب",
+                "invoice_number": "د انوایس شمیره",
+                "payment_amount": "تادیه شوی مقدار",
+                "payment_success": "تادیه په بریالیتوب سره ثبت شوه."
+            },
+            "sale": {
+                "actions": {
+                    "delete_failed": "د پلور ړنګول ناکام شول."
+                }
+            },
+            "sale_customers": {
+                "added_successfully": "پېرودونکی په بریالیتوب سره اضافه شو!",
+                "deleted": "پاک شو",
+                "view": {
+                    "not_found": "پېرودونکی ونه موندل شو."
+                }
+            },
+            "sale_records": {
+                "delete_failed": "د تادیې ړنګول ممکن نه دي. دا ممکن د تړل شوي یا محدود ریکارډ سره تړاو ولري.",
+                "delete_success": "تادیه په بریالیتوب سره ړنګ شوه."
+            },
+            "store": {
+                "activities": "فعالیتونه",
+                "assets": {
+                    "add_failed": "د شتمنۍ زیاتول ناکام شول.",
+                    "added_successfully": "شتمني په بریالیتوب سره زیاته شوه.",
+                    "disposal_recorded": "د شتمنۍ له منځه وړل په بریالیتوب سره ثبت شول.",
+                    "maintenance_added": "د ساتنې ریکارډ په بریالیتوب سره زیات شو.",
+                    "serial_updated": "د شتمنۍ سیریل شمېره په بریالیتوب سره تازه شوه.",
+                    "transferred_successfully": "شتمني په بریالیتوب سره ولیږدول شوه."
+                },
+                "employee": {
+                    "invalid_branch": "ناسمه سوداګریزه څانګه.",
+                    "messages": {
+                        "already_registered": "کارن لا دمخه د کارمند په حیث ثبت شوی دی.",
+                        "success": "د کارمند غوښتنه بریالۍ وسپارل شوه.",
+                        "user_not_found": "کارن ونه موندل شو. مهرباني وکړئ ایمیل او شمېره وګورئ."
+                    },
+                    "not_found": "کارمند ونه موندل شو."
+                },
+                "employee_edit": {
+                    "messages": {
+                        "updated_successfully": "د کارمند معلومات په بریالیتوب سره نوي شول."
+                    }
+                },
+                "employee_view": {
+                    "messages": {
+                        "cannot_remove_last_admin": "د سوداګرۍ د وروستي مدیر لرې کول امکان نلري.",
+                        "fired_successfully": "کارمند په بریالیتوب سره له دندې ګوښه شو.",
+                        "not_found": "کارمند پیدا نه شو.",
+                        "transferred_successfully": "کارمند په بریالیتوب سره انتقال شو."
+                    }
+                },
+                "expenses": {
+                    "category_created": "د لګښت کټګوري په بریالیتوب سره جوړه شوه.",
+                    "created_successfully": "لګښت په بریالیتوب سره ثبت شو.",
+                    "creation_failed": "د لګښت ثبتول ناکام شول.",
+                    "deleted_successfully": "لګښت په بریالیتوب سره ړنګ شو.",
+                    "update_failed": "د لګښت تازه کول ناکام شول.",
+                    "updated_successfully": "لګښت په بریالیتوب سره تازه شو."
+                },
+                "reports": "راپورونه"
+            },
+            "support": {
+                "attribute": {
+                    "create_failed": "د ځانګړتیا جوړول ناکام شول.",
+                    "created": "ځانګړتیا په بریالیتوب سره جوړه شوه!",
+                    "delete_failed": "د ځانګړتیا ړنګول ناکام شول.",
+                    "deleted": "ځانګړتیا په بریالیتوب سره ړنګه شوه!",
+                    "update_failed": "د ځانګړتیا تازه کول ناکام شول.",
+                    "updated": "ځانګړتیا په بریالیتوب سره تازه شوه!"
+                },
+                "auth_image": {
+                    "created": "د تصدیق انځور په بریالیتوب سره اضافه شو.",
+                    "deleted": "د تصدیق انځور په بریالیتوب سره ړنګ شو.",
+                    "updated": "د تصدیق انځور په بریالیتوب سره تازه شو."
+                },
+                "brand": {
+                    "create_failed": "د برانډ جوړول ناکام شول.",
+                    "created": "برانډ په بریالیتوب سره جوړ شو!",
+                    "delete_failed": "د برانډ ړنګول ناکام شول.",
+                    "deleted": "برانډ په بریالیتوب سره ړنګ شو!",
+                    "update_failed": "د برانډ تازه کول ناکام شول.",
+                    "updated": "برانډ په بریالیتوب سره تازه شو!"
+                },
+                "business": {
+                    "status_updated": "د سوداګرۍ حالت په بریالیتوب سره تازه شو."
+                },
+                "category": {
+                    "create_failed": "د کټګورۍ جوړول ناکام شول.",
+                    "created": "کټګوري په بریالیتوب سره جوړه شوه!",
+                    "delete_failed": "د کټګورۍ ړنګول ناکام شول.",
+                    "deleted": "کټګوري په بریالیتوب سره ړنګه شوه!",
+                    "update_failed": "د کټګورۍ تازه کول ناکام شول.",
+                    "updated": "کټګوري په بریالیتوب سره تازه شوه!"
+                },
+                "contact": {
+                    "deleted_successfully": "د اړیکې غوښتنه په بریالیتوب سره ړنګه شوه.",
+                    "reply_already_sent": "د دې اړیکې غوښتنې ته مخکې ځواب لېږل شوی دی.",
+                    "reply_sent": "ځواب په بریالیتوب سره ولېږل شو.",
+                    "status_updated": "د اړیکې غوښتنې حالت په بریالیتوب سره تازه شو."
+                },
+                "delivery_team": {
+                    "added_successfully": "د لېږد ډلې غړی په بریالیتوب سره اضافه شو.",
+                    "already_active": "دا کارن لا دمخه د لېږد ډلې فعال غړی دی.",
+                    "removed_successfully": "د لېږد ډلې غړی په بریالیتوب سره لرې شو.",
+                    "restored_successfully": "د لېږد ډلې غړی په بریالیتوب سره بیرته راوستل شو."
+                },
+                "employee": {
+                    "deleted_successfully": "کارمند په بریالیتوب سره ړنګ شو",
+                    "restored_successfully": "کارمند په بریالیتوب سره بیرته راوستل شو"
+                },
+                "product": {
+                    "create_failed": "د محصول جوړول ناکام شول.",
+                    "created": "محصول په بریالیتوب سره جوړ شو!",
+                    "delete_failed": "د محصول ړنګول ناکام شول.",
+                    "deleted": "محصول په بریالیتوب سره ړنګ شو!",
+                    "update_failed": "د محصول تازه کول ناکام شول.",
+                    "updated": "محصول په بریالیتوب سره تازه شو!"
+                },
+                "product_variant": {
+                    "created": "د محصول واریانټ په بریالیتوب سره جوړ شو!",
+                    "updated": "د محصول واریانټ په بریالیتوب سره تازه شو!"
+                },
+                "subcategory": {
+                    "create_failed": "د فرعي کټګورۍ جوړول ناکام شول.",
+                    "created": "فرعي کټګوري په بریالیتوب سره جوړه شوه!",
+                    "delete_failed": "د فرعي کټګورۍ ړنګول ناکام شول.",
+                    "deleted": "فرعي کټګوري په بریالیتوب سره ړنګه شوه!",
+                    "update_failed": "د فرعي کټګورۍ تازه کول ناکام شول.",
+                    "updated": "فرعي کټګوري په بریالیتوب سره تازه شوه!"
+                },
+                "subscription": {
+                    "activated": "ګډون په بریالیتوب سره فعال شو!",
+                    "deleted": "ګډون په بریالیتوب سره ړنګ شو!",
+                    "updated": "ګډون په بریالیتوب سره تازه شو!"
+                },
+                "tax_category": {
+                    "create_failed": "د مالیې کټګورۍ جوړول ناکام شول.",
+                    "created": "د مالیې کټګوري په بریالیتوب سره جوړه شوه!",
+                    "delete_failed": "د مالیې کټګورۍ ړنګول ناکام شول.",
+                    "deleted": "د مالیې کټګوري په بریالیتوب سره ړنګه شوه!",
+                    "update_failed": "د مالیې کټګورۍ تازه کول ناکام شول.",
+                    "updated": "د مالیې کټګوري په بریالیتوب سره تازه شوه!"
+                },
+                "tickets": {
+                    "email_change_requested": "برېښنالیک بدل شو او د تایید لینک نوي ادرس ته ولېږل شو.",
+                    "email_change_unavailable": "د دې حساب برېښنالیک نه شي بدلیدای. کېدای شي مخکې تایید شوی وي یا له بل حساب سره تړلی وي.",
+                    "reply_sent": "ستاسو ځواب ولېږل شو.",
+                    "reset_link_sent": "د پټنوم د بیا تنظیم لینک د حساب تایید شوي برېښنالیک ته ولېږل شو.",
+                    "reset_link_unavailable": "د بیا تنظیم لینک ونه لېږل شو. د حساب تایید شوی برېښنالیک وګورئ او وروسته بیا هڅه وکړئ.",
+                    "status_updated": "د غوښتنې حالت تازه شو."
+                },
+                "unit": {
+                    "create_failed": "د واحد جوړول ناکام شول.",
+                    "created": "واحد په بریالیتوب سره جوړ شو!",
+                    "delete_failed": "د واحد ړنګول ناکام شول.",
+                    "deleted": "واحد په بریالیتوب سره ړنګ شو!",
+                    "update_failed": "د واحد تازه کول ناکام شول.",
+                    "updated": "واحد په بریالیتوب سره تازه شو!"
+                },
+                "user": {
+                    "deleted_successfully": "د کارن حساب په بریالیتوب سره ړنګ شو.",
+                    "restored_successfully": "د کارن حساب په بریالیتوب سره بیرته راوستل شو."
+                }
+            }
+        },
+        "customer": {
+            "company_join": {
+                "admin_dept_not_configured": "اداري ډیپارټمنټ تنظیم شوی نه دی.",
+                "already_employee": "تاسو دمخه د کارمند په توګه راجستر شوي یاست او نشئ کولی د سوداګرۍ سره د یوځای کیدو نوې غوښتنه وسپارئ.",
+                "already_employee_store": "تاسو دمخه په بلې څانګه کې کارمند یاست او نشئ کولی دا غوښتنه وسپارئ.",
+                "error_message": "ستاسو د غوښتنې سپارلو پرمهال کومه ستونزه رامنځته شوه. مهرباني وکړئ بیا هڅه وکړئ یا له ملاتړ سره اړیکه ونیسئ.",
+                "success_message": "ستاسو د سوداګرۍ سره د یوځای کیدو غوښتنه سپارل شوې او د ملاتړ ټیم بیاکتنې ته انتظار باسي. مهرباني وکړئ وروسته بیا ننوځئ ترڅو خپل حالت وګورئ."
+            },
+            "profile_updated": "پروفایل په بریالیتوب سره تازه شو.",
+            "purchase": {
+                "checkout": {
+                    "errors": {
+                        "only_hesabpay_available": "اوس مهال یوازې د حساب‌پې تادیه شتون لري.",
+                        "payment_method_not_configured": "ټاکل شوې د تادیې طریقه نه ده تنظیم شوې.",
+                        "product_not_found": "محصول ونه موندل شو.",
+                        "shipment_info_required": "د لېږد معلومات اړین دي."
+                    }
+                }
+            },
+            "support": {
+                "tickets": {
+                    "created": "ستاسو د ملاتړ غوښتنه جوړه شوه.",
+                    "reply_sent": "ستاسو ځواب ولېږل شو."
+                }
+            }
+        },
+        "general": {
+            "home": "کور"
+        },
+        "profile": {
+            "privacy": {
+                "data_export_queued_note": "ستاسو معلومات به ستاسو بریښنالیک ته واستول شي کله چې رامینځته شي..."
+            },
+            "requests": {
+                "department_change_page": "د څانګې د بدلون غوښتنې",
+                "join_page": "د یوځای کیدو غوښتنې",
+                "leave_page": "د پریښودو غوښتنې"
+            }
+        }
+    },
+    "salary_created": "معاش په بریالیتوب سره جوړ شو.",
+    "salary_payment_posted": "د معاش تادیه په بریالیتوب سره ثبت شوه.",
+    "salary_slips_generated": "د معاش سلپونه په بریالیتوب سره جوړ شول."
+}
