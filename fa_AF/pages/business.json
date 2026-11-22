@@ -1808,7 +1808,10 @@
                         "refunded": "بازپرداخت شده",
                         "closed": "بسته شده",
                         "partial": "جزئی",
-                        "partially_paid": "پرداخت جزئی"
+                        "partially_paid": "پرداخت جزئی",
+                        "correct": "درست",
+                        "invalid_signature": "امضای نامعتبر",
+                        "unsettled": "تسویه‌نشده"
                     },
                     "columns": {
                         "reference": "مرجع",
@@ -1825,7 +1828,14 @@
                         "action": "عملکرد",
                         "user": "کاربر",
                         "orders": "سفارش‌ها",
-                        "when": "زمان"
+                        "when": "زمان",
+                        "result": "نتیجه",
+                        "message": "پیام",
+                        "sender_account": "حساب فرستنده",
+                        "transaction_id": "شناسه تراکنش",
+                        "order_user_id": "شناسه سفارش / کاربر",
+                        "signature": "امضا",
+                        "settlement": "تسویه"
                     },
                     "detail": {
                         "checkout_id": "شناسه پرداخت",
@@ -1843,7 +1853,21 @@
                         "ip_address": "آدرس IP",
                         "recorded_at": "زمان ثبت",
                         "employee": "کارمند",
-                        "currency": "واحد"
+                        "currency": "واحد",
+                        "webhook_id": "شناسه وب‌هوک",
+                        "gateway": "درگاه",
+                        "endpoint": "نقطه پایانی",
+                        "result": "نتیجه",
+                        "status_code": "کد وضعیت",
+                        "message": "پیام",
+                        "sender_account": "حساب فرستنده",
+                        "transaction_id": "شناسه تراکنش",
+                        "order_user_id": "شناسه سفارش / کاربر",
+                        "amount": "مبلغ",
+                        "signature": "امضا",
+                        "signature_verified_at": "زمان بررسی امضا",
+                        "settlement": "تسویه",
+                        "settled_at": "زمان تسویه"
                     },
                     "ui": {
                         "close": "بستن",
@@ -1860,6 +1884,8 @@
                         "noun_checkouts": "پرداخت‌ها",
                         "noun_logs": "گزارش‌ها",
                         "noun_activities": "فعالیت‌ها",
+                        "noun_webhooks": "وب‌هوک‌ها",
+                        "view_details": "مشاهده جزئیات",
                         "checkouts_title": "پرداخت‌ها",
                         "checkouts_info": "پرداخت‌های آنلاین تسویه‌شده توسط درگاه پرداخت، جدیدترین درخواست ابتدا.",
                         "checkouts_search": "جستجوی مرجع، درگاه یا وضعیت...",
@@ -1881,7 +1907,29 @@
                         "activities_empty_filtered": "هیچ فعالیت پرداختی با این فیلترها منطبق نیست.",
                         "checkout_modal_title": "پرداخت #:id",
                         "checkoutlog_modal_title": "گزارش پرداخت #:id",
-                        "activity_modal_title": "فعالیت #:id — :action"
+                        "activity_modal_title": "فعالیت #:id — :action",
+                        "webhooks_title": "وب‌هوک‌های حساب‌پی",
+                        "webhooks_info": "تماس‌های ورودی وب‌هوک حساب‌پی (موفق و خطا) برای بررسی امضا و اصلاح تسویه درگاه ثبت می‌شوند.",
+                        "webhooks_search": "جستجو",
+                        "webhooks_search_placeholder": "شناسه تراکنش، سفارش، فرستنده یا پیام",
+                        "webhooks_apply_search": "جستجو",
+                        "webhooks_empty": "هیچ گزارش وب‌هوکی یافت نشد.",
+                        "webhooks_empty_filtered": "هیچ گزارش وب‌هوکی با این فیلترها منطبق نیست.",
+                        "webhook_modal_title": "وب‌هوک #:id — :gateway",
+                        "webhook_modal_desc": "داده دریافتی وب‌هوک. امضای خام مخفی بوده و در سرور بررسی می‌شود.",
+                        "webhook_reverify_action": "بررسی مجدد امضا",
+                        "webhook_reverify_short": "بررسی",
+                        "webhook_settle_action": "تسویه سفارش",
+                        "webhook_settle_short": "تسویه",
+                        "webhook_settle_confirm_title": "تسویه سفارش از وب‌هوک؟",
+                        "webhook_settle_confirm_message": "این عملیات سفارش مرتبط (:order) و فاکتور تراکنش :transaction را به‌عنوان پرداخت‌شده ثبت می‌کند.",
+                        "webhook_signature_valid": "امضا تأیید شد: درست است.",
+                        "webhook_signature_invalid": "بررسی امضا ناموفق بود: امضای نامعتبر.",
+                        "webhook_already_settled": "این وب‌هوک قبلاً تسویه شده است.",
+                        "webhook_settle_requires_valid_signature": "تسویه ممکن نیست: ابتدا باید امضا به‌عنوان درست تأیید شود.",
+                        "webhook_settle_requires_success": "امکان تسویه وب‌هوک ناموفق/خطا وجود ندارد.",
+                        "webhook_settle_no_match": "سفارش یا فاکتور منطبق با این وب‌هوک پیدا نشد.",
+                        "webhook_settled_success": "سفارش‌ها (:orders) و فاکتورها (:invoices) تسویه شدند."
                     }
                 }
             },

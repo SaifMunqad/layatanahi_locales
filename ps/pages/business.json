@@ -1806,7 +1806,10 @@
                         "refunded": "بېرته ورکړل شوی",
                         "closed": "تړلی",
                         "partial": "قسمي",
-                        "partially_paid": "قسمي ورکړل شوی"
+                        "partially_paid": "قسمي ورکړل شوی",
+                        "correct": "سم",
+                        "invalid_signature": "ناسم لاسلیک",
+                        "unsettled": "نه دی تصفیه شوی"
                     },
                     "columns": {
                         "reference": "رفرنس",
@@ -1823,7 +1826,14 @@
                         "action": "کړنه",
                         "user": "کارونکی",
                         "orders": "غورځنګونه",
-                        "when": "کله"
+                        "when": "کله",
+                        "result": "پایله",
+                        "message": "پیغام",
+                        "sender_account": "د لېږونکي حساب",
+                        "transaction_id": "د راکړې ورکړې پېژندنه",
+                        "order_user_id": "د فرمایش / کارونکي پېژندنه",
+                        "signature": "لاسلیک",
+                        "settlement": "تصفیه"
                     },
                     "detail": {
                         "checkout_id": "د تادیې پېژندنه",
@@ -1841,7 +1851,21 @@
                         "ip_address": "IP پته",
                         "recorded_at": "د ثبت وخت",
                         "employee": "کارمند",
-                        "currency": "سکه"
+                        "currency": "سکه",
+                        "webhook_id": "د وېب‌هوک پېژندنه",
+                        "gateway": "گیټ‌وی",
+                        "endpoint": "پای ټکی",
+                        "result": "پایله",
+                        "status_code": "د حالت کوډ",
+                        "message": "پیغام",
+                        "sender_account": "د لېږونکي حساب",
+                        "transaction_id": "د راکړې ورکړې پېژندنه",
+                        "order_user_id": "د فرمایش / کارونکي پېژندنه",
+                        "amount": "مبلغ",
+                        "signature": "لاسلیک",
+                        "signature_verified_at": "د لاسلیک د تایید وخت",
+                        "settlement": "تصفیه",
+                        "settled_at": "د تصفیې وخت"
                     },
                     "ui": {
                         "close": "بندول",
@@ -1858,6 +1882,8 @@
                         "noun_checkouts": "تادیې",
                         "noun_logs": "لاګونه",
                         "noun_activities": "فعالیتونه",
+                        "noun_webhooks": "وېب‌هوکونه",
+                        "view_details": "جزیات کتل",
                         "checkouts_title": "تادیې",
                         "checkouts_info": "آنلاین تادیې چې د گیټ‌وی لخوا ترتیب شوي، نوې غوښتنه لومړی.",
                         "checkouts_search": "د رفرنس، گیټ‌وی یا حالت له مخې لټون...",
@@ -1879,7 +1905,29 @@
                         "activities_empty_filtered": "هیڅ د تادیې فعالیت د دې فلټرونو سره سمونه نه کوي.",
                         "checkout_modal_title": "تادیه #:id",
                         "checkoutlog_modal_title": "د تادیې لاګ #:id",
-                        "activity_modal_title": "فعالیت #:id — :action"
+                        "activity_modal_title": "فعالیت #:id — :action",
+                        "webhooks_title": "د حساب‌پی وېب‌هوکونه",
+                        "webhooks_info": "د حساب‌پی راتلونکي وېب‌هوک اړیکې (بریالۍ او تېروتنې) د لاسلیک تایید او د گیټ‌وی د تصفیې د سمون لپاره ثبت کیږي.",
+                        "webhooks_search": "لټون",
+                        "webhooks_search_placeholder": "د راکړې ورکړې پېژندنه، فرمایش، لېږونکی یا پیغام",
+                        "webhooks_apply_search": "لټون",
+                        "webhooks_empty": "هیڅ د وېب‌هوک لاګ ونه موندل شو.",
+                        "webhooks_empty_filtered": "هیڅ د وېب‌هوک لاګ د دې فلټرونو سره سمون نه خوري.",
+                        "webhook_modal_title": "وېب‌هوک #:id — :gateway",
+                        "webhook_modal_desc": "ترلاسه شوی وېب‌هوک پیغام. اصلي لاسلیک پټ دی او پر سرور تایید کیږي.",
+                        "webhook_reverify_action": "لاسلیک بیا تایید کړئ",
+                        "webhook_reverify_short": "تایید",
+                        "webhook_settle_action": "فرمایش تصفیه کړئ",
+                        "webhook_settle_short": "تصفیه",
+                        "webhook_settle_confirm_title": "له وېب‌هوک څخه فرمایش تصفیه شي؟",
+                        "webhook_settle_confirm_message": "دا به اړوند فرمایش (:order) او د راکړې ورکړې (:transaction) بل د ورکړل شوي په توګه ثبت کړي.",
+                        "webhook_signature_valid": "لاسلیک تایید شو: سم دی.",
+                        "webhook_signature_invalid": "د لاسلیک تایید ناکام شو: ناسم لاسلیک.",
+                        "webhook_already_settled": "دا وېب‌هوک مخکې تصفیه شوی دی.",
+                        "webhook_settle_requires_valid_signature": "تصفیه ممکنه نه ده: لومړی باید لاسلیک د سم په توګه تایید شي.",
+                        "webhook_settle_requires_success": "د ناکام یا تېروتنې وېب‌هوک تصفیه ممکنه نه ده.",
+                        "webhook_settle_no_match": "د دې وېب‌هوک لپاره اړوند فرمایش یا بل ونه موندل شو.",
+                        "webhook_settled_success": "فرمایشونه (:orders) او بلونه (:invoices) تصفیه شول."
                     }
                 }
             },

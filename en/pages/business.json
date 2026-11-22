@@ -1815,7 +1815,10 @@
                         "refunded": "Refunded",
                         "closed": "Closed",
                         "partial": "Partial",
-                        "partially_paid": "Partially paid"
+                        "partially_paid": "Partially paid",
+                        "correct": "Correct",
+                        "invalid_signature": "Invalid Signature",
+                        "unsettled": "Unsettled"
                     },
                     "columns": {
                         "reference": "Reference",
@@ -1832,7 +1835,14 @@
                         "action": "Action",
                         "user": "User",
                         "orders": "Orders",
-                        "when": "When"
+                        "when": "When",
+                        "result": "Result",
+                        "message": "Message",
+                        "sender_account": "Sender account",
+                        "transaction_id": "Transaction ID",
+                        "order_user_id": "Order / User ID",
+                        "signature": "Signature",
+                        "settlement": "Settlement"
                     },
                     "detail": {
                         "checkout_id": "Checkout ID",
@@ -1850,7 +1860,21 @@
                         "ip_address": "IP address",
                         "recorded_at": "Recorded at",
                         "employee": "Employee",
-                        "currency": "Currency"
+                        "currency": "Currency",
+                        "webhook_id": "Webhook ID",
+                        "gateway": "Gateway",
+                        "endpoint": "Endpoint",
+                        "result": "Result",
+                        "status_code": "Status code",
+                        "message": "Message",
+                        "sender_account": "Sender account",
+                        "transaction_id": "Transaction ID",
+                        "order_user_id": "Order / User ID",
+                        "amount": "Amount",
+                        "signature": "Signature",
+                        "signature_verified_at": "Signature verified at",
+                        "settlement": "Settlement",
+                        "settled_at": "Settled at"
                     },
                     "ui": {
                         "close": "Close",
@@ -1867,6 +1891,8 @@
                         "noun_checkouts": "checkouts",
                         "noun_logs": "logs",
                         "noun_activities": "activities",
+                        "noun_webhooks": "webhooks",
+                        "view_details": "View details",
                         "checkouts_title": "Checkouts",
                         "checkouts_info": "Online payments settled by the payment gateway, newest request first.",
                         "checkouts_search": "Search reference, gateway or status...",
@@ -1888,7 +1914,29 @@
                         "activities_empty_filtered": "No payment activities match these filters.",
                         "checkout_modal_title": "Checkout #:id",
                         "checkoutlog_modal_title": "Checkout log #:id",
-                        "activity_modal_title": "Activity #:id — :action"
+                        "activity_modal_title": "Activity #:id — :action",
+                        "webhooks_title": "HesabPay Webhooks",
+                        "webhooks_info": "Incoming HesabPay webhook calls (success and error) logged for signature verification and gateway settlement correction.",
+                        "webhooks_search": "Search",
+                        "webhooks_search_placeholder": "Transaction ID, order ID, sender, message",
+                        "webhooks_apply_search": "Search",
+                        "webhooks_empty": "No webhook logs found.",
+                        "webhooks_empty_filtered": "No webhook logs match these filters.",
+                        "webhook_modal_title": "Webhook #:id — :gateway",
+                        "webhook_modal_desc": "Captured incoming webhook payload. Raw signatures are hidden and verified server-side.",
+                        "webhook_reverify_action": "Re-verify Signature",
+                        "webhook_reverify_short": "Verify",
+                        "webhook_settle_action": "Settle Order",
+                        "webhook_settle_short": "Settle",
+                        "webhook_settle_confirm_title": "Settle order from webhook?",
+                        "webhook_settle_confirm_message": "This will mark the matched order (:order) and invoice for transaction :transaction as paid.",
+                        "webhook_signature_valid": "Signature verified: Correct.",
+                        "webhook_signature_invalid": "Signature verification failed: Invalid Signature.",
+                        "webhook_already_settled": "This webhook has already been settled.",
+                        "webhook_settle_requires_valid_signature": "Cannot settle: signature must be verified as Correct first.",
+                        "webhook_settle_requires_success": "Cannot settle a failed/error webhook.",
+                        "webhook_settle_no_match": "No matching order or invoice found for this webhook.",
+                        "webhook_settled_success": "Settled orders (:orders) and invoices (:invoices)."
                     }
                 }
             },
