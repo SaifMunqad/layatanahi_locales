@@ -1303,6 +1303,146 @@
           "deleted_successfully": "User account deleted successfully.",
           "restored_successfully": "User account restored successfully."
         },
+        "delivery": {
+          "state_changed": "Delivery state updated.",
+          "assigned": "Delivery assigned.",
+          "errors": {
+            "forbidden": "You are not allowed to perform this delivery action.",
+            "invalid_transition": "This delivery cannot move to that state from its current state.",
+            "invalid_assignee": "This team member cannot be assigned to deliveries.",
+            "already_finished": "This delivery is already finished.",
+            "no_event_to_email": "No delivery update is available to email yet.",
+            "email_throttled": "A manual update email was sent recently. Try again in :minutes minute(s).",
+            "email_skipped_missing": "Customer email is missing or invalid, so no email was sent.",
+            "email_send_failed": "Could not send the delivery email. Please try again later."
+          },
+          "nav_section": "Delivery",
+          "nav_orders": "Delivery Orders",
+          "portal_title": "Delivery Portal",
+          "portal_nav_link": "Delivery Portal",
+          "page_title": "Delivery Orders",
+          "subtitle": "Track active shipments, update delivery states, and assign couriers.",
+          "detail_title": "Delivery Details",
+          "back_to_orders": "Back to Delivery Orders",
+          "search_placeholder": "Search order #, tracking #, customer, or location...",
+          "press_enter_hint": "No matches in the loaded list. Press Enter to search all deliveries.",
+          "empty": "No delivery orders found.",
+          "order_count": ":count deliveries",
+          "end_of_list": "You've reached the end.",
+          "all_cities": "All cities",
+          "all_methods": "All methods",
+          "all_assignees": "All assignees",
+          "unassigned": "Unassigned",
+          "select_city": "Select city",
+          "select_method": "Select method",
+          "select_assignee": "Select courier or dispatcher",
+          "select_state": "Select next state",
+          "quick_filters": {
+            "all": "All",
+            "pending": "Pending",
+            "moved": "Moved",
+            "problem": "Problem"
+          },
+          "states": {
+            "pending": "Pending",
+            "preparing": "Preparing",
+            "ready_for_pickup": "Ready for pickup",
+            "picked_up_by_courier": "Picked up by courier",
+            "in_transit": "In transit",
+            "at_hub": "At hub",
+            "out_for_delivery": "Out for delivery",
+            "delivered": "Delivered",
+            "failed_attempt": "Failed attempt",
+            "returned": "Returned",
+            "on_hold": "On hold",
+            "cancelled": "Cancelled"
+          },
+          "methods": {
+            "1": "Store Pickup",
+            "2": "Standard Delivery",
+            "3": "Express Delivery"
+          },
+          "columns": {
+            "order": "Order / Tracking",
+            "customer": "Customer",
+            "route": "Route / Location",
+            "method": "Method",
+            "state": "State",
+            "assignee": "Assignee",
+            "updated": "Updated"
+          },
+          "fields": {
+            "tracking_number": "Tracking number",
+            "order_number": "Order number",
+            "seller": "Seller",
+            "customer": "Customer",
+            "phone": "Phone",
+            "email": "Email",
+            "origin": "Origin city",
+            "destination": "Destination city",
+            "current_city": "Current city",
+            "current_location": "Current location",
+            "address": "Delivery address",
+            "instructions": "Delivery instructions",
+            "method": "Shipment method",
+            "fee": "Delivery fee",
+            "eta": "Estimated delivery",
+            "dispatched_at": "Dispatched at",
+            "delivered_at": "Delivered at",
+            "assignee": "Assigned member",
+            "next_state": "Next state",
+            "note_public": "Customer note (visible on tracking)",
+            "note_public_placeholder": "Optional update for the customer...",
+            "note_internal": "Internal note (staff only)",
+            "note_internal_placeholder": "Optional note for support and delivery staff...",
+            "location_placeholder": "e.g. Kabul Central Hub, Street 4"
+          },
+          "actions": {
+            "view_details": "View delivery details",
+            "open_full_page": "Open full page",
+            "change_state": "Update state",
+            "assign": "Assign member",
+            "save_assignment": "Save assignment",
+            "updating": "Updating...",
+            "assigning": "Saving...",
+            "unassign": "Unassign"
+          },
+          "detail": {
+            "summary": "Order Summary",
+            "route_and_location": "Route & Current Position",
+            "timeline": "Delivery Timeline",
+            "no_events": "No timeline events recorded yet.",
+            "public_note_badge": "Customer",
+            "internal_note_badge": "Internal",
+            "system_actor": "System",
+            "read_only_hint": "No actions available for your role or this terminal state."
+          },
+          "email": {
+            "mode_label": "Customer emails",
+            "auto_toggle": "Auto email",
+            "global_default_toggle": "Default customer email",
+            "send_latest": "Send latest update",
+            "send_event": "Send email",
+            "sending": "Sending...",
+            "cooldown_hint": "Manual email cooldown: :minutes min remaining",
+            "modes": {
+              "auto": "Auto",
+              "off": "Off"
+            },
+            "statuses": {
+              "sent": "Sent",
+              "failed": "Failed",
+              "skipped": "Skipped"
+            },
+            "triggers": {
+              "auto": "Auto",
+              "manual": "Manual"
+            }
+          },
+          "email_mode_updated": "Delivery email setting updated.",
+          "email_default_updated": "Default delivery email setting updated.",
+          "email_sent": "Delivery update email queued for the customer."
+        },
         "delivery_team": {
           "page_title": "Delivery Team",
           "subtitle": "Assign platform users to the global delivery team, or reinstate removed members.",
@@ -1327,7 +1467,8 @@
             "member": "Member",
             "email": "Email",
             "job_title": "Job title",
-            "status": "Status"
+            "status": "Status",
+            "role": "Role"
           },
           "statuses": {
             "active": "Active",
@@ -1345,7 +1486,19 @@
           "added_successfully": "Delivery team member added successfully.",
           "restored_successfully": "Delivery team member restored successfully.",
           "removed_successfully": "Delivery team member removed successfully.",
-          "already_active": "This user is already an active delivery team member."
+          "already_active": "This user is already an active delivery team member.",
+          "nav_roles": "Team Roles",
+          "role_label": "Role",
+          "edit_role_title": "Change delivery role",
+          "edit_role_submit": "Save role",
+          "saving_role": "Saving...",
+          "role_updated_successfully": "Delivery team role updated successfully.",
+          "roles": {
+            "supervisor": "Supervisor",
+            "dispatcher": "Dispatcher",
+            "courier": "Courier",
+            "finance": "Finance"
+          }
         },
         "contact": {
           "status_updated": "Contact request status updated successfully.",
@@ -1796,7 +1949,11 @@
             "support_tickets_reply": "Reply to tickets",
             "support_audit_view": "View audit events",
             "support_settings_manage": "Manage support settings",
-            "support_diagnostics_access": "Access diagnostics"
+            "support_diagnostics_access": "Access diagnostics",
+            "support_delivery_view": "View deliveries",
+            "support_delivery_manage": "Manage deliveries",
+            "support_delivery_pricing_manage": "Manage delivery pricing",
+            "support_delivery_settlements_manage": "Manage delivery settlements"
           }
         },
         "finance": {
@@ -2040,6 +2197,198 @@
             "delta_succeeded": "MySQL binary-log delta backup completed with 0% data loss.",
             "hour_succeeded": "Missed hour :hour backed up and verified in storage/app/private/backups/deltas.",
             "delta_failed": "Hourly binlog delta backup failed."
+          }
+        },
+        "delivery_pricing": {
+          "nav_title": "Delivery Pricing",
+          "page_title": "Delivery Pricing & Policies",
+          "subtitle": "Configure pricing categories, gap-free quantity tiers, city-pair overrides, order policies, and test quotes.",
+          "tabs": {
+            "tiers": "Categories & Tiers",
+            "policies": "Order Policies",
+            "assignments": "Product Assignments",
+            "simulator": "Price Simulator"
+          },
+          "badges": {
+            "default": "Default",
+            "inactive": "Inactive"
+          },
+          "actions": {
+            "edit": "Edit",
+            "delete": "Delete",
+            "save": "Save",
+            "saving": "Saving...",
+            "cancel": "Cancel",
+            "remove": "Remove",
+            "move_up": "Up",
+            "move_down": "Down",
+            "previous": "Previous",
+            "next": "Next"
+          },
+          "fields": {
+            "code": "Category Code",
+            "name_en": "Name (English)",
+            "name_fa": "Name (Dari)",
+            "name_ps": "Name (Pashto)",
+            "description": "Description",
+            "is_active": "Active",
+            "is_default": "Default category (used when unassigned)",
+            "policy_name": "Policy Name",
+            "combine_mode": "Line Fee Combine Mode",
+            "zone_scope": "Zone Scope",
+            "position": "Priority Position",
+            "adjustment_label": "Adjustment Label",
+            "adjustment_kind": "Kind",
+            "adjustment_basis": "Condition Basis",
+            "range_min": "Range Min",
+            "range_max": "Range Max (optional)",
+            "value_type": "Value Type",
+            "value": "Value"
+          },
+          "categories": {
+            "title": "Pricing Categories",
+            "subtitle": "Select a category to edit its zone tiers and city-pair overrides.",
+            "new_button": "New Category",
+            "create_title": "Create Pricing Category",
+            "edit_title": "Edit Pricing Category",
+            "modal_hint": "Categories group products and variants that share delivery rate tables.",
+            "make_default": "Set as Default",
+            "counts": "{{tiers}} tier(s) · {{products}} product(s) · {{variants}} variant override(s)"
+          },
+          "zones": {
+            "same_city": "Same City",
+            "same_province": "Same Province",
+            "same_country": "Same Country",
+            "international": "International"
+          },
+          "price_types": {
+            "flat": "Flat fee",
+            "per_unit": "Per unit"
+          },
+          "combine_modes": {
+            "sum": "Sum of lines",
+            "highest": "Highest line fee",
+            "lowest": "Lowest line fee",
+            "average": "Average of lines"
+          },
+          "adjustment_kinds": {
+            "surcharge": "Surcharge (+)",
+            "discount": "Discount (-)",
+            "min_fee": "Minimum fee floor",
+            "max_fee": "Maximum fee cap",
+            "free_delivery": "Free delivery"
+          },
+          "adjustment_bases": {
+            "always": "Always apply",
+            "total_quantity": "Total quantity",
+            "line_count": "Line count",
+            "distinct_categories": "Distinct categories",
+            "order_value": "Order value (AFN)"
+          },
+          "adjustment_value_types": {
+            "flat": "Flat (AFN)",
+            "percent": "Percent (%)"
+          },
+          "tiers": {
+            "method_label": "Delivery Method",
+            "zones_title": "Zone Rate Tables",
+            "tier_count_badge": "{{count}} tier(s)",
+            "pickup_only_badge": "Pickup only",
+            "gap_free_hint": "Only start quantities are editable. The first tier starts at 1, and each tier covers up to the next tier's start minus one with zero gaps.",
+            "disable_zone": "Clear Tiers (Pickup Only)",
+            "add_tier": "Add Tier",
+            "empty_title": "No tiers configured for this zone/route",
+            "empty_hint": "Customers ordering items from this zone will see Store Pickup Only unless tiers are added.",
+            "range_label": "Qty Range",
+            "first_tier_locked": "First tier start is locked at 1",
+            "min_quantity": "Start Quantity",
+            "price_type": "Price Mode",
+            "price": "Price ({{currency}})",
+            "eta_min": "Min ETA (hrs)",
+            "eta_max": "Max ETA (hrs)",
+            "save_button": "Save Tiers"
+          },
+          "city_pairs": {
+            "title": "City-Pair Overrides",
+            "add_button": "Add City Pair",
+            "empty": "No city-pair overrides for this category and method.",
+            "modal_title": "Add City-Pair Rate Override",
+            "modal_hint": "City-pair tiers take priority over general zone tiers for routes matching both cities.",
+            "origin_city": "Origin City",
+            "destination_city": "Destination City",
+            "open_editor": "Edit Tiers for Pair"
+          },
+          "policies": {
+            "title": "Order Pricing Policies",
+            "subtitle": "Control how multiple order lines are combined and apply range-based surcharges, discounts, caps, or free delivery.",
+            "new_button": "New Policy",
+            "empty": "No order policies created yet. Unmatched orders fall back to summing line fees.",
+            "all_methods": "All methods",
+            "all_zones": "All zones",
+            "no_adjustments": "No order adjustments configured.",
+            "create_title": "Create Order Pricing Policy",
+            "edit_title": "Edit Order Pricing Policy",
+            "ordering_hint": "Adjustments run in order: Surcharges & Discounts, then Min/Max Clamp, then Free Delivery.",
+            "adjustments_title": "Adjustments",
+            "add_adjustment": "Add Adjustment"
+          },
+          "assignments": {
+            "title": "Product & Variant Category Assignments",
+            "subtitle": "Assign a pricing category to an entire product at once, then expand to override specific variants if needed.",
+            "search_placeholder": "Search by product name, code, SKU, or barcode...",
+            "filter_category": "Filter by Category",
+            "all_categories": "All categories",
+            "default_only": "Unassigned (Default)",
+            "use_default_category": "Use Default Category",
+            "inherit_from_product": "Inherit from Product",
+            "bulk_target": "Set Selected To",
+            "apply_bulk": "Apply to {{count}} Selected",
+            "select_all_page": "Select all on page",
+            "total_products": "{{total}} products",
+            "loading": "Loading products and variants...",
+            "empty": "No matching products found.",
+            "override_count": "{{count}} variant override(s)",
+            "show_variants": "Variants ({{count}})",
+            "hide_variants": "Hide Variants ({{count}})",
+            "no_variants": "This product has no variants.",
+            "inherits_badge": "Inherits from product",
+            "override_badge": "Variant override"
+          },
+          "simulator": {
+            "title": "Delivery Price Simulator",
+            "subtitle": "Verify live resolver output across pickup, standard, and express before changes affect checkout.",
+            "destination_city": "Destination City",
+            "no_address_assume_same_city": "No address yet (assume same city)",
+            "lines_title": "Simulated Order Lines",
+            "add_line": "Add Line",
+            "variant": "Product Variant",
+            "origin_city": "Branch / Origin City",
+            "quantity": "Quantity",
+            "unit_price_afn": "Unit Price ({{currency}})",
+            "missing_line_fields": "Please select a variant, origin city, and valid quantity for every line.",
+            "run_button": "Simulate Price",
+            "simulating": "Calculating...",
+            "available": "Available",
+            "unavailable": "Unavailable",
+            "pickup_only": "Store Pickup Only",
+            "estimated_assumed": "Estimated — final price depends on customer address",
+            "breakdown_title": "Calculation Breakdown",
+            "blocked_by": "Unavailable due to \"{{item}}\" ({{reason}}).",
+            "col_item": "Item",
+            "col_category": "Category",
+            "col_zone": "Zone / Scope",
+            "col_tier": "Matched Tier",
+            "col_fee": "Line Fee",
+            "subtotal_combined": "Combined Line Subtotal",
+            "final_fee": "Final Delivery Fee"
+          },
+          "errors": {
+            "first_tier_must_start_at_one": "The first tier must start at quantity 1.",
+            "tier_starts_must_strictly_increase": "Each tier start quantity must be greater than the previous tier.",
+            "invalid_price": "Every tier must have a valid non-negative price.",
+            "eta_min_exceeds_max": "Minimum ETA hours cannot be greater than maximum ETA hours.",
+            "save_failed": "Could not save pricing tiers. Please review the form fields.",
+            "simulate_failed": "Could not run simulation. Please check your line inputs."
           }
         }
       },
@@ -3210,7 +3559,8 @@
         "shipped": "Mark as Shipped",
         "status": "Order Status",
         "title": "Order Title",
-        "total": "Total"
+        "total": "Total",
+        "delivery_read_only_hint": "Delivery status and position are managed by the delivery team and displayed here read-only."
       },
       "sale_records": {
         "bills": "Bills",

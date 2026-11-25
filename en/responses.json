@@ -461,6 +461,48 @@
                 "user": {
                     "deleted_successfully": "User account deleted successfully.",
                     "restored_successfully": "User account restored successfully."
+                },
+                "delivery": {
+                    "state_changed": "Delivery state updated.",
+                    "assigned": "Delivery assigned.",
+                    "email_mode_updated": "Delivery email setting updated.",
+                    "email_default_updated": "Default delivery email setting updated.",
+                    "email_sent": "Delivery update email queued for the customer.",
+                    "errors": {
+                        "forbidden": "You are not allowed to perform this delivery action.",
+                        "invalid_transition": "This delivery cannot move to that state from its current state.",
+                        "invalid_assignee": "This team member cannot be assigned to deliveries.",
+                        "already_finished": "This delivery is already finished.",
+                        "no_event_to_email": "No delivery update is available to email yet.",
+                        "email_throttled": "A manual update email was sent recently. Try again in :minutes minute(s).",
+                        "email_skipped_missing": "Customer email is missing or invalid, so no email was sent.",
+                        "email_send_failed": "Could not send the delivery email. Please try again later."
+                    }
+                },
+                "delivery_pricing": {
+                    "category_created": "Pricing category created successfully.",
+                    "category_updated": "Pricing category updated successfully.",
+                    "default_category_updated": "Default pricing category updated.",
+                    "tiers_saved": "Delivery pricing tiers saved.",
+                    "tiers_cleared": "Zone/route pricing tiers cleared (store pickup only).",
+                    "city_pair_deleted": "City-pair override deleted.",
+                    "policy_created": "Order pricing policy created.",
+                    "policy_updated": "Order pricing policy updated.",
+                    "policy_deleted": "Order pricing policy deleted.",
+                    "products_assigned": "Updated pricing category for :count product(s).",
+                    "variant_assigned": "Variant pricing category override saved.",
+                    "variant_override_cleared": "Variant now inherits the product pricing category.",
+                    "errors": {
+                        "cannot_unset_default": "Cannot unset the default pricing category directly. Set another category as default instead.",
+                        "default_must_be_active": "The default pricing category must stay active.",
+                        "invalid_method_for_tiers": "Tiers can only be configured for Standard or Express delivery.",
+                        "city_pair_incomplete": "Both origin city and destination city are required for a city-pair override.",
+                        "zone_required": "A delivery zone is required when no city pair is selected.",
+                        "first_tier_must_start_at_one": "The first tier must start at quantity 1.",
+                        "tier_starts_must_strictly_increase": "Each tier's start quantity must be strictly greater than the previous tier.",
+                        "eta_min_exceeds_max": "Minimum ETA hours cannot exceed maximum ETA hours.",
+                        "adjustment_range_invalid": "Range maximum must be greater than or equal to range minimum."
+                    }
                 }
             }
         },
@@ -515,5 +557,44 @@
     },
     "salary_created": "Salary created successfully.",
     "salary_payment_posted": "Salary payment posted successfully.",
-    "salary_slips_generated": "Salary slips generated successfully."
+    "salary_slips_generated": "Salary slips generated successfully.",
+    "delivery_email": {
+        "subject": ":order_number — Delivery Update: :state",
+        "title": "Delivery Status Update",
+        "heading": "Delivery Update: :state",
+        "greeting_named": "Hello :name,",
+        "greeting_generic": "Hello,",
+        "intro": "Your order :order_number has been updated to: :state.",
+        "labels": {
+            "order_number": "Order Number",
+            "tracking_number": "Tracking Number",
+            "step": "Current Step",
+            "location": "Location",
+            "eta": "Estimated Delivery",
+            "note": "Delivery Note"
+        },
+        "states": {
+            "pending": "Pending",
+            "preparing": "Preparing",
+            "ready_for_pickup": "Ready for pickup",
+            "picked_up_by_courier": "Picked up by courier",
+            "in_transit": "In transit",
+            "at_hub": "At hub",
+            "out_for_delivery": "Out for delivery",
+            "delivered": "Delivered",
+            "failed_attempt": "Failed attempt",
+            "returned": "Returned",
+            "on_hold": "On hold",
+            "cancelled": "Cancelled"
+        },
+        "steps": {
+            "confirmed": "Confirmed",
+            "preparing": "Preparing",
+            "on_the_way": "On the way",
+            "out_for_delivery": "Out for delivery",
+            "delivered": "Delivered"
+        },
+        "track_cta": "Track Your Order",
+        "footer": "Thank you for shopping with :app_name."
+    }
 }

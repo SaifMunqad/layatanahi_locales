@@ -81,6 +81,18 @@
                     "created": {
                         "body": "From :from_branch around :amount :currency_code",
                         "title": "New Order"
+                    },
+                    "delivery_picked_up": {
+                        "title": "Order Picked Up",
+                        "body": "Order :order_number has been picked up by the courier."
+                    },
+                    "delivery_failed": {
+                        "title": "Delivery Attempt Failed",
+                        "body": "A delivery attempt failed for order :order_number."
+                    },
+                    "delivery_delivered": {
+                        "title": "Order Delivered",
+                        "body": "Order :order_number has been delivered to the customer."
                     }
                 }
             },
@@ -186,7 +198,8 @@
         "login": "Login",
         "marketplace": "Marketplace",
         "products": "Products",
-        "go_to_login_page": "Go to login page"
+        "go_to_login_page": "Go to login page",
+        "my_orders": "My Orders"
     },
     "daily_activity": "Daily User Activity",
     "daily_sales": "Daily Sales Chart",

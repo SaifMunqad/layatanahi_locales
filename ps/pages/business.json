@@ -1294,6 +1294,146 @@
           "deleted_successfully": "د کارن حساب په بریالیتوب سره ړنګ شو.",
           "restored_successfully": "د کارن حساب په بریالیتوب سره بیرته راوستل شو."
         },
+        "delivery": {
+          "state_changed": "د لېږد حالت تازه شو.",
+          "assigned": "لېږد وسپارل شو.",
+          "errors": {
+            "forbidden": "تاسو د دې لېږد عمل اجازه نه لرئ.",
+            "invalid_transition": "دا لېږد له اوسني حالت څخه دې حالت ته نشي تلای.",
+            "invalid_assignee": "د ټیم دا غړی د لېږدونو لپاره نشي ټاکل کېدای.",
+            "already_finished": "دا لېږد مخکې پای ته رسېدلی دی.",
+            "no_event_to_email": "د برېښنالیک لېږلو لپاره لا کوم تازه معلومات نشته.",
+            "email_throttled": "لاسي برېښنالیک لږ مخکې لېږل شوی. مهرباني وکړئ په :minutes دقیقو کې بیا هڅه وکړئ.",
+            "email_skipped_missing": "د مشتري برېښنالیک نشته یا ناسم دی، نو برېښنالیک ونه لېږل شو.",
+            "email_send_failed": "برېښنالیک ونه لېږل شو. مهرباني وکړئ وروسته بیا هڅه وکړئ."
+          },
+          "nav_section": "لېږد",
+          "nav_orders": "د لېږد امرونه",
+          "portal_title": "د لېږد پورټل",
+          "portal_nav_link": "د لېږد پورټل",
+          "page_title": "د لېږد امرونه",
+          "subtitle": "فعالې کڅوړې تعقیب کړئ، د لېږد حالتونه تازه کړئ، او لېږدوونکي وټاکئ.",
+          "detail_title": "د لېږد جزئیات",
+          "back_to_orders": "د لېږد امرونو ته بېرته ستنېدل",
+          "search_placeholder": "د امر شمېرې، تعقیب کوډ، پېرودونکي یا ځای له مخې لټون...",
+          "press_enter_hint": "په بار شوي لیست کې کوم سمون ونه موندل شو. د ټولو لېږدونو لټون لپاره Enter ووهئ.",
+          "empty": "د لېږد هېڅ امر ونه موندل شو.",
+          "order_count": ":count لېږدونه",
+          "end_of_list": "تاسو د لیست پای ته ورسېدئ.",
+          "all_cities": "ټول ښارونه",
+          "all_methods": "ټولې لارې",
+          "all_assignees": "ټول مسؤلین",
+          "unassigned": "ناتاکلی",
+          "select_city": "ښار وټاکئ",
+          "select_method": "د لېږد لاره وټاکئ",
+          "select_assignee": "لېږدوونکی یا تنظیموونکی وټاکئ",
+          "select_state": "راتلونکی حالت وټاکئ",
+          "quick_filters": {
+            "all": "ټول",
+            "pending": "په تمه",
+            "moved": "په لاره",
+            "problem": "ستونزمن"
+          },
+          "states": {
+            "pending": "په تمه",
+            "preparing": "چمتو کېږي",
+            "ready_for_pickup": "اخيستلو ته چمتو",
+            "picked_up_by_courier": "د لېږدوونکي لخوا واخیستل شو",
+            "in_transit": "په لاره کې",
+            "at_hub": "په مرکز کې",
+            "out_for_delivery": "سپارلو ته وتلی",
+            "delivered": "وسپارل شو",
+            "failed_attempt": "ناکامه هڅه",
+            "returned": "بېرته راوګرځول شو",
+            "on_hold": "ځنډول شوی",
+            "cancelled": "لغوه شوی"
+          },
+          "methods": {
+            "1": "له هټۍ اخیستل",
+            "2": "عادي لېږد",
+            "3": "چټک لېږد"
+          },
+          "columns": {
+            "order": "امر / تعقیب کوډ",
+            "customer": "پېرودونکی",
+            "route": "لاره / موقعیت",
+            "method": "د لېږد لاره",
+            "state": "حالت",
+            "assignee": "مسؤل",
+            "updated": "تازه شوی"
+          },
+          "fields": {
+            "tracking_number": "د تعقیب شمېره",
+            "order_number": "د امر شمېره",
+            "seller": "پلورونکی",
+            "customer": "پېرودونکی",
+            "phone": "تلیفون",
+            "email": "ایمیل",
+            "origin": "د پیل ښار",
+            "destination": "د منزل ښار",
+            "current_city": "اوسنی ښار",
+            "current_location": "اوسنی موقعیت",
+            "address": "د سپارلو پته",
+            "instructions": "د سپارلو لارښوونې",
+            "method": "د لېږد لاره",
+            "fee": "د لېږد فیس",
+            "eta": "اټکلي سپارنه",
+            "dispatched_at": "د لېږلو وخت",
+            "delivered_at": "د سپارلو وخت",
+            "assignee": "ٹاکل شوی غړی",
+            "next_state": "راتلونکی حالت",
+            "note_public": "د پېرودونکي یادښت (په تعقیب کې ښکاري)",
+            "note_public_placeholder": "د پېرودونکي لپاره اختیاري یادښت...",
+            "note_internal": "کورنی یادښت (یوازې کارکوونکي)",
+            "note_internal_placeholder": "د ملاتړ او لېږد ډلې لپاره اختیاري یادښت...",
+            "location_placeholder": "لکه د کابل مرکزي مرکز، ۴مه کوڅه"
+          },
+          "actions": {
+            "view_details": "د لېږد جزئیات کتل",
+            "open_full_page": "بشپړه پاڼه پرانیستل",
+            "change_state": "حالت تازه کول",
+            "assign": "غړی ټاکل",
+            "save_assignment": "سپارنه خوندي کول",
+            "updating": "تازه کېږي...",
+            "assigning": "خوندي کېږي...",
+            "unassign": "لرې کول"
+          },
+          "detail": {
+            "summary": "د امر لنډیز",
+            "route_and_location": "لاره او اوسنی موقعیت",
+            "timeline": "د لېږد مهال‌ویش",
+            "no_events": "تر اوسه کومه پېښه نه ده ثبت شوې.",
+            "public_note_badge": "پېرودونکی",
+            "internal_note_badge": "کورنی",
+            "system_actor": "سیستم",
+            "read_only_hint": "ستاسو د رول یا دې وروستي حالت لپاره کوم عمل شتون نلري."
+          },
+          "email": {
+            "mode_label": "د مشتري برېښنالیک",
+            "auto_toggle": "خپلکار برېښنالیک",
+            "global_default_toggle": "د مشتري برېښنالیک اصلي حالت",
+            "send_latest": "وروستی تازه معلومات ولېږئ",
+            "send_event": "برېښنالیک ولېږئ",
+            "sending": "لېږل کېږي...",
+            "cooldown_hint": "د لاسي برېښنالیک وقفه: :minutes دقیقې پاتې دي",
+            "modes": {
+              "auto": "خپلکار",
+              "off": "بند"
+            },
+            "statuses": {
+              "sent": "لېږل شوی",
+              "failed": "ناکامه",
+              "skipped": "پرېښودل شوی"
+            },
+            "triggers": {
+              "auto": "خپلکار",
+              "manual": "لاسي"
+            }
+          },
+          "email_mode_updated": "د دې لېږد د برېښنالیک تنظیم تازه شو.",
+          "email_default_updated": "د لېږد د برېښنالیک اصلي تنظیم تازه شو.",
+          "email_sent": "مشتري ته د لېږد تازه معلوماتو برېښنالیک ولېږل شو."
+        },
         "delivery_team": {
           "page_title": "د لېږد ډله",
           "subtitle": "کارن د عمومي لېږد ډلې ته وټاکئ یا لرې شوي غړي بېرته راوګرځوئ.",
@@ -1318,7 +1458,8 @@
             "member": "غړی",
             "email": "ایمیل",
             "job_title": "د دندې نوم",
-            "status": "حالت"
+            "status": "حالت",
+            "role": "رول"
           },
           "statuses": {
             "active": "فعال",
@@ -1336,7 +1477,19 @@
           "added_successfully": "د لېږد ډلې غړی په بریالیتوب سره اضافه شو.",
           "restored_successfully": "د لېږد ډلې غړی په بریالیتوب سره بیرته راوستل شو.",
           "removed_successfully": "د لېږد ډلې غړی په بریالیتوب سره لرې شو.",
-          "already_active": "دا کارن لا دمخه د لېږد ډلې فعال غړی دی."
+          "already_active": "دا کارن لا دمخه د لېږد ډلې فعال غړی دی.",
+          "nav_roles": "د ډلې رولونه",
+          "role_label": "رول",
+          "edit_role_title": "د لېږد رول بدلول",
+          "edit_role_submit": "رول خوندي کول",
+          "saving_role": "خوندي کېږي...",
+          "role_updated_successfully": "د لېږد ډلې د غړي رول په بریالیتوب سره تازه شو.",
+          "roles": {
+            "supervisor": "سرپرست",
+            "dispatcher": "تنظیموونکی",
+            "courier": "لېږدوونکی",
+            "finance": "مالي"
+          }
         },
         "contact": {
           "status_updated": "د اړیکې غوښتنې حالت په بریالیتوب سره تازه شو.",
@@ -1787,7 +1940,11 @@
             "support_tickets_reply": "ټکټونو ته ځواب ورکول",
             "support_audit_view": "د پلټنې پېښې لیدل",
             "support_settings_manage": "د ملاتړ ترتیبات اداره کول",
-            "support_diagnostics_access": "تشخیصي وسایلو ته لاسرسی"
+            "support_diagnostics_access": "تشخیصي وسایلو ته لاسرسی",
+            "support_delivery_view": "سپارنې لیدل",
+            "support_delivery_manage": "سپارنې اداره کول",
+            "support_delivery_pricing_manage": "د سپارنې بیې ټاکل اداره کول",
+            "support_delivery_settlements_manage": "د سپارنې حسابونه تصفیه کول"
           }
         },
         "finance": {
@@ -2031,6 +2188,198 @@
             "delta_succeeded": "د باینري لاګ ساعتوار بیک اپ د ۰٪ معلوماتو ضایع کیدو سره بشپړ شو.",
             "hour_succeeded": "د :hour ساعت بیک اپ په بریالیتوب سره خوندي او تایید شو.",
             "delta_failed": "ساعتوار باینري لاګ بیک اپ ناکام شو."
+          }
+        },
+        "delivery_pricing": {
+          "nav_title": "د لېږد نرخونه",
+          "page_title": "د لېږد نرخونه او پالیسۍ",
+          "subtitle": "د نرخ کټګورۍ، بې واټنه پړاوونه، د ښارونو ځانګړې لارې، د فرمایش پالیسۍ او د بیې سمولیټر تنظیم کړئ.",
+          "tabs": {
+            "tiers": "کټګورۍ او پړاوونه",
+            "policies": "د فرمایش پالیسۍ",
+            "assignments": "د محصولاتو ټاکل",
+            "simulator": "د بیې سمولیټر"
+          },
+          "badges": {
+            "default": "اصلي",
+            "inactive": "غیرفعال"
+          },
+          "actions": {
+            "edit": "سمول",
+            "delete": "ړنګول",
+            "save": "خوندي کول",
+            "saving": "خوندي کېږي...",
+            "cancel": "لغوه",
+            "remove": "لرې کول",
+            "move_up": "پورته",
+            "move_down": "کښته",
+            "previous": "مخکینی",
+            "next": "بل"
+          },
+          "fields": {
+            "code": "د کټګورۍ کوډ",
+            "name_en": "نوم (انګلیسي)",
+            "name_fa": "نوم (دري)",
+            "name_ps": "نوم (پښتو)",
+            "description": "تفصیل",
+            "is_active": "فعال",
+            "is_default": "اصلي کټګوري (کله چې بل نه وي ټاکل شوی)",
+            "policy_name": "د پالیسۍ نوم",
+            "combine_mode": "د کرښو د فیس یوځای کولو طریقه",
+            "zone_scope": "جغرافیایي زون",
+            "position": "لومړیتوب",
+            "adjustment_label": "د تعدیل سرلیک",
+            "adjustment_kind": "ډول",
+            "adjustment_basis": "د شرط بنسټ",
+            "range_min": "لږترلږه حد",
+            "range_max": "اعظمي حد (اختیاري)",
+            "value_type": "د ارزښت ډول",
+            "value": "ارزښت"
+          },
+          "categories": {
+            "title": "د نرخ کټګورۍ",
+            "subtitle": "د زون پړاوونو او د ښارونو لارو د سمولو لپاره یوه کټګوري وټاکئ.",
+            "new_button": "نوې کټګوري",
+            "create_title": "نوې نرخ کټګوري جوړول",
+            "edit_title": "د نرخ کټګوري سمول",
+            "modal_hint": "کټګورۍ هغه محصولات او واریانټونه یوځای کوي چې ورته نرخ لري.",
+            "make_default": "اصلي وټاکئ",
+            "counts": "{{tiers}} پړاو(ونه) · {{products}} محصول(ه) · {{variants}} ځانګړی واریانټ"
+          },
+          "zones": {
+            "same_city": "یو ښار",
+            "same_province": "یو ولایت",
+            "same_country": "یو هېواد",
+            "international": "نړیوال"
+          },
+          "price_types": {
+            "flat": "ثابت فیس",
+            "per_unit": "په هر واحد"
+          },
+          "combine_modes": {
+            "sum": "د کرښو مجموعه",
+            "highest": "تر ټولو لوړ فیس",
+            "lowest": "تر ټولو ټیټ فیس",
+            "average": "اوسط فیس"
+          },
+          "adjustment_kinds": {
+            "surcharge": "اضافي فیس (+)",
+            "discount": "تخفیف (-)",
+            "min_fee": "لږترلږه فیس",
+            "max_fee": "اعظمي فیس",
+            "free_delivery": "وړیا لېږد"
+          },
+          "adjustment_bases": {
+            "always": "تل پلي شي",
+            "total_quantity": "ټول شمېر",
+            "line_count": "د کرښو شمېر",
+            "distinct_categories": "بېلې کټګورۍ",
+            "order_value": "د فرمایش ارزښت (افغانۍ)"
+          },
+          "adjustment_value_types": {
+            "flat": "ثابت (افغانۍ)",
+            "percent": "سلنه (%)"
+          },
+          "tiers": {
+            "method_label": "د لېږد طریقه",
+            "zones_title": "د زون نرخ جدولونه",
+            "tier_count_badge": "{{count}} پړاو(ونه)",
+            "pickup_only_badge": "یوازې ترلاسه کول",
+            "gap_free_hint": "یوازې د پیل شمېر سمولی شئ. لومړی پړاو له ۱ پیلېږي او هر پړاو تر بل پړاو منفي یو پورې بې واټنه پوښي.",
+            "disable_zone": "پړاوونه پاکول (یوازې پلورنځي)",
+            "add_tier": "پړاو زیاتول",
+            "empty_title": "د دې زون/لارې لپاره پړاوونه نشته",
+            "empty_hint": "که پړاوونه اضافه نشي، پیرودونکو ته به یوازې له پلورنځي ترلاسه کول ښودل کېږي.",
+            "range_label": "د شمېر حد",
+            "first_tier_locked": "لومړی پړاو په ۱ قلف دی",
+            "min_quantity": "د پیل شمېر",
+            "price_type": "د بیې ډول",
+            "price": "بیه ({{currency}})",
+            "eta_min": "لږترلږه ETA (ساعت)",
+            "eta_max": "اعظمي ETA (ساعت)",
+            "save_button": "پړاوونه خوندي کول"
+          },
+          "city_pairs": {
+            "title": "د ښارونو ځانګړې لارې",
+            "add_button": "لاره زیاتول",
+            "empty": "د دې کټګورۍ او طریقې لپاره ځانګړې لاره نشته.",
+            "modal_title": "د دوو ښارونو ځانګړی نرخ",
+            "modal_hint": "د دوو ښارونو نرخ د عمومي زون نرخ په پرتله لومړیتوب لري.",
+            "origin_city": "مبدأ ښار",
+            "destination_city": "مقصد ښار",
+            "open_editor": "د لارې پړاوونه سمول"
+          },
+          "policies": {
+            "title": "د فرمایش د نرخ پالیسۍ",
+            "subtitle": "د څو کرښو یوځای کول او د حد پر بنسټ اضافي فیس، تخفیف، حد یا وړیا لېږد تنظیم کړئ.",
+            "new_button": "نوې پالیسي",
+            "empty": "تراوسه پالیسي نشته. بې پالیسۍ فرمایشونه به کرښې جمع کوي.",
+            "all_methods": "ټولې طریقې",
+            "all_zones": "ټول زونونه",
+            "no_adjustments": "تعدیلونه نشته.",
+            "create_title": "نوې پالیسي جوړول",
+            "edit_title": "پالیسي سمول",
+            "ordering_hint": "تعدیلونه په ترتیب پلي کېږي: اضافي فیس او تخفیف، بیا لږترلږه/اعظمي حد، بیا وړیا لېږد.",
+            "adjustments_title": "تعدیلونه",
+            "add_adjustment": "تعدیل زیاتول"
+          },
+          "assignments": {
+            "title": "د محصولاتو او واریانټونو کټګورۍ",
+            "subtitle": "د ټول محصول لپاره په یو ځل کټګوري وټاکئ او د اړتیا پر مهال ځانګړي واریانټونه بدل کړئ.",
+            "search_placeholder": "د محصول نوم، کوډ، SKU یا بارکوډ لټون...",
+            "filter_category": "د کټګورۍ فلټر",
+            "all_categories": "ټولې کټګورۍ",
+            "default_only": "بې ټاکنې (اصلي)",
+            "use_default_category": "اصلي کټګوري کارول",
+            "inherit_from_product": "له محصول اخیستل",
+            "bulk_target": "ټاکل شوي بدلول پر",
+            "apply_bulk": "پر {{count}} ټاکل شوو پلي کول",
+            "select_all_page": "د پاڼې ټول ټاکل",
+            "total_products": "{{total}} محصوله",
+            "loading": "محصولات او واریانټونه لوستل کېږي...",
+            "empty": "هیڅ محصول ونه موندل شو.",
+            "override_count": "{{count}} ځانګړی واریانټ",
+            "show_variants": "واریاینټونه ({{count}})",
+            "hide_variants": "پټول ({{count}})",
+            "no_variants": "دا محصول واریانټونه نلري.",
+            "inherits_badge": "له محصول اخلي",
+            "override_badge": "ځانګړی بدلون"
+          },
+          "simulator": {
+            "title": "د لېږد بیې سمولیټر",
+            "subtitle": "مخکې له دې چې بدلونونه په تادیه اغیز وکړي، اصلي بیه وازمایئ.",
+            "destination_city": "مقصد ښار",
+            "no_address_assume_same_city": "تراوسه پته نشته (یو ښار فرضول)",
+            "lines_title": "د فرمایش کرښې",
+            "add_line": "کرښه زیاتول",
+            "variant": "د محصول واریانټ",
+            "origin_city": "د څانګې / مبدأ ښار",
+            "quantity": "شمېر",
+            "unit_price_afn": "د واحد بیه ({{currency}})",
+            "missing_line_fields": "مهرباني وکړئ د هرې کرښې لپاره واریانټ، مبدأ ښار او معتبر شمېر وټاکئ.",
+            "run_button": "بیه محاسبه کول",
+            "simulating": "محاسبه کېږي...",
+            "available": "شته",
+            "unavailable": "نشته",
+            "pickup_only": "یوازې له پلورنځي",
+            "estimated_assumed": "اټکلي — وروستۍ بیه ستاسو په پته پورې اړه لري",
+            "breakdown_title": "د محاسبې تفصیل",
+            "blocked_by": "د \"{{item}}\" له امله د لاسرسي وړ نه دی ({{reason}}).",
+            "col_item": "توکی",
+            "col_category": "کټګوري",
+            "col_zone": "زون / لاره",
+            "col_tier": "ټاکل شوی پړاو",
+            "col_fee": "د کرښې فیس",
+            "subtotal_combined": "د کرښو مجموعه",
+            "final_fee": "وروستی د لېږد فیس"
+          },
+          "errors": {
+            "first_tier_must_start_at_one": "لومړی پړاو باید له ۱ پیل شي.",
+            "tier_starts_must_strictly_increase": "د هر پړاو پیل باید له مخکیني پړاو لوی وي.",
+            "invalid_price": "هر پړاو باید غیرمنفي معتبره بیه ولري.",
+            "eta_min_exceeds_max": "لږترلږه ETA له اعظمي څخه لوی نشي کیدای.",
+            "save_failed": "پړاوونه خوندي نشول. مهرباني وکړئ فورم وګورئ.",
+            "simulate_failed": "سمولیشن ترسره نشو. مهرباني وکړئ کرښې وګورئ."
           }
         }
       },
@@ -3147,7 +3496,8 @@
         "shipped": "لیږل شوی",
         "status": "حالت",
         "title": "د سفارش عنوان",
-        "total": "ټول"
+        "total": "ټول",
+        "delivery_read_only_hint": "د تحویل حالت او موقعیت د تحویل ټیم لخوا اداره کیږي او دلته یوازې د لیدو لپاره ښودل کیږي."
       },
       "sale_records": {
         "bills": "بلونه",

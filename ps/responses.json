@@ -394,6 +394,48 @@
                 "user": {
                     "deleted_successfully": "د کارن حساب په بریالیتوب سره ړنګ شو.",
                     "restored_successfully": "د کارن حساب په بریالیتوب سره بیرته راوستل شو."
+                },
+                "delivery": {
+                    "state_changed": "د لېږد حالت تازه شو.",
+                    "assigned": "لېږد وسپارل شو.",
+                    "email_mode_updated": "د دې لېږد د برېښنالیک تنظیم تازه شو.",
+                    "email_default_updated": "د لېږد د برېښنالیک اصلي تنظیم تازه شو.",
+                    "email_sent": "مشتري ته د لېږد تازه معلوماتو برېښنالیک ولېږل شو.",
+                    "errors": {
+                        "forbidden": "تاسو د دې لېږد عمل اجازه نه لرئ.",
+                        "invalid_transition": "دا لېږد له اوسني حالت څخه دې حالت ته نشي تلای.",
+                        "invalid_assignee": "د ټیم دا غړی د لېږدونو لپاره نشي ټاکل کېدای.",
+                        "already_finished": "دا لېږد مخکې پای ته رسېدلی دی.",
+                        "no_event_to_email": "د برېښنالیک لېږلو لپاره لا کوم تازه معلومات نشته.",
+                        "email_throttled": "لاسي برېښنالیک لږ مخکې لېږل شوی. مهرباني وکړئ په :minutes دقیقو کې بیا هڅه وکړئ.",
+                        "email_skipped_missing": "د مشتري برېښنالیک نشته یا ناسم دی، نو برېښنالیک ونه لېږل شو.",
+                        "email_send_failed": "برېښنالیک ونه لېږل شو. مهرباني وکړئ وروسته بیا هڅه وکړئ."
+                    }
+                },
+                "delivery_pricing": {
+                    "category_created": "د لېږد نرخ کټګوري په بریالیتوب سره جوړه شوه.",
+                    "category_updated": "د لېږد نرخ کټګوري په بریالیتوب سره نوې شوه.",
+                    "default_category_updated": "اصلي نرخ کټګوري نوې شوه.",
+                    "tiers_saved": "د لېږد بیې پړاوونه خوندي شول.",
+                    "tiers_cleared": "د دې زون پړاوونه پاک شول (یوازې له پلورنځي ترلاسه کول).",
+                    "city_pair_deleted": "د ښارونو ځانګړې لاره ړنګه شوه.",
+                    "policy_created": "د فرمایش د نرخ پالیسي جوړه شوه.",
+                    "policy_updated": "د فرمایش د نرخ پالیسي نوې شوه.",
+                    "policy_deleted": "د فرمایش د نرخ پالیسي ړنګه شوه.",
+                    "products_assigned": "د :count محصول لپاره د نرخ کټګوري نوې شوه.",
+                    "variant_assigned": "د واریانټ ځانګړې کټګوري خوندي شوه.",
+                    "variant_override_cleared": "واریاینټ اوس د محصول کټګوري کاروي.",
+                    "errors": {
+                        "cannot_unset_default": "اصلي کټګوري مستقیماً نه شي لغوه کیدای. لومړی بله کټګوري اصلي وټاکئ.",
+                        "default_must_be_active": "اصلي نرخ کټګوري باید فعاله پاتې شي.",
+                        "invalid_method_for_tiers": "پړاوونه یوازې د معیاري یا اکسپرس لېږد لپاره تنظیم کیدای شي.",
+                        "city_pair_incomplete": "د ښارونو د ځانګړې لارې لپاره دواړه مبدأ او مقصد ښارونه اړین دي.",
+                        "zone_required": "کله چې د ښارونو لاره نه وي ټاکل شوې، زون اړین دی.",
+                        "first_tier_must_start_at_one": "لومړی پړاو باید له 1 شمېرې پیل شي.",
+                        "tier_starts_must_strictly_increase": "د هر پړاو پیل باید له مخکیني پړاو څخه لوی وي.",
+                        "eta_min_exceeds_max": "لږترلږه اټکل شوی وخت له اعظمي څخه لوی نشي کیدای.",
+                        "adjustment_range_invalid": "اعظمي حد باید له لږترلږه حد څخه لوی یا مساوي وي."
+                    }
                 }
             }
         },
@@ -439,5 +481,44 @@
     },
     "salary_created": "معاش په بریالیتوب سره جوړ شو.",
     "salary_payment_posted": "د معاش تادیه په بریالیتوب سره ثبت شوه.",
-    "salary_slips_generated": "د معاش سلپونه په بریالیتوب سره جوړ شول."
+    "salary_slips_generated": "د معاش سلپونه په بریالیتوب سره جوړ شول.",
+    "delivery_email": {
+        "subject": ":order_number — د لېږد تازه معلومات: :state",
+        "title": "د لېږد حالت تازه معلومات",
+        "heading": "د لېږد تازه معلومات: :state",
+        "greeting_named": "سلام :name،",
+        "greeting_generic": "سلام،",
+        "intro": "ستاسو د :order_number امر حالت دې ته تازه شو: :state.",
+        "labels": {
+            "order_number": "د امر شمېره",
+            "tracking_number": "د تعقیب شمېره",
+            "step": "اوسنی پړاو",
+            "location": "موقعیت",
+            "eta": "اټکلي تحویل",
+            "note": "د لېږد یادښت"
+        },
+        "states": {
+            "pending": "په تمه",
+            "preparing": "چمتو کېږي",
+            "ready_for_pickup": "اخیستلو ته چمتو",
+            "picked_up_by_courier": "د لېږدوونکي لخوا واخیستل شو",
+            "in_transit": "په لاره کې",
+            "at_hub": "په مرکز کې",
+            "out_for_delivery": "سپارلو ته وتلی",
+            "delivered": "وسپارل شو",
+            "failed_attempt": "ناکامه هڅه",
+            "returned": "بېرته راوګرځول شو",
+            "on_hold": "ځنډول شوی",
+            "cancelled": "لغوه شوی"
+        },
+        "steps": {
+            "confirmed": "تایید شوی",
+            "preparing": "چمتو کیږي",
+            "on_the_way": "په لاره کې",
+            "out_for_delivery": "د تحویل لپاره وتلی",
+            "delivered": "تحویل شوی"
+        },
+        "track_cta": "خپل امر تعقیب کړئ",
+        "footer": "له :app_name څخه د پیرود مننه."
+    }
 }

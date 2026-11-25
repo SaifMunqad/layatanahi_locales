@@ -81,6 +81,18 @@
                     "created": {
                         "body": "از :from_branch حدود :amount :currency_code",
                         "title": "سفارش جدید"
+                    },
+                    "delivery_picked_up": {
+                        "title": "سفارش تحویل پیک شد",
+                        "body": "سفارش :order_number توسط پیک تحویل گرفته شد."
+                    },
+                    "delivery_failed": {
+                        "title": "تلاش تحویل ناموفق بود",
+                        "body": "تلاش برای تحویل سفارش :order_number ناموفق بود."
+                    },
+                    "delivery_delivered": {
+                        "title": "سفارش تحویل داده شد",
+                        "body": "سفارش :order_number به مشتری تحویل داده شد."
                     }
                 }
             },
@@ -186,7 +198,8 @@
         "login": "ورود",
         "marketplace": "بازار",
         "products": "محصولات",
-        "go_to_login_page": "رفتن به صفحه ورود"
+        "go_to_login_page": "رفتن به صفحه ورود",
+        "my_orders": "سفارش‌های من"
     },
     "daily_activity": "فعالیت های روزانه",
     "daily_sales": "فروشات روزانه",

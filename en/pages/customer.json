@@ -755,7 +755,96 @@
                 "pin_chat": "Pin chat",
                 "unpin_chat": "Unpin chat"
             },
-            "go_to_login_page": "Go to login page"
+            "go_to_login_page": "Go to login page",
+            "orders": {
+                "page_title": "My Orders",
+                "detail_title": "Order Tracking",
+                "subtitle": "View your order history and track live delivery progress.",
+                "total_count": ":count orders",
+                "search_placeholder": "Search by order #, tracking #, or invoice #...",
+                "search_button": "Search",
+                "filter_state": "Filter by delivery status",
+                "all_states": "All delivery statuses",
+                "clear_filters": "Clear",
+                "empty_title": "No orders found",
+                "empty_description": "You have not placed any orders matching this filter yet.",
+                "browse_products": "Browse Products",
+                "seller": "Seller",
+                "placed_on": "Placed on",
+                "items_count": ":count item(s)",
+                "track_order": "Track Order",
+                "back_to_orders": "Back to My Orders",
+                "invoice_number": "Invoice #",
+                "items_title": "Order Items",
+                "no_items": "No items found for this order.",
+                "item_product": "Product",
+                "item_qty": "Qty",
+                "item_price": "Unit Price",
+                "item_total": "Total",
+                "summary_title": "Order Summary",
+                "subtotal": "Subtotal",
+                "discount": "Discount",
+                "tax": "Tax",
+                "total": "Total",
+                "paid": "Paid",
+                "shipping_address_title": "Shipping Address",
+                "no_shipping_address": "No shipping address recorded for this order.",
+                "previous_page": "Previous",
+                "next_page": "Next",
+                "page_indicator": "Page :current of :last"
+            },
+            "delivery": {
+                "tracking_title": "Delivery Tracking",
+                "awaiting_dispatch": "Awaiting confirmation",
+                "not_dispatched_yet": "This order has not been dispatched for delivery yet. Progress updates will appear here once processing begins.",
+                "progress_label": "Delivery progress",
+                "step_pending": "Pending",
+                "timeline_title": "Tracking Updates",
+                "no_events": "No tracking updates have been posted yet.",
+                "steps": {
+                    "confirmed": "Confirmed",
+                    "preparing": "Preparing",
+                    "on_the_way": "On the way",
+                    "out_for_delivery": "Out for delivery",
+                    "delivered": "Delivered",
+                    "pickup_delivered": "Collected"
+                },
+                "exceptions": {
+                    "on_hold": "This shipment is temporarily on hold while delivery details are verified.",
+                    "failed_attempt": "A delivery attempt could not be completed. The courier will attempt again or follow up.",
+                    "returned": "This shipment was returned and will not be delivered.",
+                    "cancelled": "This delivery has been cancelled."
+                },
+                "states": {
+                    "pending": "Pending",
+                    "preparing": "Preparing",
+                    "ready_for_pickup": "Ready for pickup",
+                    "picked_up_by_courier": "Picked up by courier",
+                    "in_transit": "In transit",
+                    "at_hub": "At hub",
+                    "out_for_delivery": "Out for delivery",
+                    "delivered": "Delivered",
+                    "failed_attempt": "Failed attempt",
+                    "returned": "Returned",
+                    "on_hold": "On hold",
+                    "cancelled": "Cancelled"
+                },
+                "methods": {
+                    "1": "Store Pickup",
+                    "2": "Standard Delivery",
+                    "3": "Express Delivery"
+                },
+                "fields": {
+                    "tracking_number": "Tracking #",
+                    "route": "Route",
+                    "current_position": "Current Position",
+                    "view_map_pin": "View map pin",
+                    "estimated_delivery": "Estimated Delivery",
+                    "dispatched_at": "Dispatched At",
+                    "delivered_at": "Delivered At",
+                    "delivery_fee": "Delivery Fee"
+                }
+            }
         }
     },
     "components": {

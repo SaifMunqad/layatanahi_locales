@@ -691,7 +691,96 @@
                 "pin_chat": "پین کول",
                 "unpin_chat": "پین لرې کول"
             },
-            "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ"
+            "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ",
+            "orders": {
+                "page_title": "زما امرونه",
+                "detail_title": "د امر تعقیب",
+                "subtitle": "خپل د امرونو تاریخچه وګورئ او د تحویل ژوندۍ مرحلې تعقیب کړئ.",
+                "total_count": ":count امرونه",
+                "search_placeholder": "د امر شمیرې، تعقیب شمیرې یا بل پر بنسټ لټون...",
+                "search_button": "لټون",
+                "filter_state": "د تحویل حالت له مخې فلټر",
+                "all_states": "د تحویل ټول حالتونه",
+                "clear_filters": "پاکول",
+                "empty_title": "هیڅ امر ونه موندل شو",
+                "empty_description": "تاسو لا تر اوسه د دې فلټر سره سم امر نه دی ثبت کړی.",
+                "browse_products": "محصولات وګورئ",
+                "seller": "پلورونکی",
+                "placed_on": "د ثبت نیټه",
+                "items_count": ":count توکي",
+                "track_order": "امر تعقیب کړئ",
+                "back_to_orders": "زما امرونو ته ستنیدل",
+                "invoice_number": "د بل شمیره",
+                "items_title": "د امر توکي",
+                "no_items": "د دې امر لپاره کوم توکی ونه موندل شو.",
+                "item_product": "محصول",
+                "item_qty": "شمیر",
+                "item_price": "یو قیمت",
+                "item_total": "ټول",
+                "summary_title": "د امر لنډیز",
+                "subtotal": "فرعي مجموعه",
+                "discount": "تخفیف",
+                "tax": "مالیه",
+                "total": "ټوله مجموعه",
+                "paid": "تادیه شوی",
+                "shipping_address_title": "د لیږلو پته",
+                "no_shipping_address": "د دې امر لپاره د لیږلو پته نه ده ثبت شوې.",
+                "previous_page": "مخکینی",
+                "next_page": "بل",
+                "page_indicator": "پاڼه :current له :last"
+            },
+            "delivery": {
+                "tracking_title": "د تحویل تعقیب",
+                "awaiting_dispatch": "د تایید په تمه",
+                "not_dispatched_yet": "دا امر لا تر اوسه د تحویل لپاره نه دی لیږل شوی. کله چې چمتووالی پیل شي، تازه معلومات به دلته ښکاره شي.",
+                "progress_label": "د تحویل پرمختګ",
+                "step_pending": "په تمه",
+                "timeline_title": "د تعقیب تازه معلومات",
+                "no_events": "لا تر اوسه د تعقیب کوم تازه معلومات نه دي ثبت شوي.",
+                "steps": {
+                    "confirmed": "تایید شوی",
+                    "preparing": "چمتو کیږي",
+                    "on_the_way": "په لاره کې",
+                    "out_for_delivery": "د تحویل لپاره وتلی",
+                    "delivered": "تحویل شوی",
+                    "pickup_delivered": "ترلاسه شوی"
+                },
+                "exceptions": {
+                    "on_hold": "دا لیږد په موقتي ډول د تحویل جزییاتو تر تایید پورې درول شوی دی.",
+                    "failed_attempt": "د تحویل هڅه بریالۍ نه شوه. تحویلوونکی به بیا هڅه یا اړیکه ونیسي.",
+                    "returned": "دا لیږد بیرته راګرځول شوی او نه به تحویل شي.",
+                    "cancelled": "دا تحویل لغوه شوی دی."
+                },
+                "states": {
+                    "pending": "په تمه",
+                    "preparing": "چمتو کیږي",
+                    "ready_for_pickup": "د اخیستلو لپاره چمتو",
+                    "picked_up_by_courier": "د پیک لخوا اخیستل شوی",
+                    "in_transit": "په لاره کې",
+                    "at_hub": "په مرکز کې",
+                    "out_for_delivery": "د تحویل لپاره وتلی",
+                    "delivered": "تحویل شوی",
+                    "failed_attempt": "ناکامه هڅه",
+                    "returned": "بیرته راګرځول شوی",
+                    "on_hold": "ځنډول شوی",
+                    "cancelled": "لغوه شوی"
+                },
+                "methods": {
+                    "1": "له پلورنځي اخیستل",
+                    "2": "عادي تحویل",
+                    "3": "چټک تحویل"
+                },
+                "fields": {
+                    "tracking_number": "د تعقیب شمیره",
+                    "route": "لاره",
+                    "current_position": "اوسنی موقعیت",
+                    "view_map_pin": "په نقشه کې وګورئ",
+                    "estimated_delivery": "اټکلي تحویل",
+                    "dispatched_at": "د لیږلو وخت",
+                    "delivered_at": "د تحویل وخت",
+                    "delivery_fee": "د تحویل لګښت"
+                }
+            }
         }
     },
     "components": {

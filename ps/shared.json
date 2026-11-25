@@ -81,6 +81,18 @@
                     "created": {
                         "body": "له :from_branch څخه شاوخوا :amount :currency_code",
                         "title": "نوی سفارش"
+                    },
+                    "delivery_picked_up": {
+                        "title": "امر لېږدوونکي واخیست",
+                        "body": "امر :order_number د لېږدوونکي لخوا واخیستل شو."
+                    },
+                    "delivery_failed": {
+                        "title": "د سپارلو هڅه ناکامه شوه",
+                        "body": "د :order_number امر د سپارلو هڅه ناکامه شوه."
+                    },
+                    "delivery_delivered": {
+                        "title": "امر وسپارل شو",
+                        "body": "امر :order_number مشتري ته وسپارل شو."
                     }
                 }
             },
@@ -186,7 +198,8 @@
         "login": "ننوتل",
         "marketplace": "بازار",
         "products": "محصولات",
-        "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ"
+        "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ",
+        "my_orders": "زما امرونه"
     },
     "daily_activity": "ورځني فعالیتونه",
     "daily_sales": "ورځني پلور",

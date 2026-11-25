@@ -246,6 +246,146 @@
           "deleted_successfully": "حساب کاربری با موفقیت حذف شد.",
           "restored_successfully": "حساب کاربری با موفقیت بازیابی شد."
         },
+        "delivery": {
+          "state_changed": "وضعیت توزیع به‌روزرسانی شد.",
+          "assigned": "توزیع تخصیص داده شد.",
+          "errors": {
+            "forbidden": "شما اجازه انجام این عملیات ارسال را ندارید.",
+            "invalid_transition": "انتقال به این وضعیت از وضعیت فعلی مجاز نیست.",
+            "invalid_assignee": "این عضو تیم نمی‌تواند برای ارسال تعیین شود.",
+            "already_finished": "این ارسال قبلاً تکمیل شده است.",
+            "no_event_to_email": "هنوز رویدادی برای ارسال ایمیل ثبت نشده است.",
+            "email_throttled": "ایمیل دستی اخیراً ارسال شده است. لطفاً پس از :minutes دقیقه دوباره تلاش کنید.",
+            "email_skipped_missing": "ایمیل مشتری موجود یا معتبر نیست، بنابراین ایمیل ارسال نشد.",
+            "email_send_failed": "ارسال ایمیل با خطا مواجه شد. لطفاً بعداً دوباره تلاش کنید."
+          },
+          "nav_section": "توزیع",
+          "nav_orders": "سفارش‌های توزیع",
+          "portal_title": "پورتال توزیع",
+          "portal_nav_link": "پورتال توزیع",
+          "page_title": "سفارش‌های توزیع",
+          "subtitle": "محموله‌های فعال را پیگیری کنید، وضعیت توزیع را به‌روزرسانی نمایید و پیک تعیین کنید.",
+          "detail_title": "جزئیات توزیع",
+          "back_to_orders": "بازگشت به سفارش‌های توزیع",
+          "search_placeholder": "جستجو بر اساس شماره سفارش، کد پیگیری، مشتری یا موقعیت...",
+          "press_enter_hint": "موردی در فهرست بارگذاری‌شده یافت نشد. برای جستجوی همه توزیع‌ها Enter را بزنید.",
+          "empty": "هیچ سفارش توزیعی یافت نشد.",
+          "order_count": ":count توزیع",
+          "end_of_list": "به پایان فهرست رسیدید.",
+          "all_cities": "همه شهرها",
+          "all_methods": "همه روش‌ها",
+          "all_assignees": "همه مسئولان",
+          "unassigned": "تخصیص‌نیافته",
+          "select_city": "انتخاب شهر",
+          "select_method": "انتخاب روش ارسال",
+          "select_assignee": "انتخاب پیک یا هماهنگ‌کننده",
+          "select_state": "انتخاب وضعیت بعدی",
+          "quick_filters": {
+            "all": "همه",
+            "pending": "در انتظار",
+            "moved": "در مسیر",
+            "problem": "مشکل‌دار"
+          },
+          "states": {
+            "pending": "در انتظار",
+            "preparing": "در حال آماده‌سازی",
+            "ready_for_pickup": "آماده تحویل حضوری",
+            "picked_up_by_courier": "تحویل گرفته شده توسط پیک",
+            "in_transit": "در حال ارسال",
+            "at_hub": "در مرکز توزیع",
+            "out_for_delivery": "خروج برای تحویل",
+            "delivered": "تحویل داده شد",
+            "failed_attempt": "تلاش ناموفق",
+            "returned": "برگشت داده شد",
+            "on_hold": "معلق",
+            "cancelled": "لغو شد"
+          },
+          "methods": {
+            "1": "تحویل حضوری از فروشگاه",
+            "2": "ارسال عادی",
+            "3": "ارسال سریع"
+          },
+          "columns": {
+            "order": "سفارش / کد پیگیری",
+            "customer": "مشتری",
+            "route": "مسیر / موقعیت",
+            "method": "روش ارسال",
+            "state": "وضعیت",
+            "assignee": "مسئول",
+            "updated": "آخرین تغییر"
+          },
+          "fields": {
+            "tracking_number": "کد پیگیری",
+            "order_number": "شماره سفارش",
+            "seller": "فروشنده",
+            "customer": "مشتری",
+            "phone": "تلفن",
+            "email": "ایمیل",
+            "origin": "شهر مبدأ",
+            "destination": "شهر مقصد",
+            "current_city": "شهر فعلی",
+            "current_location": "موقعیت فعلی",
+            "address": "آدرس تحویل",
+            "instructions": "توضیحات تحویل",
+            "method": "روش ارسال",
+            "fee": "هزینه توزیع",
+            "eta": "زمان تخمینی تحویل",
+            "dispatched_at": "زمان ارسال",
+            "delivered_at": "زمان تحویل",
+            "assignee": "مسئول تخصیص‌یافته",
+            "next_state": "وضعیت بعدی",
+            "note_public": "یادداشت برای مشتری (قابل مشاهده در پیگیری)",
+            "note_public_placeholder": "توضیح اختیاری برای مشتری...",
+            "note_internal": "یادداشت داخلی (فقط کارکنان)",
+            "note_internal_placeholder": "توضیح اختیاری برای تیم پشتیبانی و توزیع...",
+            "location_placeholder": "مثلاً مرکز توزیع کابل، سرک ۴"
+          },
+          "actions": {
+            "view_details": "مشاهده جزئیات توزیع",
+            "open_full_page": "باز کردن صفحه کامل",
+            "change_state": "به‌روزرسانی وضعیت",
+            "assign": "تخصیص مسئول",
+            "save_assignment": "ذخیره تخصیص",
+            "updating": "در حال به‌روزرسانی...",
+            "assigning": "در حال ذخیره...",
+            "unassign": "لغو تخصیص"
+          },
+          "detail": {
+            "summary": "خلاصه سفارش",
+            "route_and_location": "مسیر و موقعیت فعلی",
+            "timeline": "تاریخچه توزیع",
+            "no_events": "هنوز رویدادی ثبت نشده است.",
+            "public_note_badge": "مشتری",
+            "internal_note_badge": "داخلی",
+            "system_actor": "سیستم",
+            "read_only_hint": "برای نقش شما یا این وضعیت نهایی، عملیاتی در دسترس نیست."
+          },
+          "email": {
+            "mode_label": "ایمیل مشتری",
+            "auto_toggle": "ایمیل خودکار",
+            "global_default_toggle": "پیش‌فرض ایمیل مشتری",
+            "send_latest": "ارسال آخرین وضعیت",
+            "send_event": "ارسال ایمیل",
+            "sending": "در حال ارسال...",
+            "cooldown_hint": "محدودیت ارسال دستی: :minutes دقیقه باقی‌مانده",
+            "modes": {
+              "auto": "خودکار",
+              "off": "خاموش"
+            },
+            "statuses": {
+              "sent": "ارسال شد",
+              "failed": "ناموفق",
+              "skipped": "رد شد"
+            },
+            "triggers": {
+              "auto": "خودکار",
+              "manual": "دستی"
+            }
+          },
+          "email_mode_updated": "تنظیم ایمیل این ارسال به‌روزرسانی شد.",
+          "email_default_updated": "تنظیم پیش‌فرض ایمیل ارسال‌ها به‌روزرسانی شد.",
+          "email_sent": "ایمیل به‌روزرسانی ارسال در صف ارسال قرار گرفت."
+        },
         "delivery_team": {
           "page_title": "تیم توزیع",
           "subtitle": "کاربران را به تیم توزیع عمومی تخصیص دهید یا اعضای حذف‌شده را بازیابی کنید.",
@@ -270,7 +410,8 @@
             "member": "عضو",
             "email": "ایمیل",
             "job_title": "عنوان وظیفه",
-            "status": "وضعیت"
+            "status": "وضعیت",
+            "role": "نقش"
           },
           "statuses": {
             "active": "فعال",
@@ -288,7 +429,19 @@
           "added_successfully": "عضو تیم توزیع با موفقیت اضافه شد.",
           "restored_successfully": "عضو تیم توزیع با موفقیت بازیابی شد.",
           "removed_successfully": "عضو تیم توزیع با موفقیت حذف شد.",
-          "already_active": "این کاربر همین حالا عضو فعال تیم توزیع است."
+          "already_active": "این کاربر همین حالا عضو فعال تیم توزیع است.",
+          "nav_roles": "نقش‌های تیم",
+          "role_label": "نقش",
+          "edit_role_title": "تغییر نقش توزیع",
+          "edit_role_submit": "ذخیره نقش",
+          "saving_role": "در حال ذخیره...",
+          "role_updated_successfully": "نقش عضو تیم توزیع با موفقیت به‌روزرسانی شد.",
+          "roles": {
+            "supervisor": "سرپرست",
+            "dispatcher": "هماهنگ‌کننده",
+            "courier": "پیک",
+            "finance": "مالی"
+          }
         },
         "contact": {
           "status_updated": "وضعیت درخواست تماس با موفقیت به‌روز شد.",
@@ -739,7 +892,11 @@
             "support_tickets_reply": "پاسخ به تیکت‌ها",
             "support_audit_view": "مشاهده رویدادهای حسابرسی",
             "support_settings_manage": "مدیریت تنظیمات پشتیبانی",
-            "support_diagnostics_access": "دسترسی به ابزارهای تشخیصی"
+            "support_diagnostics_access": "دسترسی به ابزارهای تشخیصی",
+            "support_delivery_view": "مشاهده تحویل‌ها",
+            "support_delivery_manage": "مدیریت تحویل‌ها",
+            "support_delivery_pricing_manage": "مدیریت قیمت‌گذاری تحویل",
+            "support_delivery_settlements_manage": "مدیریت تسویه‌حساب‌های تحویل"
           }
         },
         "finance": {
@@ -983,6 +1140,198 @@
             "delta_succeeded": "پشتیبان‌گیری تغییرات باینری‌لاگ با ۰٪ اتلاف داده انجام شد.",
             "hour_succeeded": "پشتیبان ساعت :hour با موفقیت در storage/app/private/backups/deltas ذخیره و تایید شد.",
             "delta_failed": "پشتیبان‌گیری ساعتی باینری‌لاگ ناموفق بود."
+          }
+        },
+        "delivery_pricing": {
+          "nav_title": "نرخ‌گذاری ارسال",
+          "page_title": "نرخ‌گذاری و پالیسی‌های ارسال",
+          "subtitle": "تنظیم کتگوری‌های قیمت، پله‌های بدون فاصله، استثناهای دو شهر، پالیسی‌های سفارش و شبیه‌ساز نرخ.",
+          "tabs": {
+            "tiers": "کتگوری‌ها و پله‌ها",
+            "policies": "پالیسی‌های سفارش",
+            "assignments": "تخصیص محصولات",
+            "simulator": "شبیه‌ساز قیمت"
+          },
+          "badges": {
+            "default": "پیش‌فرض",
+            "inactive": "غیرفعال"
+          },
+          "actions": {
+            "edit": "ویرایش",
+            "delete": "حذف",
+            "save": "ذخیره",
+            "saving": "در حال ذخیره...",
+            "cancel": "لغو",
+            "remove": "برداشتن",
+            "move_up": "بالا",
+            "move_down": "پایین",
+            "previous": "قبلی",
+            "next": "بعدی"
+          },
+          "fields": {
+            "code": "کد کتگوری",
+            "name_en": "نام (انگلیسی)",
+            "name_fa": "نام (دری)",
+            "name_ps": "نام (پشتو)",
+            "description": "توضیحات",
+            "is_active": "فعال",
+            "is_default": "کتگوری پیش‌فرض (برای محصولات بدون تخصیص)",
+            "policy_name": "نام پالیسی",
+            "combine_mode": "روش ترکیب هزینه خطوط",
+            "zone_scope": "محدوده جغرافیایی",
+            "position": "ترتیب اولویت",
+            "adjustment_label": "عنوان تعدیل",
+            "adjustment_kind": "نوع",
+            "adjustment_basis": "مبنای شرط",
+            "range_min": "حداقل بازه",
+            "range_max": "حداکثر بازه (اختیاری)",
+            "value_type": "نوع مقدار",
+            "value": "مقدار"
+          },
+          "categories": {
+            "title": "کتگوری‌های نرخ‌گذاری",
+            "subtitle": "یک کتگوری را برای ویرایش نرخ‌های محدوده و مسیرهای دو شهر انتخاب کنید.",
+            "new_button": "کتگوری جدید",
+            "create_title": "ایجاد کتگوری نرخ‌گذاری",
+            "edit_title": "ویرایش کتگوری نرخ‌گذاری",
+            "modal_hint": "کتگوری‌ها محصولات و واریانت‌هایی را که جدول نرخ مشترک دارند دسته‌بندی می‌کنند.",
+            "make_default": "تنظیم به‌عنوان پیش‌فرض",
+            "counts": "{{tiers}} پله · {{products}} محصول · {{variants}} استثنای واریانت"
+          },
+          "zones": {
+            "same_city": "هم‌شهر",
+            "same_province": "هم‌ولایت",
+            "same_country": "هم‌کشور",
+            "international": "بین‌المللی"
+          },
+          "price_types": {
+            "flat": "مبلغ ثابت",
+            "per_unit": "فی عدد"
+          },
+          "combine_modes": {
+            "sum": "مجموع خطوط",
+            "highest": "بیشترین هزینه خط",
+            "lowest": "کمترین هزینه خط",
+            "average": "میانگین خطوط"
+          },
+          "adjustment_kinds": {
+            "surcharge": "هزینه اضافی (+)",
+            "discount": "تخفیف (-)",
+            "min_fee": "کف هزینه",
+            "max_fee": "سقف هزینه",
+            "free_delivery": "ارسال رایگان"
+          },
+          "adjustment_bases": {
+            "always": "همیشه اعمال شود",
+            "total_quantity": "تعداد کل اقلام",
+            "line_count": "تعداد سطرهای سفارش",
+            "distinct_categories": "تعداد کتگوری‌های متفاوت",
+            "order_value": "ارزش سفارش (افغانی)"
+          },
+          "adjustment_value_types": {
+            "flat": "مقدار ثابت (افغانی)",
+            "percent": "درصد (%)"
+          },
+          "tiers": {
+            "method_label": "روش ارسال",
+            "zones_title": "جدول نرخ محدوده‌ها",
+            "tier_count_badge": "{{count}} پله",
+            "pickup_only_badge": "فقط تحویل حضوری",
+            "gap_free_hint": "فقط تعداد شروع قابل ویرایش است. پله اول از ۱ شروع می‌شود و هر پله تا شروع پله بعدی منهای یک را بدون فاصله پوشش می‌دهد.",
+            "disable_zone": "پاک کردن پله‌ها (فقط حضوری)",
+            "add_tier": "افزودن پله",
+            "empty_title": "هیچ پله‌ای برای این محدوده/مسیر تنظیم نشده",
+            "empty_hint": "تا زمانی که پله اضافه نشود، برای این محدوده فقط تحویل حضوری در فروشگاه نمایش داده می‌شود.",
+            "range_label": "بازه تعداد",
+            "first_tier_locked": "شروع پله اول روی ۱ قفل است",
+            "min_quantity": "تعداد شروع",
+            "price_type": "نوع قیمت",
+            "price": "قیمت ({{currency}})",
+            "eta_min": "حداقل ETA (ساعت)",
+            "eta_max": "حداکثر ETA (ساعت)",
+            "save_button": "ذخیره پله‌ها"
+          },
+          "city_pairs": {
+            "title": "استثناهای مسیر دو شهر",
+            "add_button": "افزودن مسیر شهر",
+            "empty": "استثنایی برای این کتگوری و روش ثبت نشده است.",
+            "modal_title": "افزودن نرخ اختصاصی دو شهر",
+            "modal_hint": "نرخ مسیر دو شهر بر نرخ عمومی محدوده اولویت دارد.",
+            "origin_city": "شهر مبدأ",
+            "destination_city": "شهر مقصد",
+            "open_editor": "ویرایش پله‌های مسیر"
+          },
+          "policies": {
+            "title": "پالیسی‌های قیمت‌گذاری سفارش",
+            "subtitle": "نحوه ترکیب هزینه چند خط سفارش و اعمال هزینه‌های اضافی، تخفیف، سقف یا ارسال رایگان را تعیین کنید.",
+            "new_button": "پالیسی جدید",
+            "empty": "پالیسی‌ای ثبت نشده است. به‌طور پیش‌فرض هزینه خطوط جمع می‌شود.",
+            "all_methods": "همه روش‌ها",
+            "all_zones": "همه محدوده‌ها",
+            "no_adjustments": "تعدیلی تعریف نشده است.",
+            "create_title": "ایجاد پالیسی سفارش",
+            "edit_title": "ویرایش پالیسی سفارش",
+            "ordering_hint": "تعدیل‌ها به ترتیب اجرا می‌شوند: هزینه اضافی و تخفیف، سپس کف/سقف و در نهایت ارسال رایگان.",
+            "adjustments_title": "تعدیل‌ها",
+            "add_adjustment": "افزودن تعدیل"
+          },
+          "assignments": {
+            "title": "تخصیص کتگوری محصولات و واریانت‌ها",
+            "subtitle": "کتگوری قیمت را برای کل محصول تعیین کنید و در صورت نیاز واریانت‌های خاص را تغییر دهید.",
+            "search_placeholder": "جستجو با نام محصول، کد، SKU یا بارکد...",
+            "filter_category": "فیلتر بر اساس کتگوری",
+            "all_categories": "همه کتگوری‌ها",
+            "default_only": "تخصیص‌نیافته (پیش‌فرض)",
+            "use_default_category": "استفاده از کتگوری پیش‌فرض",
+            "inherit_from_product": "پیروی از محصول",
+            "bulk_target": "تنظیم انتخاب‌شده‌ها به",
+            "apply_bulk": "اعمال روی {{count}} مورد انتخابی",
+            "select_all_page": "انتخاب همه این صفحه",
+            "total_products": "{{total}} محصول",
+            "loading": "در حال بارگذاری محصولات و واریانت‌ها...",
+            "empty": "محصولی یافت نشد.",
+            "override_count": "{{count}} واریانت سفارشی",
+            "show_variants": "واریانت‌ها ({{count}})",
+            "hide_variants": "پنهان کردن ({{count}})",
+            "no_variants": "این محصول واریانتی ندارد.",
+            "inherits_badge": "پیروی از محصول",
+            "override_badge": "استثنای واریانت"
+          },
+          "simulator": {
+            "title": "شبیه‌ساز هزینه ارسال",
+            "subtitle": "خروجی واقعی موتور محاسبه را پیش از اعمال برای مشتریان بررسی کنید.",
+            "destination_city": "شهر مقصد",
+            "no_address_assume_same_city": "بدون آدرس (فرض هم‌شهر)",
+            "lines_title": "خطوط شبیه‌سازی سفارش",
+            "add_line": "افزودن خط",
+            "variant": "واریانت محصول",
+            "origin_city": "شهر شعبه مبدأ",
+            "quantity": "تعداد",
+            "unit_price_afn": "قیمت واحد ({{currency}})",
+            "missing_line_fields": "لطفاً واریانت، شهر مبدأ و تعداد معتبر را برای تمام خطوط وارد کنید.",
+            "run_button": "اجرای شبیه‌سازی",
+            "simulating": "در حال محاسبه...",
+            "available": "قابل ارسال",
+            "unavailable": "غیرقابل ارسال",
+            "pickup_only": "فقط تحویل حضوری",
+            "estimated_assumed": "تخمینی — هزینه نهایی به آدرس مشتری بستگی دارد",
+            "breakdown_title": "جزئیات محاسبه",
+            "blocked_by": "ارسال به دلیل «{{item}}» غیرفعال است ({{reason}}).",
+            "col_item": "قلم",
+            "col_category": "کتگوری",
+            "col_zone": "محدوده / مسیر",
+            "col_tier": "پله اعمال‌شده",
+            "col_fee": "هزینه خط",
+            "subtotal_combined": "جمع ترکیبی خطوط",
+            "final_fee": "هزینه نهایی ارسال"
+          },
+          "errors": {
+            "first_tier_must_start_at_one": "اولین پله باید از تعداد ۱ شروع شود.",
+            "tier_starts_must_strictly_increase": "شروع هر پله باید بزرگ‌تر از پله قبلی باشد.",
+            "invalid_price": "همه پله‌ها باید قیمت معتبر و غیرمنفی داشته باشند.",
+            "eta_min_exceeds_max": "حداقل زمان تخمینی نمی‌تواند از حداکثر بیشتر باشد.",
+            "save_failed": "ذخیره پله‌ها ناموفق بود. لطفاً فیلدها را بررسی کنید.",
+            "simulate_failed": "اجرای شبیه‌ساز ناموفق بود. ورودی‌ها را بررسی کنید."
           }
         }
       },
@@ -3153,7 +3502,8 @@
         "shipped": "ارسال شد",
         "status": "حالت سفارش",
         "title": "عنوان سفارش",
-        "total": "مجموع"
+        "total": "مجموع",
+        "delivery_read_only_hint": "وضعیت و موقعیت ارسال توسط تیم ارسال مدیریت می‌شود و در اینجا فقط برای مشاهده نمایش داده می‌شود."
       },
       "sale_records": {
         "bills": "بیل ها",

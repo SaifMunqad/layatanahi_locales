@@ -731,7 +731,96 @@
                 "pin_chat": "سنجاق کردن",
                 "unpin_chat": "برداشتن سنجاق"
             },
-            "go_to_login_page": "رفتن به صفحه ورود"
+            "go_to_login_page": "رفتن به صفحه ورود",
+            "orders": {
+                "page_title": "سفارش‌های من",
+                "detail_title": "پیگیری سفارش",
+                "subtitle": "تاریخچه سفارش‌های خود را ببینید و وضعیت لحظه‌ای ارسال را دنبال کنید.",
+                "total_count": ":count سفارش",
+                "search_placeholder": "جستجو بر اساس شماره سفارش، شماره پیگیری یا فاکتور...",
+                "search_button": "جستجو",
+                "filter_state": "فیلتر بر اساس وضعیت ارسال",
+                "all_states": "همه وضعیت‌های ارسال",
+                "clear_filters": "پاک کردن",
+                "empty_title": "سفارشی یافت نشد",
+                "empty_description": "هنوز سفارشی مطابق این فیلتر ثبت نکرده‌اید.",
+                "browse_products": "مشاهده محصولات",
+                "seller": "فروشنده",
+                "placed_on": "تاریخ ثبت",
+                "items_count": ":count قلم",
+                "track_order": "پیگیری سفارش",
+                "back_to_orders": "بازگشت به سفارش‌های من",
+                "invoice_number": "شماره فاکتور",
+                "items_title": "اقلام سفارش",
+                "no_items": "هیچ قلمی برای این سفارش یافت نشد.",
+                "item_product": "محصول",
+                "item_qty": "تعداد",
+                "item_price": "قیمت واحد",
+                "item_total": "جمع",
+                "summary_title": "خلاصه سفارش",
+                "subtotal": "جمع فرعی",
+                "discount": "تخفیف",
+                "tax": "مالیات",
+                "total": "جمع کل",
+                "paid": "پرداخت‌شده",
+                "shipping_address_title": "نشانی ارسال",
+                "no_shipping_address": "نشانی ارسالی برای این سفارش ثبت نشده است.",
+                "previous_page": "قبلی",
+                "next_page": "بعدی",
+                "page_indicator": "صفحه :current از :last"
+            },
+            "delivery": {
+                "tracking_title": "پیگیری ارسال",
+                "awaiting_dispatch": "در انتظار تایید",
+                "not_dispatched_yet": "این سفارش هنوز برای ارسال تحویل داده نشده است. پس از شروع آماده‌سازی، به‌روزرسانی‌ها اینجا نمایش داده می‌شود.",
+                "progress_label": "مراحل ارسال",
+                "step_pending": "در انتظار",
+                "timeline_title": "گزارش‌های پیگیری",
+                "no_events": "هنوز گزارشی ثبت نشده است.",
+                "steps": {
+                    "confirmed": "تایید شد",
+                    "preparing": "در حال آماده‌سازی",
+                    "on_the_way": "در مسیر",
+                    "out_for_delivery": "خروج برای تحویل",
+                    "delivered": "تحویل داده شد",
+                    "pickup_delivered": "تحویل گرفته شد"
+                },
+                "exceptions": {
+                    "on_hold": "این مرسوله به طور موقت در انتظار بررسی جزئیات ارسال است.",
+                    "failed_attempt": "تلاش برای تحویل ناموفق بود. مامور ارسال دوباره تلاش یا هماهنگی خواهد کرد.",
+                    "returned": "این مرسوله مرجوع شده و تحویل داده نخواهد شد.",
+                    "cancelled": "این ارسال لغو شده است."
+                },
+                "states": {
+                    "pending": "در انتظار",
+                    "preparing": "در حال آماده‌سازی",
+                    "ready_for_pickup": "آماده تحویل حضوری",
+                    "picked_up_by_courier": "تحویل گرفته شده توسط پیک",
+                    "in_transit": "در مسیر",
+                    "at_hub": "در مرکز توزیع",
+                    "out_for_delivery": "در حال تحویل",
+                    "delivered": "تحویل داده شد",
+                    "failed_attempt": "تلاش ناموفق",
+                    "returned": "مرجوع شده",
+                    "on_hold": "معلق",
+                    "cancelled": "لغو شده"
+                },
+                "methods": {
+                    "1": "تحویل حضوری از فروشگاه",
+                    "2": "ارسال عادی",
+                    "3": "ارسال سریع"
+                },
+                "fields": {
+                    "tracking_number": "شماره پیگیری",
+                    "route": "مسیر",
+                    "current_position": "موقعیت فعلی",
+                    "view_map_pin": "مشاهده روی نقشه",
+                    "estimated_delivery": "زمان تخمینی تحویل",
+                    "dispatched_at": "زمان ارسال",
+                    "delivered_at": "زمان تحویل",
+                    "delivery_fee": "هزینه ارسال"
+                }
+            }
         }
     },
     "components": {
