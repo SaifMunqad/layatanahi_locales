@@ -2938,7 +2938,7 @@
             "payment_method_label": "Account",
             "payment_method_placeholder": "Select Account",
             "products_label": "Products",
-            "products_placeholder": "Select products...",
+            "products_placeholder": "Select products... (start with * to search all)",
             "purchase_price": "Purchase Price",
             "quantity": "Quantity",
             "select_supplier_placeholder": "Select a Supplier...",

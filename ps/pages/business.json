@@ -2902,7 +2902,7 @@
             "payment_method_label": "حساب",
             "payment_method_placeholder": "یو حساب غوره کړئ",
             "products_label": "محصولات",
-            "products_placeholder": "محصولات غوره کړئ...",
+            "products_placeholder": "محصولات غوره کړئ... (د ټولو کټګوریو لټون لپاره په * پیل وکړئ)",
             "purchase_price": "د پیرود بیه",
             "quantity": "تعداد",
             "select_supplier_placeholder": "یو تأمین کونکی غوره کړئ...",
