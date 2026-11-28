@@ -644,7 +644,9 @@
                     "subcategory_description": "د فرعي Category توضیحات",
                     "description_placeholder": "د دې فرعي Category لپاره لنډ توضیح ولیکئ...",
                     "save": "فرعي Category خوندي کړئ",
-                    "update": "فرعي Category تازه کړئ"
+                    "update": "فرعي Category تازه کړئ",
+                    "restriction_level": "د تطبیق محدودیت کچه",
+                    "restriction_level_placeholder": "د محدودیت کچه وټاکئ"
                 },
                 "categories_form": {
                     "create_head": "Category جوړول",
@@ -662,7 +664,11 @@
                     "category_description": "د Category توضیحات",
                     "description_placeholder": "د دې Category لپاره لنډ توضیح په ټاکلې ژبه ولیکئ...",
                     "save": "Category خوندي کړئ",
-                    "update": "Category تازه کړئ"
+                    "update": "Category تازه کړئ",
+                    "is_gated": "تنظیم شوې کټګوري (له عامه پاڼو پټه تر څو مستقیمه خلاصه شي)",
+                    "gate_key": "د تنظیم کیلي",
+                    "gate_key_placeholder": "د تنظیم کیلي وټاکئ",
+                    "confirm_ungate": "زه تاییدوم چې د دې کټګورۍ ټول محصولات په عامه توګه ښکاره شي"
                 },
                 "list_common": {
                     "id": "پېژندنه",
@@ -684,7 +690,10 @@
                     "nav_subcategories": "فرعي ډلبندۍ",
                     "search_placeholder": "د کوډ، سلګ یا نوم له مخې لټون...",
                     "item_label": "ډلبندۍ",
-                    "delete_warning": "خبرتیا: دا ډل ړنګول به ټولې اړوندې ژباړې تل لیرې کړي. په بشپړ احتیاط سره وکاروئ."
+                    "delete_warning": "خبرتیا: دا ډل ړنګول به ټولې اړوندې ژباړې تل لیرې کړي. په بشپړ احتیاط سره وکاروئ.",
+                    "col_visibility": "ښکاره کېدل",
+                    "gated_badge": "تنظیم شوې",
+                    "public_badge": "عامه"
                 },
                 "subcategory_list": {
                     "head_subcategories": "د فرعي ډلبندۍ مدیریت",

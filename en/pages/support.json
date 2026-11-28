@@ -644,7 +644,9 @@
                     "subcategory_description": "Subcategory Description",
                     "description_placeholder": "Enter a brief description for this subcategory...",
                     "save": "Save Subcategory",
-                    "update": "Update Subcategory"
+                    "update": "Update Subcategory",
+                    "restriction_level": "Compliance Restriction Level",
+                    "restriction_level_placeholder": "Select restriction level"
                 },
                 "categories_form": {
                     "create_head": "Create Category",
@@ -662,7 +664,11 @@
                     "category_description": "Category Description",
                     "description_placeholder": "Enter a brief description for this category in the selected language...",
                     "save": "Save Category",
-                    "update": "Update Category"
+                    "update": "Update Category",
+                    "is_gated": "Gated Category (Hidden from public feeds until entered)",
+                    "gate_key": "Gate Key",
+                    "gate_key_placeholder": "Select regulation gate",
+                    "confirm_ungate": "I confirm making all products under this category publicly visible"
                 },
                 "list_common": {
                     "id": "ID",
@@ -684,7 +690,10 @@
                     "nav_subcategories": "Subcategories",
                     "search_placeholder": "Search by code, slug, or name...",
                     "item_label": "categories",
-                    "delete_warning": "Warning: Deleting this category will permanently remove all associated translations. Use with extreme caution."
+                    "delete_warning": "Warning: Deleting this category will permanently remove all associated translations. Use with extreme caution.",
+                    "col_visibility": "Visibility",
+                    "gated_badge": "Gated",
+                    "public_badge": "Public"
                 },
                 "subcategory_list": {
                     "head_subcategories": "Subcategories Manager",
