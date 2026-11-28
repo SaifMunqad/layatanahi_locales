@@ -22,8 +22,115 @@
                     "created": {
                         "body": "از :from_branch حدود :amount :currency_code",
                         "title": "سفارش جدید"
+                    },
+                    "customer_placed": {
+                        "title": "سفارش جدید مشتری",
+                        "body": "مشتری سفارش :order_number به مبلغ :amount :currency_code ثبت کرد."
+                    },
+                    "cancelled": {
+                        "title": "سفارش لغو شد",
+                        "body": "سفارش :order_number توسط مشتری لغو شد."
+                    },
+                    "delivery_picked_up": {
+                        "title": "سفارش تحویل پیک شد",
+                        "body": "سفارش :order_number توسط پیک تحویل گرفته شد."
+                    },
+                    "delivery_failed": {
+                        "title": "تلاش تحویل ناموفق بود",
+                        "body": "تلاش برای تحویل سفارش :order_number ناموفق بود."
+                    },
+                    "delivery_delivered": {
+                        "title": "سفارش تحویل داده شد",
+                        "body": "سفارش :order_number به مشتری تحویل داده شد."
+                    }
+                },
+                "delivery": {
+                    "customer_picked_up": {
+                        "title": "سفارش شما تحویل پیک شد",
+                        "body": "پیک سفارش :order_number شما را تحویل گرفت."
+                    },
+                    "customer_out_for_delivery": {
+                        "title": "در حال ارسال به شما",
+                        "body": "سفارش :order_number شما در مسیر تحویل است."
+                    },
+                    "customer_failed_attempt": {
+                        "title": "تلاش تحویل ناموفق بود",
+                        "body": "پیک نتوانست سفارش :order_number را تحویل دهد."
+                    },
+                    "customer_delivered": {
+                        "title": "سفارش تحویل داده شد",
+                        "body": "سفارش :order_number شما تحویل داده شد."
+                    }
+                },
+                "customer_order": {
+                    "placed": {
+                        "title": "سفارش ثبت شد",
+                        "body": "سفارش :order_number شما به مبلغ :amount :currency_code ثبت شد."
+                    },
+                    "approved": {
+                        "title": "سفارش تایید شد",
+                        "body": "سفارش :order_number شما توسط فروشگاه تایید شد."
+                    },
+                    "cancelled": {
+                        "title": "سفارش لغو شد",
+                        "body": "سفارش :order_number شما لغو شد."
+                    }
+                },
+                "customer_payment": {
+                    "succeeded": {
+                        "title": "پرداخت تایید شد",
+                        "body": "پرداخت :amount :currency_code برای سفارش :order_number تایید شد."
+                    }
+                },
+                "payment": {
+                    "customer_paid": {
+                        "title": "پرداخت دریافت شد",
+                        "body": "پرداخت مشتری به مبلغ :amount :currency_code برای سفارش :order_number دریافت شد."
+                    }
+                },
+                "support": {
+                    "reply": {
+                        "title": "پاسخ جدید پشتیبانی",
+                        "body": "پشتیبانی به تیکت :ticket_number پاسخ داد: :subject"
+                    },
+                    "status_updated": {
+                        "title": "به‌روزرسانی تیکت پشتیبانی",
+                        "body": "وضعیت تیکت :ticket_number به :status تغییر یافت."
+                    }
+                },
+                "account": {
+                    "join_invite": {
+                        "title": "دعوت به شعبه",
+                        "body": "شما برای پیوستن به :branch_name دعوت شده‌اید."
                     }
                 }
+            },
+            "sections": {
+                "order": "سفارش",
+                "delivery": "تحویل",
+                "payment": "پرداخت",
+                "support": "پشتیبانی",
+                "request": "درخواست",
+                "purchase": "خرید",
+                "sale": "فروش",
+                "inventory": "موجودی",
+                "license": "جواز",
+                "system": "سیستم",
+                "general": "عمومی"
+            },
+            "categories": {
+                "orders": "سفارش‌ها",
+                "delivery": "تحویل",
+                "payments": "پرداخت‌ها",
+                "support": "پشتیبانی",
+                "account": "حساب کاربری",
+                "promotions": "تخفیف‌ها و پیشنهادها",
+                "purchase": "خریدها",
+                "sale": "فروش‌ها",
+                "inventory": "موجودی",
+                "requests": "درخواست‌ها",
+                "license": "جواز",
+                "system": "سیستم"
             }
         },
         "photo_browse": {
