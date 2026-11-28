@@ -74,7 +74,17 @@
             "delete_all_read": "حذف همه اعلان‌های خوانده‌شده",
             "returned": "مسترد شد",
             "sections": {
-                "order": "سفارش"
+                "order": "سفارش",
+                "delivery": "تحویل",
+                "payment": "پرداخت",
+                "support": "پشتیبانی",
+                "request": "درخواست",
+                "purchase": "خرید",
+                "sale": "فروش",
+                "inventory": "موجودی",
+                "license": "جواز",
+                "system": "سیستم",
+                "general": "عمومی"
             },
             "types": {
                 "order": {
@@ -93,10 +103,105 @@
                     "delivery_delivered": {
                         "title": "سفارش تحویل داده شد",
                         "body": "سفارش :order_number به مشتری تحویل داده شد."
+                    },
+                    "customer_placed": {
+                        "title": "سفارش جدید مشتری",
+                        "body": "مشتری سفارش :order_number به مبلغ :amount :currency_code ثبت کرد."
+                    },
+                    "cancelled": {
+                        "title": "سفارش لغو شد",
+                        "body": "سفارش :order_number توسط مشتری لغو شد."
+                    }
+                },
+                "delivery": {
+                    "customer_picked_up": {
+                        "title": "سفارش شما تحویل پیک شد",
+                        "body": "پیک سفارش :order_number شما را تحویل گرفت."
+                    },
+                    "customer_out_for_delivery": {
+                        "title": "در حال ارسال به شما",
+                        "body": "سفارش :order_number شما در مسیر تحویل است."
+                    },
+                    "customer_failed_attempt": {
+                        "title": "تلاش تحویل ناموفق بود",
+                        "body": "پیک نتوانست سفارش :order_number را تحویل دهد."
+                    },
+                    "customer_delivered": {
+                        "title": "سفارش تحویل داده شد",
+                        "body": "سفارش :order_number شما تحویل داده شد."
+                    }
+                },
+                "customer_order": {
+                    "placed": {
+                        "title": "سفارش ثبت شد",
+                        "body": "سفارش :order_number شما به مبلغ :amount :currency_code ثبت شد."
+                    },
+                    "approved": {
+                        "title": "سفارش تایید شد",
+                        "body": "سفارش :order_number شما توسط فروشگاه تایید شد."
+                    },
+                    "cancelled": {
+                        "title": "سفارش لغو شد",
+                        "body": "سفارش :order_number شما لغو شد."
+                    }
+                },
+                "customer_payment": {
+                    "succeeded": {
+                        "title": "پرداخت تایید شد",
+                        "body": "پرداخت :amount :currency_code برای سفارش :order_number تایید شد."
+                    }
+                },
+                "payment": {
+                    "customer_paid": {
+                        "title": "پرداخت دریافت شد",
+                        "body": "پرداخت مشتری به مبلغ :amount :currency_code برای سفارش :order_number دریافت شد."
+                    }
+                },
+                "support": {
+                    "reply": {
+                        "title": "پاسخ جدید پشتیبانی",
+                        "body": "پشتیبانی به تیکت :ticket_number پاسخ داد: :subject"
+                    },
+                    "status_updated": {
+                        "title": "به‌روزرسانی تیکت پشتیبانی",
+                        "body": "وضعیت تیکت :ticket_number به :status تغییر یافت."
+                    }
+                },
+                "account": {
+                    "join_invite": {
+                        "title": "دعوت به شعبه",
+                        "body": "شما برای پیوستن به :branch_name دعوت شده‌اید."
                     }
                 }
             },
-            "updating": "در حال بروزرسانی..."
+            "updating": "در حال بروزرسانی...",
+            "unread_count": "خوانده‌نشده: :count",
+            "all_categories": "همه",
+            "mark_as_read": "علامت به‌عنوان خوانده‌شده",
+            "preferences": {
+                "tab": "تنظیمات",
+                "title": "تنظیمات اطلاعیه‌ها",
+                "description": "کانال‌های دریافت اطلاعیه را برای هر دسته‌بندی انتخاب کنید.",
+                "in_app": "درون‌برنامه",
+                "push": "اعلان فوری (Push)",
+                "email": "ایمیل",
+                "saved": "تنظیمات اطلاعیه‌ها ذخیره شد.",
+                "save_failed": "ذخیره تنظیمات اطلاعیه‌ها ناموفق بود."
+            },
+            "categories": {
+                "orders": "سفارش‌ها",
+                "delivery": "تحویل",
+                "payments": "پرداخت‌ها",
+                "support": "پشتیبانی",
+                "account": "حساب کاربری",
+                "promotions": "تخفیف‌ها و پیشنهادها",
+                "purchase": "خریدها",
+                "sale": "فروش‌ها",
+                "inventory": "موجودی",
+                "requests": "درخواست‌ها",
+                "license": "جواز",
+                "system": "سیستم"
+            }
         },
         "photo_browse": {
             "auth_required": "لازمه لاگین است. لطفاً وارد شوید.",

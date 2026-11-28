@@ -74,7 +74,17 @@
             "delete_all_read": "ټول لوستل شوي خبرتیاوې حذف کړئ",
             "returned": "بیرته راګرځول شوی",
             "sections": {
-                "order": "سفارش"
+                "order": "سفارش",
+                "delivery": "لېږد",
+                "payment": "تادیه",
+                "support": "ملاتړ",
+                "request": "غوښتنه",
+                "purchase": "پیرود",
+                "sale": "پلور",
+                "inventory": "شتون",
+                "license": "جواز",
+                "system": "سیسټم",
+                "general": "عمومي"
             },
             "types": {
                 "order": {
@@ -93,10 +103,105 @@
                     "delivery_delivered": {
                         "title": "امر وسپارل شو",
                         "body": "امر :order_number مشتري ته وسپارل شو."
+                    },
+                    "customer_placed": {
+                        "title": "د مشتري نوی امر",
+                        "body": "مشتري د :amount :currency_code په ارزښت امر :order_number ثبت کړ."
+                    },
+                    "cancelled": {
+                        "title": "امر لغوه شو",
+                        "body": "امر :order_number د مشتري لخوا لغوه شو."
+                    }
+                },
+                "delivery": {
+                    "customer_picked_up": {
+                        "title": "ستاسو امر لېږدوونکي واخیست",
+                        "body": "لېږدوونکي ستاسو امر :order_number واخیست."
+                    },
+                    "customer_out_for_delivery": {
+                        "title": "سپارلو ته وتلی",
+                        "body": "ستاسو امر :order_number ستاسو پر لور روان دی."
+                    },
+                    "customer_failed_attempt": {
+                        "title": "د سپارلو هڅه ناکامه شوه",
+                        "body": "لېږدوونکي ونه شو کولای امر :order_number وسپاري."
+                    },
+                    "customer_delivered": {
+                        "title": "امر وسپارل شو",
+                        "body": "ستاسو امر :order_number وسپارل شو."
+                    }
+                },
+                "customer_order": {
+                    "placed": {
+                        "title": "امر ثبت شو",
+                        "body": "ستاسو امر :order_number د :amount :currency_code په ارزښت ثبت شو."
+                    },
+                    "approved": {
+                        "title": "امر تایید شو",
+                        "body": "ستاسو امر :order_number د پلورنځي لخوا تایید شو."
+                    },
+                    "cancelled": {
+                        "title": "امر لغوه شو",
+                        "body": "ستاسو امر :order_number لغوه شو."
+                    }
+                },
+                "customer_payment": {
+                    "succeeded": {
+                        "title": "تادیه تایید شوه",
+                        "body": "د :order_number امر لپاره د :amount :currency_code تادیه تایید شوه."
+                    }
+                },
+                "payment": {
+                    "customer_paid": {
+                        "title": "تادیه ترلاسه شوه",
+                        "body": "د :order_number امر لپاره د مشتري :amount :currency_code تادیه ترلاسه شوه."
+                    }
+                },
+                "support": {
+                    "reply": {
+                        "title": "د ملاتړ نوی ځواب",
+                        "body": "ملاتړ ټیکټ :ticket_number ته ځواب ورکړ: :subject"
+                    },
+                    "status_updated": {
+                        "title": "د ملاتړ ټیکټ تازه شو",
+                        "body": "د ټیکټ :ticket_number حالت :status ته بدل شو."
+                    }
+                },
+                "account": {
+                    "join_invite": {
+                        "title": "د څانګې بلنه",
+                        "body": "تاسو ته بلنه درکړل شوې چې له :branch_name سره یوځای شئ."
                     }
                 }
             },
-            "updating": "تازه کیږي..."
+            "updating": "تازه کیږي...",
+            "unread_count": "نه‌لوستل شوې: :count",
+            "all_categories": "ټول",
+            "mark_as_read": "د لوستل شوي په توګه نښه کړئ",
+            "preferences": {
+                "tab": "غوره توبونه",
+                "title": "د خبرتیاوو غوره توبونه",
+                "description": "د هرې کټګورۍ لپاره وټاکئ چې کومې لارې خبرتیاوې ترلاسه کړئ.",
+                "in_app": "په اپلیکیشن کې",
+                "push": "چټک اعلان (Push)",
+                "email": "برېښنالیک",
+                "saved": "د خبرتیاوو غوره توبونه خوندي شول.",
+                "save_failed": "د خبرتیاوو غوره توبونه خوندي نه شول."
+            },
+            "categories": {
+                "orders": "امرونه",
+                "delivery": "لېږد",
+                "payments": "تادیات",
+                "support": "ملاتړ",
+                "account": "حساب",
+                "promotions": "وړاندیزونه",
+                "purchase": "پیرودنې",
+                "sale": "پلور",
+                "inventory": "شتون",
+                "requests": "غوښتنې",
+                "license": "جواز",
+                "system": "سیسټم"
+            }
         },
         "photo_browse": {
             "auth_required": "احراز هویت اړین دی. مهرباني وکړئ ننوځئ.",
