@@ -1362,7 +1362,8 @@
                 "users": "User Accounts",
                 "employees": "Employees Directory",
                 "contacts": "Contact Requests",
-                "join_requests": "Join Requests"
+                "join_requests": "Join Requests",
+                "broadcasts": "Broadcasts & Emails"
             },
             "dashboard": {
                 "page_title": "System Support & Dev Dashboard",
@@ -1429,7 +1430,146 @@
                         "title": "Database Backups & Hourly PITR",
                         "description": "Inspect rolling hourly database backups in storage/app/private/backups, detect missed hours, verify 0%-loss binlog contiguity, and trigger manual backups.",
                         "badge": "Operations"
+                    },
+                    "broadcasts": {
+                        "title": "Bulk Notifications & Business Email",
+                        "description": "Send in-app + push broadcasts to users, businesses, or both, and dispatch updates or security alerts to business & owner emails.",
+                        "badge": "Communications"
                     }
+                }
+            },
+            "broadcasts": {
+                "page_title": "Bulk Notifications & Business Email",
+                "title": "Bulk Notifications & Business Email",
+                "subtitle": "Send isolated dual-portal notifications to customers, businesses, or both, and send bulk updates or security alerts to business owner and contact emails.",
+                "read_only_notice": "You have read-only preview access (`support.broadcast.view`). Grant `support.broadcast.manage` to send broadcasts.",
+                "tabs": {
+                    "notifications": "Bulk Notifications",
+                    "business_email": "Bulk Email (Businesses Only)"
+                },
+                "notifications": {
+                    "audience_label": "Target Audience",
+                    "audiences": {
+                        "users": "Users (Customers)",
+                        "businesses": "Businesses",
+                        "both": "Both (Users & Businesses)"
+                    },
+                    "user_targeting": "Customer / User Targeting",
+                    "user_scope_label": "User Scope",
+                    "user_scopes": {
+                        "all_active": "All active users",
+                        "selected": "Selected users only"
+                    },
+                    "select_users_label": "Search & Select Users",
+                    "select_users_placeholder": "Type at least 2 characters to search users...",
+                    "customer_category_label": "Customer Notification Category",
+                    "business_targeting": "Business Targeting",
+                    "business_scope_label": "Business Scope",
+                    "business_scopes": {
+                        "active": "Active businesses",
+                        "verified": "Verified active businesses",
+                        "all_non_deleted": "All non-deleted businesses",
+                        "selected": "Selected businesses only"
+                    },
+                    "select_businesses_label": "Search & Select Businesses",
+                    "select_businesses_placeholder": "Type at least 2 characters to search businesses...",
+                    "business_recipient_mode_label": "Business Delivery Mode",
+                    "business_recipient_modes": {
+                        "business_owners_admins": "Business Owners & Admins (1 per business)",
+                        "all_branches": "All Active Branches"
+                    },
+                    "business_category_label": "Business Notification Category",
+                    "content_heading": "Notification Content",
+                    "title_label": "Notification Title",
+                    "title_placeholder": "e.g. Scheduled platform maintenance tonight",
+                    "body_label": "Message Body",
+                    "body_placeholder": "Write the notification message that will appear in-app and via push notification...",
+                    "priority_label": "Priority",
+                    "priorities": {
+                        "normal": "Normal",
+                        "high": "High (Urgent / Security)"
+                    },
+                    "action_url_label": "Optional Deep Link / Action URL",
+                    "action_url_placeholder": "/notifications or https://...",
+                    "preview_heading": "Delivery Preview",
+                    "preview_users": "Users",
+                    "preview_businesses": "Businesses",
+                    "preview_branches": "Branches",
+                    "preview_total": "Total Dispatches",
+                    "submit_button": "Send Bulk Notification",
+                    "sending": "Queuing...",
+                    "confirm_title": "Confirm Bulk Notification Broadcast",
+                    "confirm_message": "Are you sure you want to queue this notification for :users user(s) and :businesses business target(s) (:total total)?",
+                    "confirm_yes": "Yes, queue notifications",
+                    "confirm_cancel": "Cancel"
+                },
+                "email": {
+                    "badge_businesses_only": "Businesses Only",
+                    "heading": "Bulk Business Email Sender",
+                    "subheading": "Send product updates, security alerts, maintenance notices, or policy announcements exclusively to business owner and contact email addresses.",
+                    "business_scope_label": "Target Businesses",
+                    "select_businesses_label": "Search & Select Businesses",
+                    "select_businesses_placeholder": "Type at least 2 characters to search businesses...",
+                    "sources_label": "Recipient Email Sources (Deduplicated)",
+                    "sources": {
+                        "owner_accounts": "Business Owner Accounts (Partners)",
+                        "business_admins": "Business-Scope Admin Accounts",
+                        "storefront_email": "Business Storefront Contact Email",
+                        "main_branch_email": "Main Branch Email",
+                        "all_branch_emails": "All Active Branch Emails"
+                    },
+                    "email_type_label": "Email Notice Type",
+                    "email_types": {
+                        "update": "Platform Update",
+                        "security_alert": "Security Alert",
+                        "maintenance": "Scheduled Maintenance",
+                        "announcement": "General Announcement",
+                        "policy": "Policy & Compliance"
+                    },
+                    "subject_label": "Email Subject",
+                    "subject_placeholder": "e.g. Important Security & API Update for Business Accounts",
+                    "greeting_label": "Custom Greeting (Optional)",
+                    "greeting_placeholder": "Leave blank to personalize per recipient / business",
+                    "body_label": "Email Body",
+                    "body_placeholder": "Write the full update, security instructions, or announcement for business owners...",
+                    "cta_label": "Button Label (Optional)",
+                    "cta_label_placeholder": "e.g. Review Security Settings",
+                    "cta_url": "Button URL (Optional)",
+                    "cta_url_placeholder": "https://layatanahi.com/business/...",
+                    "preview_heading": "Recipient Email Preview",
+                    "preview_businesses": "Matching Businesses",
+                    "preview_unique_emails": "Unique Valid Emails",
+                    "sample_heading": "Sample Resolved Recipients",
+                    "no_sample": "No matching valid email addresses found for the current filters.",
+                    "submit_button": "Send Business Bulk Email",
+                    "sending": "Queuing...",
+                    "confirm_title": "Confirm Business Bulk Email",
+                    "confirm_message": "Are you sure you want to queue this :type email to :emails unique business email address(es) across :businesses business(es)?",
+                    "confirm_yes": "Yes, queue emails",
+                    "confirm_cancel": "Cancel"
+                },
+                "categories": {
+                    "orders": "Orders",
+                    "delivery": "Delivery",
+                    "payments": "Payments",
+                    "support": "Support",
+                    "account": "Account & Security",
+                    "promotions": "Promotions",
+                    "purchase": "Purchases",
+                    "sale": "Sales",
+                    "inventory": "Inventory",
+                    "requests": "Requests",
+                    "license": "Licenses",
+                    "system": "System & Alerts"
+                },
+                "history": {
+                    "title": "Recent Broadcast Dispatches",
+                    "empty": "No bulk notifications or business emails have been dispatched yet.",
+                    "type_notifications": "Bulk Notification",
+                    "type_emails": "Business Bulk Email",
+                    "targets": "Targets",
+                    "actor": "Sent By",
+                    "date": "Dispatched At"
                 }
             }
         }

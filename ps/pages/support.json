@@ -1362,7 +1362,8 @@
                 "users": "د کاروونکو حسابونه",
                 "employees": "د کارکوونکو لړلیک",
                 "contacts": "د اړیکو غوښتنې",
-                "join_requests": "د یوځای کېدو غوښتنې"
+                "join_requests": "د یوځای کېدو غوښتنې",
+                "broadcasts": "ډله‌ییز خبرتیاوې او ایمیل"
             },
             "dashboard": {
                 "page_title": "د سیسټم ملاتړ او پراختیا ډشبورډ",
@@ -1429,7 +1430,146 @@
                         "title": "د ډیټابیس بیک اپ او ساعتوار بیا رغونه",
                         "description": "ساعتوار ډیټابیس بیک اپونه وڅېړئ، پاتې شوي ساعتونه ومومئ او د باینري لاګونو تسلسل تایید کړئ.",
                         "badge": "عملیات"
+                    },
+                    "broadcasts": {
+                        "title": "ډله‌ییز خبرتیاوې او د سوداګرۍ ایمیل",
+                        "description": "کاروونکو، سوداګریو یا دواړو ته ډله‌ییز خبرتیاوې ولېږئ او د سوداګرۍ مالکانو ته د تازه معلوماتو یا امنیتي خبرتیا ایمیلونه واستوئ.",
+                        "badge": "اړیکې"
                     }
+                }
+            },
+            "broadcasts": {
+                "page_title": "ډله‌ییز خبرتیاوې او د سوداګرۍ ایمیل",
+                "title": "ډله‌ییز خبرتیاوې او د سوداګرۍ ایمیل",
+                "subtitle": "پېرېدونکو، سوداګریو یا دواړو ته جلا خبرتیاوې ولېږئ او یوازې د سوداګریو مالکانو او ثبت شوو اړیکو ته ډله‌ییز ایمیلونه واستوئ.",
+                "read_only_notice": "تاسو یوازې د لوستلو لاسرسی (`support.broadcast.view`) لرئ. د لېږلو لپاره `support.broadcast.manage` اړین دی.",
+                "tabs": {
+                    "notifications": "ډله‌ییز خبرتیاوې",
+                    "business_email": "ډله‌ییز ایمیل (یوازې سوداګرۍ)"
+                },
+                "notifications": {
+                    "audience_label": "هدف مخاطبان",
+                    "audiences": {
+                        "users": "کاروونکي (پېرېدونکي)",
+                        "businesses": "سوداګرۍ",
+                        "both": "دواړه (کاروونکي او سوداګرۍ)"
+                    },
+                    "user_targeting": "د کاروونکو / پېرېدونکو هدف ټاکل",
+                    "user_scope_label": "د کاروونکو ساحه",
+                    "user_scopes": {
+                        "all_active": "ټول فعال کاروونکي",
+                        "selected": "یوازې ټاکل شوي کاروونکي"
+                    },
+                    "select_users_label": "کاروونکي ولټوئ او وټاکئ",
+                    "select_users_placeholder": "د کاروونکي لټون لپاره لږ تر لږه ۲ توري ولیکئ...",
+                    "customer_category_label": "د پېرېدونکي خبرتیا کټګوري",
+                    "business_targeting": "د سوداګریو هدف ټاکل",
+                    "business_scope_label": "د سوداګریو ساحه",
+                    "business_scopes": {
+                        "active": "فعالې سوداګرۍ",
+                        "verified": "تایید شوې فعالې سوداګرۍ",
+                        "all_non_deleted": "ټولې غیر حذف شوې سوداګرۍ",
+                        "selected": "یوازې ټاکل شوې سوداګرۍ"
+                    },
+                    "select_businesses_label": "سوداګرۍ ولټوئ او وټاکئ",
+                    "select_businesses_placeholder": "د سوداګرۍ لټون لپاره لږ تر لږه ۲ توري ولیکئ...",
+                    "business_recipient_mode_label": "سوداګرۍ ته د لېږلو طریقه",
+                    "business_recipient_modes": {
+                        "business_owners_admins": "د سوداګرۍ مالکان او مدیران (د هرې سوداګرۍ لپاره ۱)",
+                        "all_branches": "ټولې فعالې څانګې"
+                    },
+                    "business_category_label": "د سوداګرۍ خبرتیا کټګوري",
+                    "content_heading": "د خبرتیا منځپانګه",
+                    "title_label": "د خبرتیا سرلیک",
+                    "title_placeholder": "لکه: د سیسټم پلان شوی تازه معلومات",
+                    "body_label": "د پیغام متن",
+                    "body_placeholder": "هغه پیغام ولیکئ چې په اپلیکیشن او پوش خبرتیا کې ښکاره شي...",
+                    "priority_label": "لومړیتوب",
+                    "priorities": {
+                        "normal": "عادي",
+                        "high": "لوړ (بیړنی / امنیتي)"
+                    },
+                    "action_url_label": "اختیاري لینک",
+                    "action_url_placeholder": "/notifications یا https://...",
+                    "preview_heading": "د لېږلو مخکتنه",
+                    "preview_users": "کاروونکي",
+                    "preview_businesses": "سوداګرۍ",
+                    "preview_branches": "څانګې",
+                    "preview_total": "ټول ترلاسه کوونکي",
+                    "submit_button": "ډله‌ییز خبرتیا ولېږئ",
+                    "sending": "په کتار کې اچول...",
+                    "confirm_title": "د ډله‌ییز خبرتیا تایید",
+                    "confirm_message": "ایا ډاډه یاست چې دا خبرتیا :users کاروونکو او :businesses سوداګریزو هدفونو (ټول :total) ته په کتار کې واچوئ؟",
+                    "confirm_yes": "هو، ولېږل شي",
+                    "confirm_cancel": "لغوه کول"
+                },
+                "email": {
+                    "badge_businesses_only": "یوازې سوداګرۍ",
+                    "heading": "د سوداګریو ډله‌ییز ایمیل لېږونکی",
+                    "subheading": "تازه معلومات، امنیتي خبرتیاوې، د ساتنې اعلانونه او د پالیسۍ خبرتیاوې یوازې د سوداګرۍ مالکانو او رسمي ایمیلونو ته ولېږئ.",
+                    "business_scope_label": "هدف سوداګرۍ",
+                    "select_businesses_label": "سوداګرۍ ولټوئ او وټاکئ",
+                    "select_businesses_placeholder": "د سوداګرۍ لټون لپاره لږ تر لږه ۲ توري ولیکئ...",
+                    "sources_label": "د ایمیل سرچینې (بې تکراره)",
+                    "sources": {
+                        "owner_accounts": "د سوداګرۍ مالکانو حسابونه",
+                        "business_admins": "د سوداګرۍ کچې مدیران",
+                        "storefront_email": "د پلورنځي اړیکې ایمیل",
+                        "main_branch_email": "د اصلي څانګې ایمیل",
+                        "all_branch_emails": "د ټولو فعالو څانګو ایمیلونه"
+                    },
+                    "email_type_label": "د ایمیل ډول",
+                    "email_types": {
+                        "update": "د سیسټم تازه معلومات",
+                        "security_alert": "امنیتي خبرتیا",
+                        "maintenance": "پلان شوې ساتنه",
+                        "announcement": "عمومي اعلان",
+                        "policy": "پالیسي او مقررات"
+                    },
+                    "subject_label": "د ایمیل موضوع",
+                    "subject_placeholder": "لکه: د سوداګریزو حسابونو لپاره مهم امنیتي خبرتیا",
+                    "greeting_label": "اختیاري سلام",
+                    "greeting_placeholder": "د شخصي سلام لپاره تش پرېږدئ",
+                    "body_label": "د ایمیل متن",
+                    "body_placeholder": "د تازه معلوماتو، امنیتي لارښوونو یا اعلان بشپړ متن ولیکئ...",
+                    "cta_label": "د تڼۍ متن (اختیاري)",
+                    "cta_label_placeholder": "لکه: امنیتي تنظیمات وګورئ",
+                    "cta_url": "د تڼۍ لینک (اختیاري)",
+                    "cta_url_placeholder": "https://layatanahi.com/business/...",
+                    "preview_heading": "د ایمیل ترلاسه کوونکو مخکتنه",
+                    "preview_businesses": "برابرې سوداګرۍ",
+                    "preview_unique_emails": "بې‌تکراره باوري ایمیلونه",
+                    "sample_heading": "د ترلاسه کوونکو بېلګې",
+                    "no_sample": "د اوسنیو فلټرونو لپاره کوم باوري ایمیل ونه موندل شو.",
+                    "submit_button": "د سوداګرۍ ډله‌ییز ایمیل ولېږئ",
+                    "sending": "په کتار کې اچول...",
+                    "confirm_title": "د سوداګرۍ ډله‌ییز ایمیل تایید",
+                    "confirm_message": "ایا ډاډه یاست چې دا :type ایمیل د :businesses سوداګریو :emails بې‌تکراره ایمیل پتو ته په کتار کې واچوئ؟",
+                    "confirm_yes": "هو، ایمیلونه ولېږل شي",
+                    "confirm_cancel": "لغوه کول"
+                },
+                "categories": {
+                    "orders": "سپارښتنې",
+                    "delivery": "لېږد",
+                    "payments": "تادیات",
+                    "support": "ملاتړ",
+                    "account": "حساب او امنیت",
+                    "promotions": "تخفیفونه",
+                    "purchase": "پېرودنې",
+                    "sale": "پلور",
+                    "inventory": "زېرمه",
+                    "requests": "غوښتنلیکونه",
+                    "license": "جوازونه",
+                    "system": "سیسټم او خبرتیاوې"
+                },
+                "history": {
+                    "title": "وروستي ډله‌ییز لېږل",
+                    "empty": "تر اوسه هېڅ ډله‌ییز خبرتیا یا ایمیل نه دی لېږل شوی.",
+                    "type_notifications": "ډله‌ییز خبرتیا",
+                    "type_emails": "د سوداګرۍ ډله‌ییز ایمیل",
+                    "targets": "هدفونه",
+                    "actor": "لېږونکی",
+                    "date": "نېټه"
                 }
             }
         }

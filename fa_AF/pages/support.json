@@ -1327,7 +1327,8 @@
                 "users": "حساب‌های کاربری",
                 "employees": "فهرست کارمندان",
                 "contacts": "درخواست‌های تماس",
-                "join_requests": "درخواست‌های پیوستن"
+                "join_requests": "درخواست‌های پیوستن",
+                "broadcasts": "اطلاع‌رسانی و ایمیل گروهی"
             },
             "tickets": {
                 "title": "تیکت‌های پشتیبانی",
@@ -1423,7 +1424,146 @@
                         "title": "پشتیبان‌گیری دیتابیس و بازیابی ساعتی",
                         "description": "پشتیبان‌های ساعتی دیتابیس را بررسی کنید، ساعت‌های ازدست‌رفته را شناسایی و یکپارچگی گزارش‌های باینری را تأیید کنید.",
                         "badge": "عملیات"
+                    },
+                    "broadcasts": {
+                        "title": "اعلان‌ها و ایمیل گروهی کسب‌وکارها",
+                        "description": "ارسال اعلان گروهی (درون‌برنامه و پوش) به کاربران، کسب‌وکارها یا هر دو، و ارسال ایمیل بروزرسانی یا هشدار امنیتی به مالکان کسب‌وکارها.",
+                        "badge": "ارتباطات"
                     }
+                }
+            },
+            "broadcasts": {
+                "page_title": "ارسال اعلان و ایمیل گروهی",
+                "title": "ارسال اعلان و ایمیل گروهی",
+                "subtitle": "ارسال اعلان‌های تفکیک‌شده برای مشتریان، کسب‌وکارها یا هر دو، و ارسال ایمیل‌های گروهی بروزرسانی یا هشدار امنیتی ویژه کسب‌وکارها.",
+                "read_only_notice": "شما دسترسی فقط‌خواندنی پیش‌نمایش (`support.broadcast.view`) دارید. برای ارسال، دسترسی `support.broadcast.manage` لازم است.",
+                "tabs": {
+                    "notifications": "اعلان‌های گروهی",
+                    "business_email": "ایمیل گروهی (ویژه کسب‌وکارها)"
+                },
+                "notifications": {
+                    "audience_label": "مخاطبان هدف",
+                    "audiences": {
+                        "users": "کاربران (مشتریان)",
+                        "businesses": "کسب‌وکارها",
+                        "both": "هر دو (کاربران و کسب‌وکارها)"
+                    },
+                    "user_targeting": "هدف‌گذاری کاربران / مشتریان",
+                    "user_scope_label": "دامنه کاربران",
+                    "user_scopes": {
+                        "all_active": "همه کاربران فعال",
+                        "selected": "فقط کاربران انتخاب‌شده"
+                    },
+                    "select_users_label": "جستجو و انتخاب کاربران",
+                    "select_users_placeholder": "حداقل ۲ حرف برای جستجوی کاربر تایپ کنید...",
+                    "customer_category_label": "دسته‌بندی اعلان مشتری",
+                    "business_targeting": "هدف‌گذاری کسب‌وکارها",
+                    "business_scope_label": "دامنه کسب‌وکارها",
+                    "business_scopes": {
+                        "active": "کسب‌وکارهای فعال",
+                        "verified": "کسب‌وکارهای فعال و تأییدشده",
+                        "all_non_deleted": "همه کسب‌وکارهای حذف‌نشده",
+                        "selected": "فقط کسب‌وکارهای انتخاب‌شده"
+                    },
+                    "select_businesses_label": "جستجو و انتخاب کسب‌وکارها",
+                    "select_businesses_placeholder": "حداقل ۲ حرف برای جستجوی کسب‌وکار تایپ کنید...",
+                    "business_recipient_mode_label": "شیوه تحویل به کسب‌وکار",
+                    "business_recipient_modes": {
+                        "business_owners_admins": "مالکان و مدیران کسب‌وکار (۱ اعلان برای هر کسب‌وکار)",
+                        "all_branches": "همه شعبه‌های فعال"
+                    },
+                    "business_category_label": "دسته‌بندی اعلان کسب‌وکار",
+                    "content_heading": "محتوای اعلان",
+                    "title_label": "عنوان اعلان",
+                    "title_placeholder": "مثلاً: بروزرسانی و نگهداری برنامه‌ریزی‌شده سامانه",
+                    "body_label": "متن پیام",
+                    "body_placeholder": "متن اعلان که در برنامه و به صورت پوش‌نوتیفیکیشن نمایش داده می‌شود را بنویسید...",
+                    "priority_label": "اولویت",
+                    "priorities": {
+                        "normal": "عادی",
+                        "high": "بالا (فوری / امنیتی)"
+                    },
+                    "action_url_label": "لینک اقدام اختیاری",
+                    "action_url_placeholder": "/notifications یا https://...",
+                    "preview_heading": "پیش‌نمایش ارسال",
+                    "preview_users": "کاربران",
+                    "preview_businesses": "کسب‌وکارها",
+                    "preview_branches": "شعبه‌ها",
+                    "preview_total": "مجموع گیرندگان",
+                    "submit_button": "ارسال اعلان گروهی",
+                    "sending": "در حال صف‌بندی...",
+                    "confirm_title": "تأیید ارسال اعلان گروهی",
+                    "confirm_message": "آیا مطمئن هستید که این اعلان برای :users کاربر و :businesses هدف کسب‌وکار (مجموع :total) در صف ارسال قرار گیرد؟",
+                    "confirm_yes": "بله، ارسال شود",
+                    "confirm_cancel": "انصراف"
+                },
+                "email": {
+                    "badge_businesses_only": "فقط کسب‌وکارها",
+                    "heading": "ارسال ایمیل گروهی به کسب‌وکارها",
+                    "subheading": "بروزرسانی‌ها، هشدارهای امنیتی، اطلاعیه‌های نگهداری یا قوانین را به ایمیل مالکان و مخاطبان ثبت‌شده کسب‌وکارها ارسال کنید.",
+                    "business_scope_label": "کسب‌وکارهای هدف",
+                    "select_businesses_label": "جستجو و انتخاب کسب‌وکارها",
+                    "select_businesses_placeholder": "حداقل ۲ حرف برای جستجوی کسب‌وکار تایپ کنید...",
+                    "sources_label": "منابع ایمیل گیرندگان (بدون تکرار)",
+                    "sources": {
+                        "owner_accounts": "حساب‌های مالکان کسب‌وکار (شرکا)",
+                        "business_admins": "مدیران کل کسب‌وکار",
+                        "storefront_email": "ایمیل تماس فروشگاه کسب‌وکار",
+                        "main_branch_email": "ایمیل شعبه اصلی",
+                        "all_branch_emails": "ایمیل همه شعبه‌های فعال"
+                    },
+                    "email_type_label": "نوع ایمیل",
+                    "email_types": {
+                        "update": "بروزرسانی سامانه",
+                        "security_alert": "هشدار امنیتی",
+                        "maintenance": "نگهداری برنامه‌ریزی‌شده",
+                        "announcement": "اطلاعیه عمومی",
+                        "policy": "قوانین و مقررات"
+                    },
+                    "subject_label": "موضوع ایمیل",
+                    "subject_placeholder": "مثلاً: هشدار امنیتی و بروزرسانی مهم حساب‌های کسب‌وکار",
+                    "greeting_label": "سلام سفارشی (اختیاری)",
+                    "greeting_placeholder": "برای سلام شخصی‌سازی‌شده بر اساس نام مالک/کسب‌وکار خالی بگذارید",
+                    "body_label": "متن ایمیل",
+                    "body_placeholder": "جزئیات کامل بروزرسانی، راهنمای امنیتی یا اطلاعیه را بنویسید...",
+                    "cta_label": "متن دکمه (اختیاری)",
+                    "cta_label_placeholder": "مثلاً: بررسی تنظیمات امنیتی",
+                    "cta_url": "لینک دکمه (اختیاری)",
+                    "cta_url_placeholder": "https://layatanahi.com/business/...",
+                    "preview_heading": "پیش‌نمایش ایمیل‌های گیرنده",
+                    "preview_businesses": "کسب‌وکارهای منطبق",
+                    "preview_unique_emails": "ایمیل‌های معتبر یکتا",
+                    "sample_heading": "نمونه گیرندگان شناسایی‌شده",
+                    "no_sample": "هیچ ایمیل معتبری با فیلترهای فعلی یافت نشد.",
+                    "submit_button": "ارسال ایمیل گروهی کسب‌وکارها",
+                    "sending": "در حال صف‌بندی...",
+                    "confirm_title": "تأیید ارسال ایمیل گروهی کسب‌وکارها",
+                    "confirm_message": "آیا مطمئن هستید که ایمیل :type برای :emails آدرس ایمیل یکتای کسب‌وکار در :businesses کسب‌وکار در صف ارسال قرار گیرد؟",
+                    "confirm_yes": "بله، ایمیل‌ها ارسال شود",
+                    "confirm_cancel": "انصراف"
+                },
+                "categories": {
+                    "orders": "سفارش‌ها",
+                    "delivery": "تحویل",
+                    "payments": "پرداخت‌ها",
+                    "support": "پشتیبانی",
+                    "account": "حساب و امنیت",
+                    "promotions": "پیشنهادها",
+                    "purchase": "خریدها",
+                    "sale": "فروش‌ها",
+                    "inventory": "موجودی",
+                    "requests": "درخواست‌ها",
+                    "license": "جوازها",
+                    "system": "سیستم و هشدارها"
+                },
+                "history": {
+                    "title": "تاریخچه ارسال‌های گروهی اخیر",
+                    "empty": "هنوز هیچ اعلان یا ایمیل گروهی ارسال نشده است.",
+                    "type_notifications": "اعلان گروهی",
+                    "type_emails": "ایمیل گروهی کسب‌وکار",
+                    "targets": "مخاطبان",
+                    "actor": "ارسال‌کننده",
+                    "date": "زمان ارسال"
                 }
             }
         }
