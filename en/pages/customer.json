@@ -753,7 +753,15 @@
                 "keyboard_hint": "Enter to send · Shift+Enter for a new line",
                 "history_pinned": "Pinned",
                 "pin_chat": "Pin chat",
-                "unpin_chat": "Unpin chat"
+                "unpin_chat": "Unpin chat",
+                "mode_ask": "Ask",
+                "mode_agent": "Agent",
+                "mode_ask_description": "Answer questions from docs and the web without making changes.",
+                "mode_agent_description": "Query records and perform assistant actions with confirmation.",
+                "ask_mode_placeholder": "Ask about docs, guides, or the web (read-only)...",
+                "sources_label": "Sources",
+                "docs_source": "Docs",
+                "web_source": "Web"
             },
             "go_to_login_page": "Go to login page",
             "orders": {

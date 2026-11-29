@@ -689,7 +689,15 @@
                 "keyboard_hint": "د لېږلو لپاره Enter · د نوې کرښې لپاره Shift+Enter",
                 "history_pinned": "پین شوي",
                 "pin_chat": "پین کول",
-                "unpin_chat": "پین لرې کول"
+                "unpin_chat": "پین لرې کول",
+                "mode_ask": "پوښتنه",
+                "mode_agent": "عامل",
+                "mode_ask_description": "له اسنادو او ویب څخه پوښتنو ته ځواب ورکول، پرته له کوم بدلون راوستلو.",
+                "mode_agent_description": "د معلوماتو لټون او ستاسو په تایید سره د کړنو ترسره کول.",
+                "ask_mode_placeholder": "د اسنادو، لارښودونو یا ویب په اړه وپوښتئ (یوازې لوستل)...",
+                "sources_label": "سرچینې",
+                "docs_source": "اسناد",
+                "web_source": "ویب"
             },
             "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ",
             "orders": {

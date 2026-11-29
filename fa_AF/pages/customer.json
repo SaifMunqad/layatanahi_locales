@@ -729,7 +729,15 @@
                 "keyboard_hint": "Enter برای ارسال · Shift+Enter برای خط جدید",
                 "history_pinned": "سنجاق‌شده",
                 "pin_chat": "سنجاق کردن",
-                "unpin_chat": "برداشتن سنجاق"
+                "unpin_chat": "برداشتن سنجاق",
+                "mode_ask": "پرسش",
+                "mode_agent": "عامل",
+                "mode_ask_description": "پاسخ به پرسش‌ها از مستندات و وب بدون انجام هیچ تغییری.",
+                "mode_agent_description": "جستجو در اطلاعات و انجام عملیات با تأیید شما.",
+                "ask_mode_placeholder": "درباره مستندات، راهنماها یا وب بپرسید (فقط خواندنی)...",
+                "sources_label": "منابع",
+                "docs_source": "مستندات",
+                "web_source": "وب"
             },
             "go_to_login_page": "رفتن به صفحه ورود",
             "orders": {
