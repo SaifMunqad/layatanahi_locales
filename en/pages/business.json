@@ -2543,6 +2543,9 @@
         "low_stock_alerts": "Low stock alerts",
         "top_products": "Top Products",
         "select_branch": "Select Branch",
+        "new_customers_7_days": "New customers · last 7 days",
+        "daily_new_customers": "New customers by day",
+        "system": "System",
         "purchase": "Purchase",
         "purchase_created": "Purchase created"
       },

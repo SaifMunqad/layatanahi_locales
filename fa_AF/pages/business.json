@@ -2497,6 +2497,9 @@
         "low_stock_alerts": "هشدار موجودی کم",
         "top_products": "محصولات برتر",
         "select_branch": "انتخاب شعبه",
+        "new_customers_7_days": "مشتریان جدید · ۷ روز گذشته",
+        "daily_new_customers": "مشتریان جدید به تفکیک روز",
+        "system": "سیستم",
         "purchase": "خرید",
         "purchase_created": "خرید ایجاد شد"
       },

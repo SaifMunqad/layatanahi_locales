@@ -2532,6 +2532,9 @@
         "low_stock_alerts": "د کمې موجودي خبرتیاوې",
         "top_products": "غوره محصولات",
         "select_branch": "څانګه غوره کړئ",
+        "new_customers_7_days": "نوي پېرودونکي · تېره ۷ ورځې",
+        "daily_new_customers": "د هرې ورځې نوي پېرودونکي",
+        "system": "سیسټم",
         "purchase": "پېرود",
         "purchase_created": "پېرود جوړ شو"
       },
