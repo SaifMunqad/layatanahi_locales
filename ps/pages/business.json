@@ -15,7 +15,7 @@
         "cancel_delete": "نه، بندول",
         "close_modal": "مودال بند کړئ",
         "make_sale_editable": "پلور د سمون وړ کړئ",
-        "make_sale_not_editable": "پلور د سمون وړ نه کړئ",
+        "make_sale_not_editable": "پلور د ��مون وړ نه کړئ",
         "make_sale_deletable": "پلور د ړنګولو وړ کړئ",
         "make_sale_not_deletable": "پلور د ړنګولو وړ نه کړئ",
         "make_purchase_editable": "پېرود د سمون وړ کړئ",
@@ -51,7 +51,7 @@
         "month": "میاشتنی",
         "usage_history": "د API وروستي غوښتنې",
         "no_usage": "تر اوسه د API غوښتنه نه ده ثبت شوې.",
-        "audit_history": "د سندونو تاریخچه",
+        "audit_history": "د سندونو تاریخ��ه",
         "no_audit": "تر اوسه د سندونو بدلون نه دی ثبت شوی.",
         "membership_required_to_manage": "تاسو دلته خپلې کیلي لغوه کولای شئ. د اسنادو جوړولو، سمولو یا بدلولو لپاره د اړوندې سوداګرۍ مدیریتي لاسرسی بېرته ترلاسه کړئ.",
         "empty": "تر اوسه د API سند نه دی جوړ شوی.",
@@ -288,7 +288,8 @@
           "empty": {
             "activities": "هیڅ د حساب فعالیت ونه موندل شو",
             "incoming": "هیڅ راتلونکې تبادله ونه موندل شوه",
-            "outgoing": "هیڅ وتلې تبادله ونه موندل شوه"
+            "outgoing": "هیڅ وتلې تبادله ونه موندل شوه",
+            "payments": "هیڅ تادیه ونه موندل شوه"
           },
           "fields": {
             "account_name": "د حساب نوم",
@@ -310,12 +311,16 @@
             "outgoing_payments": "وروستۍ ۳۰ وتلې تادیې",
             "latest_activities": "د حساب وروستي فعالیتونه",
             "latest_incoming_payments": "وروستۍ راغلې تادیې",
-            "latest_outgoing_payments": "وروستۍ وتلې تادیې"
+            "latest_outgoing_payments": "وروستۍ وتلې تادیې",
+            "latest_payments": "وروستۍ تادیې"
           },
           "tables": {
             "amount": "مقدار",
             "base": "اساس",
             "category": "کټګوري",
+            "credit": "کریډیټ",
+            "debit": "ډیبیټ",
+            "balance": "بیلانس",
             "date": "نېټه",
             "employee": "کارمند",
             "notes": "یادښت",
@@ -557,7 +562,7 @@
           "title": "د لګښت عمومي کټګوري اضافه کړئ",
           "main_category_label": "د لګښت اصلي کټګوري",
           "main_category_placeholder": "د لګښت اصلي کټګوري غوره کړئ",
-          "name_label": "د لګښت کټګورۍ نوم",
+          "name_label": "د لګښت کټګوري نوم",
           "code_label": "کوډ",
           "code_placeholder": "کوډ - یوازې انګلیسي",
           "description_label": "توضیحات",
@@ -1198,7 +1203,7 @@
             "presentations_description": "د هر ډول فعال مواد، اندازه، بڼه او بسته بندي.",
             "no_presentations": "تر اوسه د دې درملو کوم ډول نه دی اضافه شوی.",
             "no_details": "د دې ډول لپاره د درملو معلومات نه دي اضافه شوي.",
-            "generic_name": "جنر��ک نوم او اندازه",
+            "generic_name": "جنریک نوم او اندازه",
             "dosage_form": "د درملو بڼه",
             "pack": "د بسته اندازه",
             "sku": "د توکي کوډ",
@@ -1267,7 +1272,7 @@
           "create_failed": "د کټګورۍ جوړول ناکام شول.",
           "updated": "کټګوري په بریالیتوب سره تازه شوه!",
           "update_failed": "د کټګورۍ تازه کول ناکام شول.",
-          "deleted": "کټګوري په بریالیتوب سره ړنګه شوه!",
+          "deleted": "کټګوري په بریالیتوب سره ړنګ شو!",
           "delete_failed": "د کټګورۍ ړنګول ناکام شول."
         },
         "subcategory": {
@@ -1275,7 +1280,7 @@
           "create_failed": "د فرعي کټګورۍ جوړول ناکام شول.",
           "updated": "فرعي کټګوري په بریالیتوب سره تازه شوه!",
           "update_failed": "د فرعي کټګورۍ تازه کول ناکام شول.",
-          "deleted": "فرعي کټګوري په بریالیتوب سره ړنګه شوه!",
+          "deleted": "فرعي کټګوري په بریالیتوب سره ړنګ شوه!",
           "delete_failed": "د فرعي کټګورۍ ړنګول ناکام شول."
         },
         "brand": {
@@ -1306,9 +1311,9 @@
           "created": "د مالیې کټګوري په بریالیتوب سره جوړه شوه!",
           "create_failed": "د مالیې کټګورۍ جوړول ناکام شول.",
           "updated": "د مالیې کټګوري په بریالیتوب سره تازه شوه!",
-          "update_failed": "د مالیې کټګورۍ تازه کول ناکام شول.",
-          "deleted": "د مالیې کټګوري په بریالیتوب سره ړنګه شوه!",
-          "delete_failed": "د مالیې کټګورۍ ړنګول ناکام شول."
+          "update_failed": "د مالیې کټګوري تازه کول ناکام شول.",
+          "deleted": "د مالیې کټګوري په بریالیتوب سره ړنګ شوه!",
+          "delete_failed": "د مالیې کټګوري ړنګول ناکام شول."
         },
         "product_variant": {
           "created": "د محصول واریانټ په بریالیتوب سره جوړ شو!",
@@ -1438,7 +1443,7 @@
           "portal_title": "د لېږد پورټل",
           "portal_nav_link": "د لېږد پورټل",
           "page_title": "د لېږد امرونه",
-          "subtitle": "فعالې کڅوړې تعقیب کړئ، د لېږد حالتونه تازه کړئ، او لېږدوونکي وټاکئ.",
+          "subtitle": "فعالې کڅوکې تعقیب کړئ، د لېږد حالتونه تازه کړئ، او لېږدوونکي وټاکئ.",
           "detail_title": "د لېږد جزئیات",
           "back_to_orders": "د لېږد امرونو ته بېرته ستنېدل",
           "search_placeholder": "د امر شمېرې، تعقیب کوډ، پېرودونکي یا ځای له مخې لټون...",
@@ -1531,7 +1536,7 @@
             "no_events": "تر اوسه کومه پېښه نه ده ثبت شوې.",
             "public_note_badge": "پېرودونکی",
             "internal_note_badge": "کورنی",
-            "system_actor": "سیستم",
+            "system_actor": "سیسټم",
             "read_only_hint": "ستاسو د رول یا دې وروستي حالت لپاره کوم عمل شتون نلري."
           },
           "email": {
@@ -1619,7 +1624,7 @@
         },
         "contact": {
           "status_updated": "د اړیکې غوښتنې حالت په بریالیتوب سره تازه شو.",
-          "deleted_successfully": "د اړیکې غوښتنه په بریالیتوب سره ړنګه شوه."
+          "deleted_successfully": "د اړیکې غوښتنه په بریالیتوب سره ړنګ شوه."
         },
         "business": {
           "status_updated": "د سوداګرۍ حالت په بریالیتوب سره تازه شو."
@@ -1746,9 +1751,9 @@
             "update": "د مالياتو Category تازه کړئ",
             "method_label": "د مالياتو طریقه",
             "method_fixed": "ثابته سلنه",
-            "method_fixed_help": "یو ثابت نرخ ټول د ماليات وړ مبلغ پلي کېږي.",
+            "method_fixed_help": "یو ثابت نرخ ټول د مالیات وړ مبلغ پلو کیږي.",
             "method_progressive": "تدریجي پړاوونه",
-            "method_progressive_help": "د مبلغ هرې برخې ته یوازې د خپل پړاو نرخ پلي کېږي.",
+            "method_progressive_help": "د مبلغ هرې برخې ته یوازې د خپل پړاو نرخ پلي کیږي.",
             "brackets_title": "📊 د مالياتو پړاوونه",
             "add_bracket": "+ پړاو زیاتول",
             "add_bracket_title": "بل پړاو زیاتول",
@@ -1772,7 +1777,7 @@
             "total_tax_on": "د مالياتو ټوله برخه ",
             "no_taxable_portion": "د دې مبلغ لپاره هېڅ د ماليات وړ برخه په ټاکلو پړاوونو کې نه پراته وي.",
             "effective_rate": "فعال نرخ:",
-            "effective_rate_help": "— د مبلغ هره برخې ته یوازې د خپل پړاو نرخ پلي کېږي.",
+            "effective_rate_help": "— د مبلغ هره برخې ته یوازې د خپل پړاو نرخ پلي کیږي.",
             "err_min_two": "تدریجي مهال ویش لږ تر لږه دوو پړاوونو ته اړتیا لري.",
             "err_from_required": "د «له» مبلغ اړین دی.",
             "err_first_zero": "لومړی پړاو باید له 0 څخه پیل شي.",
@@ -1993,7 +1998,7 @@
         },
         "support_team": {
           "page_title": "د ملاتړ ډلې لاسرسی",
-          "subtitle": "هر کارونکي ته ټول یا ټاکل ملاتړ وړتیاوې ورکړئ.",
+          "subtitle": "هر کارونکي ته ټول یا ټاکل ملاتړ ��ړتیاوې ورکړئ.",
           "add_support": "+ ملاتړ زیات کړئ",
           "col_user": "کارونکی",
           "col_iam_access": "IAM لاسرسی",
@@ -2082,8 +2087,7 @@
             "captured": "نیول شوی",
             "approved": "تایید شوی",
             "pending": "په تمه",
-            "created": "جوړ شوی",
-            "initiated": "پیل شوی",
+            "created": "پیل شوی",
             "processing": "پروسه کیده",
             "in_progress": "روان",
             "open": "پرانیستی",
@@ -2152,7 +2156,7 @@
             "sender_account": "د لېږونکي حساب",
             "transaction_id": "د راکړې ورکړې پېژندنه",
             "order_user_id": "د فرمایش / کارونکي پېژندنه",
-            "amount": "مبلغ",
+            "amount": "مقدار",
             "signature": "لاسلیک",
             "signature_verified_at": "د لاسلیک د تایید وخت",
             "settlement": "تصفیه",
@@ -2225,7 +2229,7 @@
           "nav_section": "عملیات",
           "nav_title": "د ډیټابیس بیک اپ",
           "title": "د ډیټابیس ساعتوار بیک اپ او بیا رغونې څارنه",
-          "subtitle": "ساعتوار MySQL باینري لاګ بدلونونه او ورځني بشپړ بیک اپونه په :path کې د ۰٪ معلوماتو ضایع کیدو تضمین سره.",
+          "subtitle": "ساعتوار MySQL باینري لاګ بدلونونه او ورځنی بشپړ بیک اپونه په :path کې د ۰٪ معلوماتو ضایع کیدو تضمین سره.",
           "cards": {
             "hourly_coverage": "ساعتوار بیک اپ پوښښ",
             "no_missed_hours": "هیڅ پاتې ساعت نشته",
@@ -2442,7 +2446,7 @@
             "empty": "تراوسه پالیسي نشته. بې پالیسۍ فرمایشونه به کرښې جمع کوي.",
             "all_methods": "ټولې طریقې",
             "all_zones": "ټول زونونه",
-            "no_adjustments": "تعدیلونه نشته.",
+            "no_adjustments": "تعدی��ونه نشته.",
             "create_title": "نوې پالیسي جوړول",
             "edit_title": "پالیسي سمول",
             "ordering_hint": "تعدیلونه په ترتیب پلي کېږي: اضافي فیس او تخفیف، بیا لږترلږه/اعظمي حد، بیا وړیا لېږد.",
@@ -2473,7 +2477,7 @@
           },
           "simulator": {
             "title": "د لېږد بیې سمولیټر",
-            "subtitle": "مخکې له دې چې بدلونونه په تادیه اغیز وکړي، اصلي بیه وازمایئ.",
+            "subtitle": "مخکې له دې چې بدلونونه په تادیه اغیز وکړي، اصلي بیه وازمویئ.",
             "destination_city": "مقصد ښار",
             "no_address_assume_same_city": "تراوسه پته نشته (یو ښار فرضول)",
             "lines_title": "د فرمایش کرښې",
@@ -2608,8 +2612,8 @@
             "move_to_inventory": "انبار ته انتقال",
             "price_tag": "د پلور بیه",
             "purchase_price": "د پیرود بیه",
-            "quantity": "تعداد",
-            "reason": "دلیل",
+            "quantity": "مقدار",
+            "reason": "د بدلونونو دلیل",
             "sku": "د محصول کوډ (SKU)",
             "transfer_quantity": "د انتقال تعداد"
           },
@@ -2806,7 +2810,7 @@
           "branch": "نمایندګي"
         },
         "empty": {
-          "title": "په موجودۍ کې محصول نشته",
+          "title": "تر اوسه هیڅ محصول نه دی ورزیات شوی",
           "description": "لا تر اوسه ستاسو په پلورنځي یا انبار کې هیڅ محصول نشته. د محصول اضافه کولو لپاره پېرود وکړئ.",
           "purchase_button": "پېرود ثبتول"
         }
@@ -2871,7 +2875,7 @@
           "penalty_placeholder": "مقدار دننه کړئ",
           "currency": "اسعار",
           "currency_placeholder": "اسعار غوره کړئ",
-          "reason": "دلیل",
+          "reason": "د بدلونونو دلیل",
           "reason_placeholder": "د تنظیماتو دلیل دننه کړئ"
         },
         "reduce_modal": {
@@ -3115,7 +3119,7 @@
             "payment_method_label": "حساب",
             "payment_method_placeholder": "یو حساب غوره کړئ",
             "products_label": "محصولات",
-            "products_placeholder": "محصولات غوره کړئ... (د ټولو کټګوریو لټون لپاره په * پیل وکړئ)",
+            "products_placeholder": "محصولات غوره کړئ... (د ټولو کټګوریو لټون لپاره په * پیل کړئ)",
             "purchase_price": "د پیرود بیه",
             "batch_number": "د بچ شمېره",
             "manufacturing_date": "د تولید نېټه",
@@ -3253,6 +3257,14 @@
           "total": "ټول",
           "type": "ډول"
         },
+        "purchase_return": {
+          "created_at": "نیټه",
+          "pinned_supplier": "نوم",
+          "quantity": "تعداد",
+          "return_amount": "مبلغ",
+          "return_reason": "دلیل",
+          "returns": "د پیرود بیرته ستنیدنه"
+        },
         "purchase_supplier": {
           "supplier_phone": "تلیفون"
         },
@@ -3358,18 +3370,18 @@
         "products_table": {
           "currency": "اسعار",
           "price": "بیه",
-          "product_model": "ماډل",
+          "product_model": "محصول ماډل",
           "product_name": "محصول",
           "quantity": "تعداد"
         },
-        "purchase": "د پیرود سفارشونه",
+        "sale": "د پلور سفارشونه",
         "status": "حالت",
         "supplier_name": "د تأمین کونکي نوم",
         "total_amount": "ټول",
         "view_products": "محصولات وګورئ",
         "bulk": {
-          "reminder_label": "عمده بییه",
-          "applicable": "د :quantity واحدونو لپاره عمده بییه: په هر واحد :price"
+          "reminder_label": "عمده بیه",
+          "applicable": "د :quantity واحدونو لپاره عمده بیه: په هر واحد :price"
         }
       },
       "purchase_records": {
@@ -3492,13 +3504,13 @@
           "currency_label": "سکه",
           "currency_placeholder": "سکه غوره کړئ",
           "customer_label": "د پېرودونکي نوم",
-          "customer_placeholder": "یو پېرودونکي غوره کړئ...",
+          "customer_placeholder": "یو پېرودونکی غوره کړئ...",
           "discount": "تخفیف",
           "final_total": "وروستی ټول پلور",
-          "information": "د فوري ډراپ‌شیپنګ پلور لپاره له دې پاڼې کار واخلئ. په یوه معامله کې له رسونونکي وپیرئ او پېرودونکي ته یې وپلورئ.",
+          "information": "د فوري ډراپ‌شیپنګ پلور لپاره له دې پاڼې کار واخلئ. په یوه معامله کې له رسونکې وپیرئ او پېرودونکي ته یې وپلورئ.",
           "loss_badge": "(تاوان)",
           "page_title": "چټک پلور",
-          "payment_method_details": "د رسونونکي تادیر لپاره",
+          "payment_method_details": "د رسونکې تادیر لپاره",
           "payment_method_label": "د پیرود تادیر طریقه",
           "payment_method_placeholder": "طریقه غوره کړئ",
           "processing": "پروسه کیږي...",
@@ -3513,7 +3525,7 @@
           "sell_price": "د پلور بیه",
           "sell_total": "د پلور ټول",
           "supplier_label": "د رسونونکي نوم",
-          "supplier_placeholder": "یو رسونونکی غوره کړئ...",
+          "supplier_placeholder": "��و رسونونکی غوره کړئ...",
           "total_profit": "ټوله ګټه",
           "total_purchase": "د پیرود ټوله لګنه",
           "total_sale": "د پلور ټول"
@@ -3546,7 +3558,6 @@
         "sales": "پلورونه",
         "sell": {
           "normal": "عادي پلور",
-          "edit": "د پلور اصلاح",
           "quick": "چټک پلور"
         },
         "table": {
@@ -3554,7 +3565,7 @@
           "ordered_quantity": "تعداد",
           "product_name": "محصول",
           "sku": "ماډل",
-          "total_price": "ټول",
+          "total_price": "ټوله",
           "unit_price": "بیه"
         },
         "view": {
@@ -3599,7 +3610,7 @@
           "sale_id_label": "د پلور ID: ",
           "sale_info": "د پلور معلومات",
           "sale_invoice": "د پلور فاکتور",
-          "status_label": "حالت: ",
+          "status_label": "حالت",
           "sub_total_label": "فرعي ټول: ",
           "tax_label": "مالیه: ",
           "title": "پلور وګورئ",
@@ -3613,7 +3624,7 @@
         "city": "ښار",
         "contact": "اړیکه",
         "country": "هیواد",
-        "customers": "پېرودونکي",
+        "customers": "پې��ودونکي",
         "email": "برېښنالیک ادرس",
         "home": "کور",
         "id": "د پیژندپاڼې شمیره",
@@ -3650,6 +3661,7 @@
           },
           "tables": {
             "no_payments": "هیڅ تادیه ونه موندل شوه",
+            "payments": "هیڅ تادیه ونه موندل شوه",
             "no_purchases": "هیڅ پیرود ونه موندل شو",
             "payment_columns": {
               "reference": "مرجع",
@@ -3729,7 +3741,7 @@
         "products_table": {
           "currency": "اسعار",
           "price": "بیه",
-          "product_model": "ماډل",
+          "product_model": "محصول ماډل",
           "product_name": "محصول",
           "quantity": "تعداد"
         },
@@ -3839,8 +3851,8 @@
           "category_label": "کټګوري",
           "category_placeholder": "کټګوري غوره کړئ",
           "add_supplier": "رسونونکی اضافه کړئ",
-          "supplier_placeholder": "یو رسونونکی غوره کړئ...",
-          "supplier_label": "د رسونونکي نوم",
+          "supplier_placeholder": "یو رسونکی غوره کړئ...",
+          "supplier_label": "د رسونکې نوم",
           "section_purchase_details": "د پیرود جزئیات",
           "bill_number": "د بل نمبر",
           "optional": "اختیاري",
@@ -3851,7 +3863,7 @@
           "section_currency_payment": "سکه او تادیر",
           "currency_label": "سکه",
           "currency_placeholder": "سکه غوره کړئ",
-          "payment_method_details": "که غواړئ د پور اخیستونکي په توګه تادیر وکړئ، خالي پرېږدئ",
+          "payment_method_details": "که غواړئ د پور اخیستونکي په توګه تادیر وکړئ، خالي پریږدئ",
           "payment_method_label": "د تادیر طریقه",
           "payment_method_placeholder": "د تادیر طریقه غوره کړئ",
           "section_amount_summary": "د مبلغ لنډیز",
@@ -3989,7 +4001,7 @@
           "transfer_hint": "دا کارمند بلې څانګې یا دیپارتمنت ته انتقال کړئ.",
           "fire": "کارمند له دندې ګوښه کول",
           "fire_hint": "دا کارمند په لنډمهاله توګه حذف کړئ او د دوی ټول فعال سیشنونه پای ته ورسوئ.",
-          "not_permitted": "تاسو د دې کارمند د لاس مدیریت اجازه نلرئ."
+          "not_permitted": "تاسو خپل د ملاتړ لاسرسی نه شئ بدلولی."
         },
         "employee_view": {
           "title": "د کارمند لیدنه",
@@ -4067,7 +4079,7 @@
             "medical_notes": "طبي یادښتونه",
             "current_residence": "اوسنی استوګنځی",
             "permanent_residence": "اصلي استوګنځی",
-            "district": "ولسوالي / ناحیه",
+            "district": "ولسوالۍ / ناحیه",
             "subdistrict": "کلی / ګذر",
             "street": "سړک",
             "home": "کور",
@@ -4094,7 +4106,7 @@
           "notes": "یادښتونه",
           "first_name": "نوم",
           "last_name": "تخلص",
-          "id_card_number": "د تذکرې شمیره",
+          "id_card_number": "د تذکرې شمېره",
           "other_details_notes": "نور معلومات / یادښتونه",
           "save_guarantor": "تضمین کوونکی خوندي کول",
           "saving": "د خوندي کولو په حال کې..."
@@ -4201,7 +4213,7 @@
         "current_residence": "اوسنی استوګنځی",
         "description": "توضیحات",
         "district": "ولسوالۍ",
-        "email_address": "برېښنالیک ادرس",
+        "email_address": "د برېښنالیک پته",
         "home": "کور",
         "intro": "پیژندنه",
         "main_residence": "اصلي استوګنځی",
@@ -4250,6 +4262,7 @@
         "product_model": "د محصول ماډل",
         "product_code": "د محصول کوډ",
         "description": "توضیحات",
+        "medical_summary": "د درملو جزئیات",
         "open_3d_model": "درې اړخیز ماډل خلاص کړئ",
         "close_3d_model": "درې اړخیز ماډل بند کړئ",
         "available_at": "شتون لري په",
@@ -4318,7 +4331,7 @@
         "welcome_subtitle": "د خرڅلاو، زېرمو، پېرېدونکو، عرضه کوونکو یا ورځنیو سوداګریزو کارونو په اړه پوښتنه وکړئ.",
         "quick_sales": "د نن ورځې خرڅلاو وښایئ",
         "quick_stock": "د توکو زېرمه وګورئ",
-        "quick_customer": "پېرېدونکی پیدا کړئ",
+        "quick_customer": "پېرودونکی پیدا کړئ",
         "quick_expense": "لګښت ثبت کړئ",
         "keyboard_hint": "د لېږلو لپاره Enter · د نوې کرښې لپاره Shift+Enter",
         "listening": "د اوریدو په حال کې...",

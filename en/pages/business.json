@@ -293,7 +293,8 @@
           "empty": {
             "activities": "No account activities found",
             "incoming": "No incoming transactions found",
-            "outgoing": "No outgoing transactions found"
+            "outgoing": "No outgoing transactions found",
+            "payments": "No payments found"
           },
           "fields": {
             "account_name": "Account Name",
@@ -315,12 +316,16 @@
             "outgoing_payments": "Last 30 Outgoing Payments",
             "latest_activities": "Latest Account Activities",
             "latest_incoming_payments": "Latest Incoming Payments",
-            "latest_outgoing_payments": "Latest Outgoing Payments"
+            "latest_outgoing_payments": "Latest Outgoing Payments",
+            "latest_payments": "Latest Payments"
           },
           "tables": {
             "amount": "Amount",
             "base": "Base",
             "category": "Category",
+            "credit": "Credit",
+            "debit": "Debit",
+            "balance": "Balance",
             "date": "Date",
             "employee": "Employee",
             "notes": "Notes",
@@ -1766,8 +1771,7 @@
             "close_last_first": "Close the last bracket's upper limit first",
             "min_two_brackets": "A progressive schedule needs at least two brackets (e.g. a tax-free tier and a taxed tier).",
             "from_amount": "From Amount",
-            "to_amount": "To Amount",
-            "to_amount_last": "To Amount (empty = no limit)",
+            "to_amount": "To Amount (empty = no limit)",
             "to_placeholder": "e.g. 2,000,000",
             "tax_rate": "Tax Rate (%)",
             "rate_placeholder": "e.g. 2",
@@ -3609,7 +3613,6 @@
         "sales": "Sales",
         "sell": {
           "normal": "Normal Sale",
-          "edit": "Update Sale",
           "quick": "Quick Sale"
         },
         "table": {
@@ -3826,17 +3829,11 @@
         "view_all": "View All"
       },
       "sale_returns": {
-        "amount": "Amount",
-        "information": "This table shows the  taxes",
-        "originalSaleDate": "Original Sale Date",
-        "productName": "Product Name",
-        "quantity": "Quantity",
-        "returnDate": "Return Date",
-        "returnReason": "Return Reason",
-        "return_product": "Return Product",
-        "return_sale": "Return Sale",
-        "sale_returns": "Sale Returns",
-        "status": "Status"
+        "amount": "Total",
+        "created_at": "Date",
+        "customer_name": "Customer",
+        "invoice_number": "Invoice Number",
+        "status_name": "Status"
       },
       "sale_sales": {
         "amount": "Total",
@@ -3853,8 +3850,6 @@
         "receipts": "Receipts",
         "records": "Records",
         "returns": "Returns",
-        "sale": "Sale",
-        "sales": "Sales",
         "sell": {
           "normal": "Normal Sale",
           "quick": "Quick Sale"
@@ -3914,6 +3909,7 @@
             "amount": "Amount",
             "branch": "Branch",
             "date": "Date",
+            "activity_type": "Activity Type",
             "direction": "Direction",
             "employee": "Employee",
             "paid_from": "Paid From",

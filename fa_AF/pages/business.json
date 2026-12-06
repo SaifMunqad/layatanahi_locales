@@ -150,7 +150,7 @@
             "presentations_description": "مواد مؤثره، مقدار، شکل و بسته‌بندی هر نوع.",
             "no_presentations": "هنوز نوعی برای این دوا اضافه نشده است.",
             "no_details": "مشخصات دوا برای این نوع اضافه نشده است.",
-            "generic_name": "نام جنریک و ��قدار",
+            "generic_name": "نام جنریک و مقدار",
             "dosage_form": "شکل دوا",
             "pack": "اندازه بسته",
             "sku": "کد کالا",
@@ -343,7 +343,7 @@
             "page_title": "🔑 فعال‌سازی پلان پریمیوم",
             "description": "یک کسب‌وکار و شعبه را انتخاب کنید، دسترسی پریمیوم ماهانه یا سالانه را انتخاب نمایید، فیس دستی را تعیین کنید و دسترسی را فعال سازید.",
             "business_label": "انتخاب کسب‌کار هدف",
-            "business_placeholder": "یک کسب‌کار را انتخاب کنید...",
+            "business_placeholder": "یک کسب‌وکار را انتخاب کنید...",
             "branch_label": "انتخاب دسترسی شعبه",
             "branch_placeholder": "یک شعبه انتخاب کنید یا کل کسب‌کار را فعال سازید...",
             "plan_label": "پلان دسترسی پریمیوم",
@@ -1726,21 +1726,8 @@
           "empty": {
             "activities": "هیچ فعالیت حساب یافت نشد",
             "incoming": "هیچ تراکنش وارده یافت نشد",
-            "outgoing": "هیچ تراکنش صادره یافت نشد"
-          },
-          "fields": {
-            "account_name": "نام حساب",
-            "account_number": "شماره حساب",
-            "account_type": "نوع حساب",
-            "bank_name": "نام بانک",
-            "card_number": "شماره کارت",
-            "current_balance": "موجودی فعلی",
-            "wallet_number": "آیدی/شماره والت"
-          },
-          "not_found": "حساب یافت نشد یا شما به این حساب دسترسی ندارید.",
-          "notification": "اطلاعیه",
-          "placeholders": {
-            "account_type": "نوع حساب را انتخاب کنید"
+            "outgoing": "هیچ تراکنش صادره یافت نشد",
+            "payments": "هیچ پرداختی یافت نشد"
           },
           "sections": {
             "activities": "آخرین ۳۰ فعالیت حساب",
@@ -1748,12 +1735,16 @@
             "outgoing_payments": "آخرین ۳۰ پرداخت صادره",
             "latest_activities": "آخرین فعالیت‌های حساب",
             "latest_incoming_payments": "آخرین پرداخت‌های وارده",
-            "latest_outgoing_payments": "آخرین پرداخت‌های صادره"
+            "latest_outgoing_payments": "آخرین پرداخت‌های صادره",
+            "latest_payments": "آخرین پرداخت‌ها"
           },
           "tables": {
             "amount": "مقدار",
             "base": "اساس",
             "category": "دسته‌بندی",
+            "credit": "بستانکار",
+            "debit": "بدهکار",
+            "balance": "موجودی",
             "date": "تاریخ",
             "employee": "کارمند",
             "notes": "یادداشت",
@@ -1933,7 +1924,7 @@
           "bill_section": {
             "add_supplier": "افزودن تأمین‌کننده",
             "supplier_placeholder": "انتخاب یک تأمین‌کننده...",
-            "supplier_label": "نام تأمین‌کننده",
+            "supplier_label": "نام تجارتی تأمین‌کننده",
             "bill_number": "شماره فاکتور",
             "variant_label": "نوع محصول",
             "variant_placeholder": "انتخاب نوع محصول",
@@ -2133,7 +2124,7 @@
           "category": "کتگوری مالیه",
           "invoice": "فاکتور",
           "paid": "پرداخت شده",
-          "due": "باقیمانده",
+          "due": "باقی‌مانده",
           "range": "برای محدوده تاریخی",
           "created": "ایجاد شده"
         },
@@ -2865,7 +2856,7 @@
           "helper": "مقدار موجودی را که می‌خواهید از انبار حذف کنید وارد نمایید",
           "reason_label": "دلیل کاهش",
           "reason_placeholder": "توضیح دهید که چرا موجودی کاهش می‌یابد...",
-          "cancel": "لغو",
+          "cancel": "انصراف",
           "reducing": "در حال کاهش موجودی...",
           "confirm": "تأیید کاهش"
         }
@@ -3297,9 +3288,7 @@
           "receiving_branch": "نمایندگی دریافت‌کننده:",
           "status": "حالت:",
           "sub_total": "جمع جزء:",
-          "supplier": "سپلایر:",
-          "supplier_info": "اطلاعات سپلایر:",
-          "tax": "مالیه:",
+          "tax_label": "مالیات:",
           "total": "مجموع",
           "total_amount": "مجموع مقدار:",
           "unit_price": "قیمت واحد"
@@ -3356,20 +3345,34 @@
         }
       },
       "purchase_records": {
-        "account_name": "حساب",
-        "bills": "بل ها",
-        "created_a": "تاریخ بوجود آمدن",
-        "created_at": "تاریخ بوجود آمدن",
+        "accounting": {
+          "credited": "بستانکار شده",
+          "debited": "بدهکار شده",
+          "outstanding": "باقی‌مانده",
+          "paid": "پرداخت‌شده",
+          "received": "دریافت‌شده",
+          "settled": "تسویه‌شده",
+          "unpaid": "پرداخت‌نشده"
+        },
+        "amount": "مقدار",
+        "amount_balance": "مبلغ / باقی‌مانده",
+        "category": "کتگوری",
+        "date": "تاریخ",
+        "direction": {
+          "credit": "بستانکار",
+          "debit": "بدهکار",
+          "incoming": "وارده",
+          "label": "بستانکار / بدهکار",
+          "outgoing": "صادره"
+        },
+        "incoming_payments": "پرداخت‌های وارده",
         "invoice_number": "نمبر انوایس",
-        "paid_by_name": "نام کارمند",
-        "payment_amount": "مقدار پرداخت شده",
-        "payment_source": "منبع",
-        "payments": "پرداخت ها",
-        "records": "ریکاردها",
-        "status_code": "حالت",
-        "supplier_name": "فروشنده",
-        "total_amount": "مجموع مقدار",
-        "view_all": "دیدن همه"
+        "outgoing_payments": "پرداخت‌های صادره",
+        "payments": "پرداخت‌ها",
+        "ref": "نمبر مرجع",
+        "status": "حالت",
+        "total": "مجموع",
+        "type": "نوع"
       },
       "purchase_return": {
         "created_at": "تاریخ",
@@ -3552,7 +3555,6 @@
         "sales": "فروشات",
         "sell": {
           "normal": "فروش عادی",
-          "edit": "اصلاح فروش",
           "quick": "فروش سریع"
         },
         "table": {
@@ -3574,7 +3576,7 @@
           "customer_label": "مشتری:",
           "customer_sale": "فروش مشتری",
           "date_label": "تاریخ:",
-          "deleted_on": "This sale is deleted on: ",
+          "deleted_on": "این فروش در تاریخ ذیل حذف شده است: ",
           "discount_label": "تخفیف:",
           "drafted": "این سند هنوز تایید نشده و در حالت پیش‌نویس است.",
           "due_amount_label": "باقی‌مانده:",
@@ -3606,7 +3608,7 @@
           "sale_info": "اطلاعات فروش",
           "sale_invoice": "فاکتور فروش",
           "status_label": "وضعیت:",
-          "sub_total_label": "جمع جزئی:",
+          "sub_total": "جمع جزئی:",
           "tax_label": "مالیات:",
           "title": "نمایش فروش",
           "total_amount_label": "مقدار کل:"
@@ -3705,7 +3707,7 @@
         "date": "تاریخ سفارش",
         "delete": "حذف",
         "delete_bulk_warning": "این عملیات قابل بازگشت نیست. تمام سفارش‌های انتخاب شده به‌صورت دائم حذف خواهند شد.",
-        "information": "مدیریت و ردیابی همهٔ سفارشات فروش شما در یک مکان. وضعیت سفارش، جزئیات نمایندگی و مجموع سفارش‌ها را ببینید.",
+        "information": "مدیریت و پیگیری همهٔ سفارشات فروش شما در یک مکان. وضعیت سفارش، جزئیات نمایندگی و مجموع سفارش‌ها را ببینید.",
         "no_orders": "هیچ سفارشی یافت نشد",
         "labels": {
           "branch_label": "نمایندگی:",
@@ -4066,7 +4068,7 @@
             "education": "تحصیلات",
             "field_of_study": "رشته تحصیلی",
             "institution": "موسسه / پوهنتون",
-            "graduation_year": "سال فراغت",
+            "graduation_year": "سال فارغت",
             "job_start_date": "تاریخ شروع وظیفه",
             "job_end_date": "تاریخ ختم وظیفه",
             "contract_start_date": "تاریخ شروع قرارداد",
@@ -4129,7 +4131,7 @@
             "grand_total": "جمع کل",
             "income_payments": "پرداخت‌های وارده",
             "incomings": "درآمدها",
-            "invoice": "انوایس",
+            "invoice": "فاکتور",
             "metric": "معیار",
             "net_profit": "سود خالص",
             "outgoing_payments": "پرداخت‌های صادره",
@@ -4216,7 +4218,7 @@
         "current_residence": "محل اقامت فعلی",
         "description": "تشریح",
         "district": "ولسوالی",
-        "email_address": "ایمیل آدرس",
+        "email_address": "آدرس ایمیل",
         "home": "خانه",
         "intro": "مقدمه",
         "main_residence": "محل اقامت اصلی",
@@ -4265,6 +4267,7 @@
         "product_model": "مدل محصول",
         "product_code": "کد محصول",
         "description": "توضیحات",
+        "medical_summary": "جزئیات دوا",
         "open_3d_model": "باز کردن مدل سه‌بعدی",
         "close_3d_model": "بستن مدل سه‌بعدی",
         "available_at": "موجود در",
@@ -4357,7 +4360,7 @@
         "finalizing": "در حال نهایی سازی...",
         "untitled_chat": "چت بدون عنوان",
         "clear_history_button": "پاک کردن تاریخچه چت ایجنت",
-        "clear_history_confirm": "آیا مطمئن هستید که می‌خواهید تمام تاریخچه چت را پاک کنید؟",
+        "clear_history_confirm": "آیا مطمئن هستید که تمام تاریخچه چت را پاک کنید؟",
         "clear_history_success": "تاریخچه چت با موفقیت پاک شد.",
         "clear_history_failed": "پاک کردن تاریخچه چت ناموفق بود.",
         "yes_i_mean": "بله، منظورم",
