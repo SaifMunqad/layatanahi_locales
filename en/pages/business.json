@@ -1191,7 +1191,9 @@
             "reference_mrp": "Reference MRP",
             "reference_currency_code": "Reference currency",
             "save": "Save medical details",
-            "saved": "Medical details saved successfully."
+            "saved": "Medical details saved successfully.",
+            "generic_medicine": "Canonical medicine formulation",
+            "create_generic_medicine": "Create a new formulation"
           },
           "medical_view": {
             "subtitle": "Medicine information, presentations, and translations.",

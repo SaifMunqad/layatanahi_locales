@@ -129,7 +129,9 @@
             "reference_mrp": "قیمت مرجع MRP",
             "reference_currency_code": "ارز مرجع",
             "save": "ذخیره مشخصات دوا",
-            "saved": "مشخصات دوا با موفقیت ذخیره شد."
+            "saved": "مشخصات دوا با موفقیت ذخیره شد.",
+            "generic_medicine": "فرمول داروی عمومی",
+            "create_generic_medicine": "فرمول جدید ایجا�� کنید"
           },
           "medical_view": {
             "subtitle": "اطلاعات دوا، انواع بسته‌بندی و ترجمه‌ها.",
