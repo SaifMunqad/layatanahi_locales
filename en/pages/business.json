@@ -1,6 +1,35 @@
 {
   "pages": {
     "business": {
+      "trade_units": {
+        "settings": {
+          "title": "Pack size",
+          "business_scope": "Applies only to this business. Existing stock and invoices are unchanged.",
+          "support_scope": "Sets the catalog default. Existing stock and invoices are unchanged.",
+          "product_help": "Variants inherit this setting unless an override takes precedence.",
+          "variant_help": "Inherit the default, enter a different pack size, or disable packs for this variant.",
+          "not_configured": "No pack size in effect",
+          "mode": "Pack setting",
+          "inherit": "Use default",
+          "custom": "Set pack size",
+          "disabled": "Disable packs",
+          "pieces_per_pack": "Pieces per pack",
+          "save": "Save pack size",
+          "saved": "Pack setting saved."
+        },
+        "unit": "Unit",
+        "piece": "Piece",
+        "pack": "Pack of :count",
+        "quantity_in": "Quantity (:unit)",
+        "purchase_price": "Purchase price per :unit",
+        "piece_sell_price": "Selling price per piece",
+        "sell_price": "Selling price per :unit",
+        "receive_pieces": "Pieces to receive: :count",
+        "sale_pieces": "Pieces to deduct: :count · Available: :available",
+        "invalid_quantity": "Enter a whole quantity within the supported stock limit.",
+        "insufficient_pieces": "The pack and piece lines together exceed available stock.",
+        "price_required": "Enter a price for this unit."
+      },
       "actions": {
         "add_language": "Add Language",
         "save": "Save",
