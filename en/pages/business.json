@@ -3,19 +3,24 @@
     "business": {
       "trade_units": {
         "settings": {
-          "title": "Pack size",
+          "title": "Packaging",
           "business_scope": "Applies only to this business. Existing stock and invoices are unchanged.",
           "support_scope": "Sets the catalog default. Existing stock and invoices are unchanged.",
           "product_help": "Variants inherit this setting unless an override takes precedence.",
-          "variant_help": "Inherit the default, enter a different pack size, or disable packs for this variant.",
-          "not_configured": "No pack size in effect",
-          "mode": "Pack setting",
+          "variant_help": "Inherit the default, set different packaging, or use pieces only for this variant.",
+          "not_configured": "Pieces only",
+          "mode": "Packaging setting",
           "inherit": "Use default",
-          "custom": "Set pack size",
-          "disabled": "Disable packs",
-          "pieces_per_pack": "Pieces per pack",
-          "save": "Save pack size",
-          "saved": "Pack setting saved."
+          "custom": "Set packaging",
+          "disabled": "Pieces only",
+          "pieces_per_pack": "Pieces per box",
+          "boxes_per_carton": "Boxes per carton",
+          "pieces_per_carton": "Pieces per carton",
+          "box_of": "Box: :count pieces",
+          "carton_of": "Carton: :count pieces",
+          "levels_help": "Leave a size blank if that packaging level does not exist. To set cartons with no inner boxes, leave the box size blank and enter pieces per carton. Review the carton size if you add or remove boxes.",
+          "save": "Save packaging",
+          "saved": "Packaging saved."
         },
         "unit": "Unit",
         "piece": "Piece",
