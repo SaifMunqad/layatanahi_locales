@@ -3,6 +3,7 @@
         "success": "Signed out successfully."
     },
     "bonus_added": "Bonus added successfully.",
+    "business_ai_run_started": "Read-only business analysis run #:id started. You can follow its progress below.",
     "common": {
         "action_completed": "Action completed.",
         "created": "Created successfully.",
