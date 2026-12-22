@@ -856,6 +856,61 @@
             "mode_in": "حالت تولید فیش باید چندگانه یا یکجا باشد.",
             "exchange_rates_required": "نرخ‌های ارز الزامی است.",
             "notes_max": "یادداشت‌ها نباید بیشتر از :max حرف باشد."
+        },
+        "purchase_order": {
+            "supplier_required": "شعبه تأمین‌کننده الزامی است.",
+            "supplier_exists": "شعبه تأمین‌کننده انتخاب‌شده وجود ندارد.",
+            "currency_required": "انتخاب ارز الزامی است.",
+            "currency_exists": "ارز انتخاب‌شده وجود ندارد.",
+            "products_required": "حداقل یک محصول الزامی است.",
+            "product_id_required": "انتخاب محصول الزامی است.",
+            "purchase_price_min": "قیمت خرید باید حداقل :min باشد.",
+            "sell_price_min": "قیمت فروش باید حداقل :min باشد.",
+            "quantity_min": "تعداد باید حداقل :min باشد.",
+            "order_ids_required": "حداقل یک سفارش الزامی است.",
+            "order_id_exists": "سفارش انتخاب‌شده متعلق به این شعبه نیست."
+        },
+        "purchase_bill": {
+            "invoice_required": "انتخاب فاکتور الزامی است.",
+            "invoice_exists": "فاکتور انتخاب‌شده متعلق به این شعبه نیست.",
+            "amount_required": "مبلغ پرداخت الزامی است.",
+            "amount_min": "مبلغ پرداخت باید حداقل :min باشد.",
+            "exchange_amount_min": "مبلغ معادل ارز باید حداقل :min باشد.",
+            "branch_account_required": "حساب شعبه الزامی است.",
+            "branch_account_exists": "حساب شعبه انتخاب‌شده متعلق به این شعبه نیست."
+        },
+        "purchase_payment": {
+            "id_required": "شناسه پرداخت الزامی است.",
+            "id_integer": "شناسه پرداخت باید یک عدد معتبر باشد.",
+            "field_required": "فیلد وضعیت الزامی است.",
+            "field_in": "فیلد وضعیت انتخاب‌شده نامعتبر است.",
+            "value_required": "مقدار وضعیت الزامی است.",
+            "value_boolean": "مقدار وضعیت باید درست یا نادرست باشد."
+        },
+        "sale": {
+            "id_required": "شناسه فروش الزامی است.",
+            "id_integer": "شناسه فروش باید یک عدد معتبر باشد.",
+            "field_required": "فیلد وضعیت الزامی است.",
+            "field_in": "فیلد وضعیت انتخاب‌شده نامعتبر است.",
+            "value_required": "مقدار وضعیت الزامی است.",
+            "value_boolean": "مقدار وضعیت باید درست یا نادرست باشد."
+        },
+        "sale_invoice": {
+            "invoice_required": "انتخاب فاکتور الزامی است.",
+            "invoice_exists": "فاکتور انتخاب‌شده متعلق به این شعبه نیست.",
+            "amount_required": "مبلغ پرداخت الزامی است.",
+            "amount_min": "مبلغ پرداخت باید حداقل :min باشد.",
+            "exchange_amount_min": "مبلغ معادل ارز باید حداقل :min باشد.",
+            "branch_account_required": "حساب شعبه الزامی است.",
+            "branch_account_exists": "حساب شعبه انتخاب‌شده نامعتبر یا غیرفعال است."
+        },
+        "sale_payment": {
+            "id_required": "شناسه پرداخت الزامی است.",
+            "id_integer": "شناسه پرداخت باید یک عدد معتبر باشد.",
+            "field_required": "فیلد وضعیت الزامی است.",
+            "field_in": "فیلد وضعیت انتخاب‌شده نامعتبر است.",
+            "value_required": "مقدار وضعیت الزامی است.",
+            "value_boolean": "مقدار وضعیت باید درست یا نادرست باشد."
         }
     }
 }

@@ -822,6 +822,61 @@
             "mode_in": "د معاش پاڼې د جوړولو حالت باید څوګونی یا یوځای وي.",
             "exchange_rates_required": "د اسعارو نرخونه اړین دي.",
             "notes_max": "یادښتونه باید له :max تورو څخه زیات نه وي."
+        },
+        "purchase_order": {
+            "supplier_required": "د عرضه کوونکي څانګه اړینه ده.",
+            "supplier_exists": "ټاکل شوې د عرضه کوونکي څانګه شتون نه لري.",
+            "currency_required": "د اسعارو ټاکل اړین دي.",
+            "currency_exists": "ټاکل شوی اسعار شتون نه لري.",
+            "products_required": "لږ تر لږه یو محصول اړین دی.",
+            "product_id_required": "د محصول ټاکل اړین دي.",
+            "purchase_price_min": "د پیرود بیه باید لږ تر لږه :min وي.",
+            "sell_price_min": "د پلور بیه باید لږ تر لږه :min وي.",
+            "quantity_min": "شمېر باید لږ تر لږه :min وي.",
+            "order_ids_required": "لږ تر لږه یو امر اړین دی.",
+            "order_id_exists": "ټاکل شوی امر دې څانګې پورې اړه نه لري."
+        },
+        "purchase_bill": {
+            "invoice_required": "د فاکتور ټاکل اړین دي.",
+            "invoice_exists": "ټاکل شوی فاکتور دې څانګې پورې اړه نه لري.",
+            "amount_required": "د تادیې مبلغ اړین دی.",
+            "amount_min": "د تادیې مبلغ باید لږ تر لږه :min وي.",
+            "exchange_amount_min": "د تبادلې مبلغ باید لږ تر لږه :min وي.",
+            "branch_account_required": "د څانګې حساب اړین دی.",
+            "branch_account_exists": "ټاکل شوی د څانګې حساب دې څانګې پورې اړه نه لري."
+        },
+        "purchase_payment": {
+            "id_required": "د تادیې پېژند اړین دی.",
+            "id_integer": "د تادیې پېژند باید باوري عدد وي.",
+            "field_required": "د حالت ساحه اړینه ده.",
+            "field_in": "ټاکل شوې د حالت ساحه ناسمه ده.",
+            "value_required": "د حالت ارزښت اړین دی.",
+            "value_boolean": "د حالت ارزښت باید سم یا ناسم وي."
+        },
+        "sale": {
+            "id_required": "د پلور پېژند اړین دی.",
+            "id_integer": "د پلور پېژند باید باوري عدد وي.",
+            "field_required": "د حالت ساحه اړینه ده.",
+            "field_in": "ټاکل شوې د حالت ساحه ناسمه ده.",
+            "value_required": "د حالت ارزښت اړین دی.",
+            "value_boolean": "د حالت ارزښت باید سم یا ناسم وي."
+        },
+        "sale_invoice": {
+            "invoice_required": "د فاکتور ټاکل اړین دي.",
+            "invoice_exists": "ټاکل شوی فاکتور دې څانګې پورې اړه نه لري.",
+            "amount_required": "د تادیې مبلغ اړین دی.",
+            "amount_min": "د تادیې مبلغ باید لږ تر لږه :min وي.",
+            "exchange_amount_min": "د تبادلې مبلغ باید لږ تر لږه :min وي.",
+            "branch_account_required": "د څانګې حساب اړین دی.",
+            "branch_account_exists": "ټاکل شوی د څانګې حساب ناسم یا غیر فعال دی."
+        },
+        "sale_payment": {
+            "id_required": "د تادیې پېژند اړین دی.",
+            "id_integer": "د تادیې پېژند باید باوري عدد وي.",
+            "field_required": "د حالت ساحه اړینه ده.",
+            "field_in": "ټاکل شوې د حالت ساحه ناسمه ده.",
+            "value_required": "د حالت ارزښت اړین دی.",
+            "value_boolean": "د حالت ارزښت باید سم یا ناسم وي."
         }
     }
 }

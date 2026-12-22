@@ -898,6 +898,61 @@
             "mode_in": "Slip generation mode must be either multiple or union.",
             "exchange_rates_required": "Exchange rates are required.",
             "notes_max": "Notes may not be greater than :max characters."
+        },
+        "purchase_order": {
+            "supplier_required": "Supplier branch is required.",
+            "supplier_exists": "Selected supplier branch does not exist.",
+            "currency_required": "Currency is required.",
+            "currency_exists": "Selected currency does not exist.",
+            "products_required": "At least one product is required.",
+            "product_id_required": "Product is required.",
+            "purchase_price_min": "Purchase price must be at least :min.",
+            "sell_price_min": "Sell price must be at least :min.",
+            "quantity_min": "Quantity must be at least :min.",
+            "order_ids_required": "At least one order is required.",
+            "order_id_exists": "Selected order does not belong to this branch."
+        },
+        "purchase_bill": {
+            "invoice_required": "Invoice is required.",
+            "invoice_exists": "Selected invoice does not belong to this branch.",
+            "amount_required": "Payment amount is required.",
+            "amount_min": "Payment amount must be at least :min.",
+            "exchange_amount_min": "Exchange amount must be at least :min.",
+            "branch_account_required": "Branch account is required.",
+            "branch_account_exists": "Selected branch account does not belong to this branch."
+        },
+        "purchase_payment": {
+            "id_required": "Payment ID is required.",
+            "id_integer": "Payment ID must be a valid identifier.",
+            "field_required": "Status field is required.",
+            "field_in": "Selected status field is invalid.",
+            "value_required": "Status value is required.",
+            "value_boolean": "Status value must be true or false."
+        },
+        "sale": {
+            "id_required": "Sale ID is required.",
+            "id_integer": "Sale ID must be a valid identifier.",
+            "field_required": "Status field is required.",
+            "field_in": "Selected status field is invalid.",
+            "value_required": "Status value is required.",
+            "value_boolean": "Status value must be true or false."
+        },
+        "sale_invoice": {
+            "invoice_required": "Invoice is required.",
+            "invoice_exists": "Selected invoice does not belong to this branch.",
+            "amount_required": "Payment amount is required.",
+            "amount_min": "Payment amount must be at least :min.",
+            "exchange_amount_min": "Exchange amount must be at least :min.",
+            "branch_account_required": "Branch account is required.",
+            "branch_account_exists": "Selected branch account is invalid or inactive."
+        },
+        "sale_payment": {
+            "id_required": "Payment ID is required.",
+            "id_integer": "Payment ID must be a valid identifier.",
+            "field_required": "Status field is required.",
+            "field_in": "Selected status field is invalid.",
+            "value_required": "Status value is required.",
+            "value_boolean": "Status value must be true or false."
         }
     }
 }
