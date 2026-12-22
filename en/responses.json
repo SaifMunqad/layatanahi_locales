@@ -1160,6 +1160,18 @@
             "item_price_required": "Item price is required.",
             "email_invalid": "Email must be a valid email address.",
             "payment_id_required": "Payment ID is required."
+        },
+        "auth": {
+            "email_required": "Email address is required.",
+            "email_invalid": "Email address must be valid.",
+            "password_required": "Password is required."
+        },
+        "user_profile": {
+            "name_required": "Name is required.",
+            "name_max": "Name may not be greater than :max characters.",
+            "email_required": "Email address is required.",
+            "email_invalid": "Email address must be valid.",
+            "email_unique": "This email address is already taken."
         }
     }
 }

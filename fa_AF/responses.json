@@ -1118,6 +1118,18 @@
             "item_price_required": "قیمت قلم الزامی است.",
             "email_invalid": "ایمیل باید معتبر باشد.",
             "payment_id_required": "شناسه پرداخت الزامی است."
+        },
+        "auth": {
+            "email_required": "آدرس ایمیل الزامی است.",
+            "email_invalid": "آدرس ایمیل باید معتبر باشد.",
+            "password_required": "رمز عبور الزامی است."
+        },
+        "user_profile": {
+            "name_required": "نام الزامی است.",
+            "name_max": "نام نباید بیشتر از :max حرف باشد.",
+            "email_required": "آدرس ایمیل الزامی است.",
+            "email_invalid": "آدرس ایمیل باید معتبر باشد.",
+            "email_unique": "این آدرس ایمیل قبلاً ثبت شده است."
         }
     }
 }
