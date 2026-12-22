@@ -1167,11 +1167,17 @@
             "password_required": "Password is required."
         },
         "user_profile": {
-            "name_required": "Name is required.",
-            "name_max": "Name may not be greater than :max characters.",
+            "first_name_required": "First name is required.",
+            "first_name_max": "First name may not be greater than :max characters.",
+            "last_name_required": "Last name is required.",
+            "last_name_max": "Last name may not be greater than :max characters.",
+            "user_name_alpha_dash": "Username may only contain letters, numbers, dashes, and underscores.",
+            "user_name_unique": "This username is already taken.",
             "email_required": "Email address is required.",
             "email_invalid": "Email address must be valid.",
-            "email_unique": "This email address is already taken."
+            "email_unique": "This email address is already taken.",
+            "phone_required": "Phone number is required.",
+            "photo_link_max": "Photo link may not be greater than :max characters."
         }
     }
 }

@@ -1091,11 +1091,17 @@
             "password_required": "پټنوم اړین دی."
         },
         "user_profile": {
-            "name_required": "نوم اړین دی.",
-            "name_max": "نوم باید له :max تورو څخه زیات نه وي.",
+            "first_name_required": "نوم اړین دی.",
+            "first_name_max": "نوم باید له :max تورو څخه زیات نه وي.",
+            "last_name_required": "تخلص اړین دی.",
+            "last_name_max": "تخلص باید له :max تورو څخه زیات نه وي.",
+            "user_name_alpha_dash": "کارن‌نوم یوازې توري، عددونه، ډیش او انډرسکور لرلای شي.",
+            "user_name_unique": "دا کارن‌نوم دمخه اخیستل شوی دی.",
             "email_required": "د برېښنالیک پته اړینه ده.",
             "email_invalid": "برېښنالیک باید باوري وي.",
-            "email_unique": "دا برېښنالیک دمخه ثبت شوی دی."
+            "email_unique": "دا برېښنالیک دمخه ثبت شوی دی.",
+            "phone_required": "د ټیلیفون شمېره اړینه ده.",
+            "photo_link_max": "د انځور لینک باید له :max تورو څخه زیات نه وي."
         }
     }
 }
