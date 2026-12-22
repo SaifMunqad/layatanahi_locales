@@ -1102,6 +1102,23 @@
             "email_unique": "دا برېښنالیک دمخه ثبت شوی دی.",
             "phone_required": "د ټیلیفون شمېره اړینه ده.",
             "photo_link_max": "د انځور لینک باید له :max تورو څخه زیات نه وي."
+        },
+        "business_join_request": {
+            "business_type_required": "د سوداګرۍ ډول اړین دی.",
+            "code_required": "د سوداګرۍ کوډ اړین دی.",
+            "code_unique": "دا د سوداګرۍ کوډ دمخه ثبت شوی دی.",
+            "business_translations_distinct": "د سوداګرۍ هره ژباړه باید بېله ژبه وکاروي.",
+            "branch_username_required": "د څانګې کارن‌نوم اړین دی.",
+            "branch_username_unique": "دا د څانګې کارن‌نوم دمخه اخیستل شوی دی.",
+            "branch_phone_required": "د څانګې د ټیلیفون شمېره اړینه ده.",
+            "branch_translations_distinct": "د څانګې هره ژباړه باید بېله ژبه وکاروي.",
+            "is_owner_accepted": "تاسو باید د سوداګرۍ مالکیت تایید کړئ.",
+            "section_required": "د برخې نوم اړین دی.",
+            "confirm_delete_accepted": "مهرباني وکړئ حذف تایید کړئ."
+        },
+        "user_request": {
+            "id_required": "د غوښتنې پېژند اړین دی.",
+            "id_exists": "ټاکل شوې غوښتنه شتون نه لري."
         }
     }
 }

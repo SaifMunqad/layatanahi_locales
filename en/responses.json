@@ -1178,6 +1178,23 @@
             "email_unique": "This email address is already taken.",
             "phone_required": "Phone number is required.",
             "photo_link_max": "Photo link may not be greater than :max characters."
+        },
+        "business_join_request": {
+            "business_type_required": "Business type is required.",
+            "code_required": "Business code is required.",
+            "code_unique": "This business code is already taken.",
+            "business_translations_distinct": "Each business translation must use a different language.",
+            "branch_username_required": "Branch username is required.",
+            "branch_username_unique": "This branch username is already taken.",
+            "branch_phone_required": "Branch phone number is required.",
+            "branch_translations_distinct": "Each branch translation must use a different language.",
+            "is_owner_accepted": "You must confirm business ownership.",
+            "section_required": "Section name is required.",
+            "confirm_delete_accepted": "Please confirm deletion."
+        },
+        "user_request": {
+            "id_required": "Request ID is required.",
+            "id_exists": "Selected request does not exist."
         }
     }
 }

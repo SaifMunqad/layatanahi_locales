@@ -1136,6 +1136,23 @@
             "email_unique": "این آدرس ایمیل قبلاً ثبت شده است.",
             "phone_required": "شماره تماس الزامی است.",
             "photo_link_max": "لینک تصویر نباید بیشتر از :max حرف باشد."
+        },
+        "business_join_request": {
+            "business_type_required": "نوع تجارت الزامی است.",
+            "code_required": "کد تجارت الزامی است.",
+            "code_unique": "این کد تجارت قبلاً ثبت شده است.",
+            "business_translations_distinct": "هر ترجمه تجارت باید از زبان متفاوت استفاده کند.",
+            "branch_username_required": "نام کاربری شعبه الزامی است.",
+            "branch_username_unique": "این نام کاربری شعبه قبلاً گرفته شده است.",
+            "branch_phone_required": "شماره تماس شعبه الزامی است.",
+            "branch_translations_distinct": "هر ترجمه شعبه باید از زبان متفاوت استفاده کند.",
+            "is_owner_accepted": "باید مالکیت تجارت را تأیید کنید.",
+            "section_required": "نام بخش الزامی است.",
+            "confirm_delete_accepted": "لطفاً حذف را تأیید کنید."
+        },
+        "user_request": {
+            "id_required": "شناسه درخواست الزامی است.",
+            "id_exists": "درخواست انتخاب‌شده وجود ندارد."
         }
     }
 }
