@@ -1034,6 +1034,33 @@
             "user_exists": "ټاکل شوی کاروونکی شتون نه لري.",
             "role_required": "د تحویل د ټیم رول اړین دی.",
             "role_enum": "د تحویل د ټیم ټاکل شوی رول ناسم دی."
+        },
+        "delivery_pricing_category": {
+            "code_required": "د کټګورۍ کوډ اړین دی.",
+            "code_unique": "دا د کټګورۍ کوډ دمخه ثبت شوی دی.",
+            "names_required": "د کټګورۍ نومونه اړین دي.",
+            "name_en_required": "د کټګورۍ انګلیسي نوم اړین دی.",
+            "category_exists": "ټاکل شوې د بیې کټګوري شتون نه لري.",
+            "product_ids_required": "لږ تر لږه یو محصول باید وټاکل شي."
+        },
+        "delivery_price_tier": {
+            "shipment_method_required": "د لېږد طریقه اړینه ده.",
+            "origin_city_required": "د پیل ښار اړین دی.",
+            "destination_city_required": "د منزل ښار اړین دی.",
+            "tiers_present": "د بیو د پړاوونو لیست باید وړاندې شي.",
+            "min_quantity_required": "لږ تر لږه شمېر اړین دی.",
+            "price_type_required": "د بیې ډول اړین دی.",
+            "price_required": "بیه اړینه ده.",
+            "lines_required": "د ازموینې لپاره لږ تر لږه یوه کرښه اړینه ده."
+        },
+        "delivery_order_policy": {
+            "name_required": "د پالیسۍ نوم اړین دی.",
+            "combine_mode_required": "د یوځای کولو حالت اړین دی.",
+            "adjustments_present": "د سمونونو لیست باید وړاندې شي.",
+            "adjustment_label_required": "د سمون نښه اړینه ده.",
+            "adjustment_kind_required": "د سمون ډول اړین دی.",
+            "adjustment_basis_required": "د سمون بنسټ اړین دی.",
+            "adjustment_value_required": "د سمون ارزښت اړین دی."
         }
     }
 }

@@ -1110,6 +1110,33 @@
             "user_exists": "Selected user does not exist.",
             "role_required": "Delivery team role is required.",
             "role_enum": "Selected delivery team role is invalid."
+        },
+        "delivery_pricing_category": {
+            "code_required": "Category code is required.",
+            "code_unique": "This category code is already taken.",
+            "names_required": "Category names are required.",
+            "name_en_required": "English category name is required.",
+            "category_exists": "Selected pricing category does not exist.",
+            "product_ids_required": "At least one product must be selected."
+        },
+        "delivery_price_tier": {
+            "shipment_method_required": "Shipment method is required.",
+            "origin_city_required": "Origin city is required.",
+            "destination_city_required": "Destination city is required.",
+            "tiers_present": "Tiers list must be provided.",
+            "min_quantity_required": "Minimum quantity is required.",
+            "price_type_required": "Price type is required.",
+            "price_required": "Price is required.",
+            "lines_required": "At least one simulation line is required."
+        },
+        "delivery_order_policy": {
+            "name_required": "Policy name is required.",
+            "combine_mode_required": "Combine mode is required.",
+            "adjustments_present": "Adjustments list must be provided.",
+            "adjustment_label_required": "Adjustment label is required.",
+            "adjustment_kind_required": "Adjustment kind is required.",
+            "adjustment_basis_required": "Adjustment basis is required.",
+            "adjustment_value_required": "Adjustment value is required."
         }
     }
 }

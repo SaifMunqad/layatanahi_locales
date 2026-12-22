@@ -1068,6 +1068,33 @@
             "user_exists": "کاربر انتخاب‌شده وجود ندارد.",
             "role_required": "نقش تیم تحویل الزامی است.",
             "role_enum": "نقش تیم تحویل انتخاب‌شده نامعتبر است."
+        },
+        "delivery_pricing_category": {
+            "code_required": "کد دسته‌بندی الزامی است.",
+            "code_unique": "این کد دسته‌بندی قبلاً ثبت شده است.",
+            "names_required": "نام‌های دسته‌بندی الزامی است.",
+            "name_en_required": "نام انگلیسی دسته‌بندی الزامی است.",
+            "category_exists": "دسته‌بندی تعرفه انتخاب‌شده وجود ندارد.",
+            "product_ids_required": "حداقل یک محصول باید انتخاب شود."
+        },
+        "delivery_price_tier": {
+            "shipment_method_required": "روش ارسال الزامی است.",
+            "origin_city_required": "شهر مبدأ الزامی است.",
+            "destination_city_required": "شهر مقصد الزامی است.",
+            "tiers_present": "لیست پله‌های قیمت باید ارسال شود.",
+            "min_quantity_required": "حداقل تعداد الزامی است.",
+            "price_type_required": "نوع قیمت الزامی است.",
+            "price_required": "قیمت الزامی است.",
+            "lines_required": "حداقل یک ردیف برای شبیه‌سازی الزامی است."
+        },
+        "delivery_order_policy": {
+            "name_required": "نام پالیسی الزامی است.",
+            "combine_mode_required": "حالت ترکیب الزامی است.",
+            "adjustments_present": "لیست تعدیل‌ها باید ارسال شود.",
+            "adjustment_label_required": "برچسب تعدیل الزامی است.",
+            "adjustment_kind_required": "نوع تعدیل الزامی است.",
+            "adjustment_basis_required": "مبنای تعدیل الزامی است.",
+            "adjustment_value_required": "مقدار تعدیل الزامی است."
         }
     }
 }
