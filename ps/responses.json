@@ -714,6 +714,58 @@
             "branch_ids_array": "د څانګو پېژندونه باید لیست وي.",
             "branch_id_distinct": "د څانګو پېژندونه باید تکرار نه وي.",
             "redirect_uri_max": "د بېرته ستنېدو لینک باید له :max تورو څخه زیات نه وي."
+        },
+        "purchase_request": {
+            "request_id_required": "د پیرود غوښتنه اړینه ده.",
+            "request_id_exists": "ټاکل شوې د پیرود غوښتنه شتون نه لري.",
+            "branch_account_exists": "ټاکل شوی د څانګې حساب ناسم یا غیر فعال دی.",
+            "inventory_exists": "ټاکل شوی ګودام د دې څانګې لپاره ناسم دی.",
+            "notes_max": "یادښتونه باید له :max تورو څخه زیات نه وي."
+        },
+        "purchase_return": {
+            "purchase_id_required": "د پیرود ټاکل اړین دي.",
+            "purchase_id_exists": "ټاکل شوی پیرود دې څانګې پورې اړه نه لري.",
+            "total_refund_required": "د بېرته ورکړې ټول مبلغ اړین دی.",
+            "total_refund_min": "د بېرته ورکړې ټول مبلغ باید لږ تر لږه :min وي.",
+            "items_required": "د بېرته ستنولو لپاره لږ تر لږه یو قلم اړین دی.",
+            "item_id_exists": "ټاکل شوی د فاکتور محصول شتون نه لري.",
+            "item_quantity_min": "د بېرته ستنولو شمېر باید لږ تر لږه :min وي.",
+            "item_refund_min": "د قلم د بېرته ورکړې مبلغ باید لږ تر لږه :min وي.",
+            "reason_max": "د بېرته ستنولو لامل باید له :max تورو څخه زیات نه وي.",
+            "branch_account_exists": "ټاکل شوی د څانګې حساب دې څانګې پورې اړه نه لري."
+        },
+        "sale_order": {
+            "receiver_type_required": "د ترلاسه کوونکي ډول اړین دی.",
+            "receiver_type_in": "د ترلاسه کوونکي ډول باید پېرودونکی یا څانګه وي.",
+            "receiver_id_required": "د ترلاسه کوونکي ټاکل اړین دي.",
+            "currency_required": "د اسعارو ټاکل اړین دي.",
+            "currency_exists": "ټاکل شوی اسعار شتون نه لري.",
+            "products_required": "لږ تر لږه یو محصول اړین دی.",
+            "quantity_required": "د محصول شمېر اړین دی.",
+            "quantity_min": "د محصول شمېر باید لږ تر لږه :min وي.",
+            "notes_max": "یادښتونه باید له :max تورو څخه زیات نه وي.",
+            "order_ids_required": "لږ تر لږه د یوه امر پېژند اړین دی.",
+            "order_id_required": "د امر پېژند اړین دی.",
+            "order_id_exists": "ټاکل شوی امر شتون نه لري.",
+            "type_required": "د امر ډول اړین دی.",
+            "type_in": "د امر ډول باید پلور یا پیرود وي."
+        },
+        "stock": {
+            "stock_id_required": "د زېرمې ټاکل اړین دي.",
+            "stock_id_exists": "ټاکل شوې زېرمه شتون نه لري.",
+            "quantity_required": "د زېرمې د سمون شمېر اړین دی.",
+            "quantity_not_in": "د زېرمې د سمون شمېر صفر نشي کېدای.",
+            "reason_required": "لامل اړین دی.",
+            "reason_max": "لامل باید له :max تورو څخه زیات نه وي.",
+            "unit_price_required": "د واحد بیه اړینه ده.",
+            "unit_price_min": "د واحد بیه باید لږ تر لږه :min وي.",
+            "currency_required": "د اسعارو ټاکل اړین دي.",
+            "currency_exists": "ټاکل شوی اسعار شتون نه لري.",
+            "transfer_quantity_required": "د لېږد شمېر اړین دی.",
+            "transfer_quantity_min": "د لېږد شمېر باید لږ تر لږه :min وي.",
+            "bulk_starting_quantity_distinct": "د عمده بیې د پیل شمېرې باید بېلې وي.",
+            "stock_ids_required": "د یوځای کولو لپاره لږ تر لږه دوه زېرمې اړینې دي.",
+            "stock_ids_min": "د یوځای کولو لپاره لږ تر لږه :min زېرمې وټاکئ."
         }
     }
 }

@@ -790,6 +790,58 @@
             "branch_ids_array": "Branch IDs must be an array.",
             "branch_id_distinct": "Branch IDs must not contain duplicates.",
             "redirect_uri_max": "Redirect URI may not be greater than :max characters."
+        },
+        "purchase_request": {
+            "request_id_required": "Purchase request is required.",
+            "request_id_exists": "Selected purchase request does not exist.",
+            "branch_account_exists": "Selected branch account is invalid or inactive.",
+            "inventory_exists": "Selected inventory branch is invalid for this branch.",
+            "notes_max": "Notes may not be greater than :max characters."
+        },
+        "purchase_return": {
+            "purchase_id_required": "Purchase is required.",
+            "purchase_id_exists": "Selected purchase does not belong to this branch.",
+            "total_refund_required": "Total refund amount is required.",
+            "total_refund_min": "Total refund amount must be at least :min.",
+            "items_required": "At least one return item is required.",
+            "item_id_exists": "Selected invoice product does not exist.",
+            "item_quantity_min": "Return quantity must be at least :min.",
+            "item_refund_min": "Item refund amount must be at least :min.",
+            "reason_max": "Return reason may not be greater than :max characters.",
+            "branch_account_exists": "Selected branch account does not belong to this branch."
+        },
+        "sale_order": {
+            "receiver_type_required": "Receiver type is required.",
+            "receiver_type_in": "Receiver type must be either customer or branch.",
+            "receiver_id_required": "Receiver is required.",
+            "currency_required": "Currency is required.",
+            "currency_exists": "Selected currency does not exist.",
+            "products_required": "At least one product is required.",
+            "quantity_required": "Product quantity is required.",
+            "quantity_min": "Product quantity must be at least :min.",
+            "notes_max": "Notes may not be greater than :max characters.",
+            "order_ids_required": "At least one order ID is required.",
+            "order_id_required": "Order ID is required.",
+            "order_id_exists": "Selected order does not exist.",
+            "type_required": "Order type is required.",
+            "type_in": "Order type must be either sale or purchase."
+        },
+        "stock": {
+            "stock_id_required": "Stock item is required.",
+            "stock_id_exists": "Selected stock item does not exist.",
+            "quantity_required": "Quantity adjustment is required.",
+            "quantity_not_in": "Quantity adjustment cannot be zero.",
+            "reason_required": "Reason is required.",
+            "reason_max": "Reason may not be greater than :max characters.",
+            "unit_price_required": "Unit price is required.",
+            "unit_price_min": "Unit price must be at least :min.",
+            "currency_required": "Currency is required.",
+            "currency_exists": "Selected currency does not exist.",
+            "transfer_quantity_required": "Transfer quantity is required.",
+            "transfer_quantity_min": "Transfer quantity must be at least :min.",
+            "bulk_starting_quantity_distinct": "Bulk price starting quantities must be unique.",
+            "stock_ids_required": "At least two stock items are required to merge.",
+            "stock_ids_min": "Select at least :min stock items to merge."
         }
     }
 }

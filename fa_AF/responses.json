@@ -748,6 +748,58 @@
             "branch_ids_array": "شناسه‌های شعب باید به شکل آرایه باشند.",
             "branch_id_distinct": "شناسه‌های شعب نباید تکراری باشند.",
             "redirect_uri_max": "نشانی بازگشت نباید بیشتر از :max حرف باشد."
+        },
+        "purchase_request": {
+            "request_id_required": "درخواست خرید الزامی است.",
+            "request_id_exists": "درخواست خرید انتخاب‌شده وجود ندارد.",
+            "branch_account_exists": "حساب شعبه انتخاب‌شده نامعتبر یا غیرفعال است.",
+            "inventory_exists": "انبار انتخاب‌شده برای این شعبه معتبر نیست.",
+            "notes_max": "یادداشت‌ها نباید بیشتر از :max حرف باشد."
+        },
+        "purchase_return": {
+            "purchase_id_required": "انتخاب خرید الزامی است.",
+            "purchase_id_exists": "خرید انتخاب‌شده متعلق به این شعبه نیست.",
+            "total_refund_required": "مبلغ کل بازپرداخت الزامی است.",
+            "total_refund_min": "مبلغ کل بازپرداخت باید حداقل :min باشد.",
+            "items_required": "حداقل یک قلم برای برگشت الزامی است.",
+            "item_id_exists": "محصول فاکتور انتخاب‌شده وجود ندارد.",
+            "item_quantity_min": "تعداد برگشتی باید حداقل :min باشد.",
+            "item_refund_min": "مبلغ بازپرداخت قلم باید حداقل :min باشد.",
+            "reason_max": "دلیل برگشت نباید بیشتر از :max حرف باشد.",
+            "branch_account_exists": "حساب شعبه انتخاب‌شده متعلق به این شعبه نیست."
+        },
+        "sale_order": {
+            "receiver_type_required": "نوع گیرنده الزامی است.",
+            "receiver_type_in": "نوع گیرنده باید مشتری یا شعبه باشد.",
+            "receiver_id_required": "انتخاب گیرنده الزامی است.",
+            "currency_required": "انتخاب ارز الزامی است.",
+            "currency_exists": "ارز انتخاب‌شده وجود ندارد.",
+            "products_required": "حداقل یک محصول الزامی است.",
+            "quantity_required": "تعداد محصول الزامی است.",
+            "quantity_min": "تعداد محصول باید حداقل :min باشد.",
+            "notes_max": "یادداشت‌ها نباید بیشتر از :max حرف باشد.",
+            "order_ids_required": "حداقل یک شناسه سفارش الزامی است.",
+            "order_id_required": "شناسه سفارش الزامی است.",
+            "order_id_exists": "سفارش انتخاب‌شده وجود ندارد.",
+            "type_required": "نوع سفارش الزامی است.",
+            "type_in": "نوع سفارش باید فروش یا خرید باشد."
+        },
+        "stock": {
+            "stock_id_required": "انتخاب موجودی الزامی است.",
+            "stock_id_exists": "موجودی انتخاب‌شده وجود ندارد.",
+            "quantity_required": "مقدار تعدیل موجودی الزامی است.",
+            "quantity_not_in": "مقدار تعدیل موجودی نمی‌تواند صفر باشد.",
+            "reason_required": "دلیل الزامی است.",
+            "reason_max": "دلیل نباید بیشتر از :max حرف باشد.",
+            "unit_price_required": "قیمت واحد الزامی است.",
+            "unit_price_min": "قیمت واحد باید حداقل :min باشد.",
+            "currency_required": "انتخاب ارز الزامی است.",
+            "currency_exists": "ارز انتخاب‌شده وجود ندارد.",
+            "transfer_quantity_required": "تعداد انتقال الزامی است.",
+            "transfer_quantity_min": "تعداد انتقال باید حداقل :min باشد.",
+            "bulk_starting_quantity_distinct": "تعداد شروع قیمت عمده باید یکتا باشد.",
+            "stock_ids_required": "برای ادغام حداقل دو موجودی الزامی است.",
+            "stock_ids_min": "حداقل :min موجودی را برای ادغام انتخاب کنید."
         }
     }
 }
