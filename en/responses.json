@@ -1095,6 +1095,21 @@
             "target_audience_required": "Target audience is required.",
             "user_scope_required": "User scope is required.",
             "user_ids_required": "Please select at least one user."
+        },
+        "delivery": {
+            "team_user_exists": "Selected delivery team member does not exist.",
+            "state_required": "Delivery state is required.",
+            "state_enum": "Selected delivery state is invalid.",
+            "city_exists": "Selected city does not exist.",
+            "email_mode_required": "Email mode is required.",
+            "email_mode_enum": "Selected email mode is invalid.",
+            "event_exists": "Selected delivery event does not exist."
+        },
+        "delivery_team": {
+            "user_required": "User is required.",
+            "user_exists": "Selected user does not exist.",
+            "role_required": "Delivery team role is required.",
+            "role_enum": "Selected delivery team role is invalid."
         }
     }
 }
