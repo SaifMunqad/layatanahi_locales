@@ -1030,6 +1030,29 @@
             "translation_name_required": "نام ویژگی برای هر ترجمه الزامی است.",
             "value_code_required": "کد مقدار ویژگی الزامی است.",
             "value_translated_required": "مقدار ترجمه‌شده الزامی است."
+        },
+        "generic_medicine": {
+            "name_required": "نام داروی جنریک الزامی است.",
+            "dosage_form_required": "شکل دارویی الزامی است.",
+            "dosage_form_in": "شکل دارویی انتخاب‌شده نامعتبر است.",
+            "sub_category_required": "انتخاب زیردسته‌بندی الزامی است.",
+            "sub_category_exists": "زیردسته‌بندی انتخاب‌شده وجود ندارد.",
+            "is_active_required": "وضعیت فعال بودن الزامی است.",
+            "ingredients_required": "حداقل یک ترکیب الزامی است.",
+            "ingredient_id_required": "انتخاب ترکیب الزامی است.",
+            "ingredient_id_exists": "ترکیب انتخاب‌شده وجود ندارد."
+        },
+        "bulk_communication": {
+            "business_scope_required": "محدوده تجارت الزامی است.",
+            "business_ids_required": "لطفاً حداقل یک تجارت را انتخاب کنید.",
+            "email_sources_required": "حداقل یک منبع ایمیل الزامی است.",
+            "email_type_required": "نوع ایمیل الزامی است.",
+            "subject_required": "موضوع ایمیل الزامی است.",
+            "title_required": "عنوان اعلان الزامی است.",
+            "body_required": "متن پیام الزامی است.",
+            "target_audience_required": "مخاطب هدف الزامی است.",
+            "user_scope_required": "محدوده کاربران الزامی است.",
+            "user_ids_required": "لطفاً حداقل یک کاربر را انتخاب کنید."
         }
     }
 }

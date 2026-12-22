@@ -996,6 +996,29 @@
             "translation_name_required": "د هرې ژباړې لپاره د ځانګړتیا نوم اړین دی.",
             "value_code_required": "د ځانګړتیا د ارزښت کوډ اړین دی.",
             "value_translated_required": "ژباړل شوی ارزښت اړین دی."
+        },
+        "generic_medicine": {
+            "name_required": "د جنریک درملو نوم اړین دی.",
+            "dosage_form_required": "د درملو بڼه اړینه ده.",
+            "dosage_form_in": "ټاکل شوې د درملو بڼه ناسمه ده.",
+            "sub_category_required": "فرعي کټګوري اړینه ده.",
+            "sub_category_exists": "ټاکل شوې فرعي کټګوري شتون نه لري.",
+            "is_active_required": "د فعال حالت ټاکل اړین دي.",
+            "ingredients_required": "لږ تر لږه یو جزء اړین دی.",
+            "ingredient_id_required": "د جزء ټاکل اړین دي.",
+            "ingredient_id_exists": "ټاکل شوی جزء شتون نه لري."
+        },
+        "bulk_communication": {
+            "business_scope_required": "د سوداګرۍ ساحه اړینه ده.",
+            "business_ids_required": "مهرباني وکړئ لږ تر لږه یوه سوداګري وټاکئ.",
+            "email_sources_required": "لږ تر لږه د برېښنالیک یوه سرچینه اړینه ده.",
+            "email_type_required": "د برېښنالیک ډول اړین دی.",
+            "subject_required": "د برېښنالیک موضوع اړینه ده.",
+            "title_required": "د خبرتیا سرلیک اړین دی.",
+            "body_required": "د پیغام متن اړین دی.",
+            "target_audience_required": "هدف لرونکي اورېدونکي اړین دي.",
+            "user_scope_required": "د کاروونکو ساحه اړینه ده.",
+            "user_ids_required": "مهرباني وکړئ لږ تر لږه یو کاروونکی وټاکئ."
         }
     }
 }

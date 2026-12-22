@@ -1072,6 +1072,29 @@
             "translation_name_required": "Attribute name is required for each translation.",
             "value_code_required": "Attribute value code is required.",
             "value_translated_required": "Translated value is required."
+        },
+        "generic_medicine": {
+            "name_required": "Generic medicine name is required.",
+            "dosage_form_required": "Dosage form is required.",
+            "dosage_form_in": "Selected dosage form is invalid.",
+            "sub_category_required": "Sub-category is required.",
+            "sub_category_exists": "Selected sub-category does not exist.",
+            "is_active_required": "Active status is required.",
+            "ingredients_required": "At least one ingredient is required.",
+            "ingredient_id_required": "Ingredient is required.",
+            "ingredient_id_exists": "Selected ingredient does not exist."
+        },
+        "bulk_communication": {
+            "business_scope_required": "Business scope is required.",
+            "business_ids_required": "Please select at least one business.",
+            "email_sources_required": "At least one email source is required.",
+            "email_type_required": "Email type is required.",
+            "subject_required": "Email subject is required.",
+            "title_required": "Notification title is required.",
+            "body_required": "Message body is required.",
+            "target_audience_required": "Target audience is required.",
+            "user_scope_required": "User scope is required.",
+            "user_ids_required": "Please select at least one user."
         }
     }
 }
