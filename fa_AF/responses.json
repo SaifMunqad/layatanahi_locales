@@ -1095,6 +1095,29 @@
             "adjustment_kind_required": "نوع تعدیل الزامی است.",
             "adjustment_basis_required": "مبنای تعدیل الزامی است.",
             "adjustment_value_required": "مقدار تعدیل الزامی است."
+        },
+        "cart": {
+            "stock_ids_required": "شناسه‌های موجودی الزامی است.",
+            "stock_ids_array": "شناسه‌های موجودی باید به شکل آرایه باشند."
+        },
+        "cart_checkout": {
+            "stock_ids_required": "برای تسویه حساب حداقل یک قلم الزامی است.",
+            "stock_required": "انتخاب موجودی محصول الزامی است.",
+            "stock_exists": "موجودی انتخاب‌شده وجود ندارد.",
+            "quantity_required": "تعداد الزامی است.",
+            "quantity_min": "تعداد باید حداقل :min باشد.",
+            "payment_method_required": "روش پرداخت الزامی است.",
+            "shipment_method_required": "روش ارسال الزامی است.",
+            "shipment_info_exists": "آدرس ارسال انتخاب‌شده نامعتبر است."
+        },
+        "hesab_pay": {
+            "order_or_subscription_required": "شناسه سفارش یا اشتراک الزامی است.",
+            "items_required": "حداقل یک قلم پرداخت الزامی است.",
+            "item_id_required": "شناسه قلم الزامی است.",
+            "item_name_required": "نام قلم الزامی است.",
+            "item_price_required": "قیمت قلم الزامی است.",
+            "email_invalid": "ایمیل باید معتبر باشد.",
+            "payment_id_required": "شناسه پرداخت الزامی است."
         }
     }
 }

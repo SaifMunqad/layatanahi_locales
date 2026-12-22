@@ -1137,6 +1137,29 @@
             "adjustment_kind_required": "Adjustment kind is required.",
             "adjustment_basis_required": "Adjustment basis is required.",
             "adjustment_value_required": "Adjustment value is required."
+        },
+        "cart": {
+            "stock_ids_required": "Stock IDs are required.",
+            "stock_ids_array": "Stock IDs must be an array."
+        },
+        "cart_checkout": {
+            "stock_ids_required": "At least one item is required to checkout.",
+            "stock_required": "Stock item is required.",
+            "stock_exists": "Selected stock item does not exist.",
+            "quantity_required": "Quantity is required.",
+            "quantity_min": "Quantity must be at least :min.",
+            "payment_method_required": "Payment method is required.",
+            "shipment_method_required": "Shipment method is required.",
+            "shipment_info_exists": "Selected shipping address is invalid."
+        },
+        "hesab_pay": {
+            "order_or_subscription_required": "Either an order ID or subscription ID is required.",
+            "items_required": "At least one payment item is required.",
+            "item_id_required": "Item ID is required.",
+            "item_name_required": "Item name is required.",
+            "item_price_required": "Item price is required.",
+            "email_invalid": "Email must be a valid email address.",
+            "payment_id_required": "Payment ID is required."
         }
     }
 }

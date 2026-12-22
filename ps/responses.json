@@ -1061,6 +1061,29 @@
             "adjustment_kind_required": "د سمون ډول اړین دی.",
             "adjustment_basis_required": "د سمون بنسټ اړین دی.",
             "adjustment_value_required": "د سمون ارزښت اړین دی."
+        },
+        "cart": {
+            "stock_ids_required": "د زېرمو پېژندونه اړین دي.",
+            "stock_ids_array": "د زېرمو پېژندونه باید لیست وي."
+        },
+        "cart_checkout": {
+            "stock_ids_required": "د حساب تصفیې لپاره لږ تر لږه یو قلم اړین دی.",
+            "stock_required": "د محصول زېرمه اړینه ده.",
+            "stock_exists": "ټاکل شوې زېرمه شتون نه لري.",
+            "quantity_required": "شمېر اړین دی.",
+            "quantity_min": "شمېر باید لږ تر لږه :min وي.",
+            "payment_method_required": "د تادیې طریقه اړینه ده.",
+            "shipment_method_required": "د لېږد طریقه اړینه ده.",
+            "shipment_info_exists": "ټاکل شوې د لېږد پته ناسمه ده."
+        },
+        "hesab_pay": {
+            "order_or_subscription_required": "د امر پېژند یا د ګډون پېژند اړین دی.",
+            "items_required": "لږ تر لږه د تادیې یو قلم اړین دی.",
+            "item_id_required": "د قلم پېژند اړین دی.",
+            "item_name_required": "د قلم نوم اړین دی.",
+            "item_price_required": "د قلم بیه اړینه ده.",
+            "email_invalid": "برېښنالیک باید باوري وي.",
+            "payment_id_required": "د تادیې پېژند اړین دی."
         }
     }
 }
