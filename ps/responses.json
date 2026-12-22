@@ -950,6 +950,52 @@
             "translation_name_required": "د هرې ژباړې لپاره د سوداګرۍ نوم اړین دی.",
             "contact_email_invalid": "د اړیکې برېښنالیک باید باوري وي.",
             "image_required": "د سوداګرۍ انځور اړین دی."
+        },
+        "brand": {
+            "website_required": "د برنډ ویب‌پاڼه اړینه ده.",
+            "website_url": "د برنډ ویب‌پاڼه باید باوري لینک وي.",
+            "country_required": "د هېواد ټاکل اړین دي.",
+            "country_exists": "ټاکل شوی هېواد شتون نه لري.",
+            "translations_required": "د برنډ لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_language_distinct": "د هرې ژباړې ژبه باید بېله وي.",
+            "translation_name_required": "د هرې ژباړې لپاره د برنډ نوم اړین دی."
+        },
+        "category": {
+            "gate_key_required_if": "کله چې کټګوري محدوده وي، د دروازې کیلي اړینه ده.",
+            "translations_required": "د کټګورۍ لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_language_distinct": "د هرې ژباړې ژبه باید بېله وي.",
+            "translation_name_required": "د هرې ژباړې لپاره د کټګورۍ نوم اړین دی."
+        },
+        "sub_category": {
+            "category_required": "اصلي کټګوري اړینه ده.",
+            "category_exists": "ټاکل شوې کټګوري شتون نه لري.",
+            "translations_required": "د فرعي کټګورۍ لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_language_distinct": "د هرې ژباړې ژبه باید بېله وي.",
+            "translation_name_required": "د هرې ژباړې لپاره د فرعي کټګورۍ نوم اړین دی."
+        },
+        "tax_category": {
+            "percentage_required": "د مالیې سلنه اړینه ده.",
+            "percentage_max": "د مالیې سلنه باید له :max څخه زیاته نه وي.",
+            "base_currency_required_if": "د بدلون وړ مالیې کټګورۍ لپاره بنسټیز اسعار اړین دي.",
+            "brackets_required": "د بدلون وړ مالیې کټګورۍ لپاره لږ تر لږه دوه پړاوونه اړین دي.",
+            "bracket_amount_required": "د پړاو مبلغ اړین دی.",
+            "bracket_percentage_required": "د پړاو سلنه اړینه ده.",
+            "translations_required": "د مالیې کټګورۍ لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_name_required": "د هرې ژباړې لپاره د مالیې کټګورۍ نوم اړین دی."
+        },
+        "unit": {
+            "unit_type_required": "د واحد ډول اړین دی.",
+            "translations_required": "د واحد لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_language_distinct": "د هرې ژباړې ژبه باید بېله وي.",
+            "translation_name_required": "د هرې ژباړې لپاره د واحد نوم اړین دی."
+        },
+        "variant_attribute": {
+            "icon_key_in": "ټاکل شوی د آیکون کیلي ناسم دی.",
+            "translations_required": "د ځانګړتیا لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_language_distinct": "د هرې ژباړې ژبه باید بېله وي.",
+            "translation_name_required": "د هرې ژباړې لپاره د ځانګړتیا نوم اړین دی.",
+            "value_code_required": "د ځانګړتیا د ارزښت کوډ اړین دی.",
+            "value_translated_required": "ژباړل شوی ارزښت اړین دی."
         }
     }
 }

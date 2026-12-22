@@ -1026,6 +1026,52 @@
             "translation_name_required": "Business name is required for each translation.",
             "contact_email_invalid": "Contact email must be a valid email address.",
             "image_required": "Business image is required."
+        },
+        "brand": {
+            "website_required": "Brand website is required.",
+            "website_url": "Brand website must be a valid URL.",
+            "country_required": "Country is required.",
+            "country_exists": "Selected country does not exist.",
+            "translations_required": "At least one brand translation is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Brand name is required for each translation."
+        },
+        "category": {
+            "gate_key_required_if": "Gate key is required when the category is gated.",
+            "translations_required": "At least one category translation is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Category name is required for each translation."
+        },
+        "sub_category": {
+            "category_required": "Parent category is required.",
+            "category_exists": "Selected category does not exist.",
+            "translations_required": "At least one sub-category translation is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Sub-category name is required for each translation."
+        },
+        "tax_category": {
+            "percentage_required": "Tax percentage is required.",
+            "percentage_max": "Tax percentage may not be greater than :max.",
+            "base_currency_required_if": "Base currency is required for variable tax categories.",
+            "brackets_required": "At least two brackets are required for variable tax categories.",
+            "bracket_amount_required": "Bracket amount is required.",
+            "bracket_percentage_required": "Bracket percentage is required.",
+            "translations_required": "At least one tax category translation is required.",
+            "translation_name_required": "Tax category name is required for each translation."
+        },
+        "unit": {
+            "unit_type_required": "Unit type is required.",
+            "translations_required": "At least one unit translation is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Unit name is required for each translation."
+        },
+        "variant_attribute": {
+            "icon_key_in": "Selected icon key is invalid.",
+            "translations_required": "At least one attribute translation is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Attribute name is required for each translation.",
+            "value_code_required": "Attribute value code is required.",
+            "value_translated_required": "Translated value is required."
         }
     }
 }

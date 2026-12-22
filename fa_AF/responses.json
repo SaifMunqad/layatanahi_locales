@@ -984,6 +984,52 @@
             "translation_name_required": "نام تجارت برای هر ترجمه الزامی است.",
             "contact_email_invalid": "ایمیل تماس باید معتبر باشد.",
             "image_required": "تصویر تجارت الزامی است."
+        },
+        "brand": {
+            "website_required": "وب‌سایت برند الزامی است.",
+            "website_url": "وب‌سایت برند باید یک نشانی اینترنتی معتبر باشد.",
+            "country_required": "انتخاب کشور الزامی است.",
+            "country_exists": "کشور انتخاب‌شده وجود ندارد.",
+            "translations_required": "حداقل یک ترجمه برای برند الزامی است.",
+            "translation_language_distinct": "زبان هر ترجمه باید یکتا باشد.",
+            "translation_name_required": "نام برند برای هر ترجمه الزامی است."
+        },
+        "category": {
+            "gate_key_required_if": "وقتی دسته‌بندی محدود شده است، کلید محدودیت الزامی است.",
+            "translations_required": "حداقل یک ترجمه برای دسته‌بندی الزامی است.",
+            "translation_language_distinct": "زبان هر ترجمه باید یکتا باشد.",
+            "translation_name_required": "نام دسته‌بندی برای هر ترجمه الزامی است."
+        },
+        "sub_category": {
+            "category_required": "انتخاب دسته‌بندی اصلی الزامی است.",
+            "category_exists": "دسته‌بندی انتخاب‌شده وجود ندارد.",
+            "translations_required": "حداقل یک ترجمه برای زیردسته‌بندی الزامی است.",
+            "translation_language_distinct": "زبان هر ترجمه باید یکتا باشد.",
+            "translation_name_required": "نام زیردسته‌بندی برای هر ترجمه الزامی است."
+        },
+        "tax_category": {
+            "percentage_required": "درصد مالیات الزامی است.",
+            "percentage_max": "درصد مالیات نباید بیشتر از :max باشد.",
+            "base_currency_required_if": "برای دسته‌بندی مالیاتی متغیر، ارز پایه الزامی است.",
+            "brackets_required": "برای دسته‌بندی مالیاتی متغیر، حداقل دو پله الزامی است.",
+            "bracket_amount_required": "مقدار پله الزامی است.",
+            "bracket_percentage_required": "درصد پله الزامی است.",
+            "translations_required": "حداقل یک ترجمه برای دسته‌بندی مالیاتی الزامی است.",
+            "translation_name_required": "نام دسته‌بندی مالیاتی برای هر ترجمه الزامی است."
+        },
+        "unit": {
+            "unit_type_required": "نوع واحد الزامی است.",
+            "translations_required": "حداقل یک ترجمه برای واحد الزامی است.",
+            "translation_language_distinct": "زبان هر ترجمه باید یکتا باشد.",
+            "translation_name_required": "نام واحد برای هر ترجمه الزامی است."
+        },
+        "variant_attribute": {
+            "icon_key_in": "کلید آیکون انتخاب‌شده نامعتبر است.",
+            "translations_required": "حداقل یک ترجمه برای ویژگی الزامی است.",
+            "translation_language_distinct": "زبان هر ترجمه باید یکتا باشد.",
+            "translation_name_required": "نام ویژگی برای هر ترجمه الزامی است.",
+            "value_code_required": "کد مقدار ویژگی الزامی است.",
+            "value_translated_required": "مقدار ترجمه‌شده الزامی است."
         }
     }
 }
