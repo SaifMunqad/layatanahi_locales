@@ -953,6 +953,79 @@
             "field_in": "Selected status field is invalid.",
             "value_required": "Status value is required.",
             "value_boolean": "Status value must be true or false."
+        },
+        "product": {
+            "model_required": "Product model is required.",
+            "model_unique": "This product model is already taken.",
+            "code_required": "Product code is required.",
+            "code_unique": "This product code is already taken.",
+            "brand_required": "Brand is required.",
+            "brand_exists": "Selected brand does not exist.",
+            "type_in": "Product type must be either normal or medical.",
+            "generic_medicine_required": "Generic medicine is required for medical products.",
+            "generic_medicine_exists": "Selected generic medicine does not exist.",
+            "sub_category_required": "Sub-category is required.",
+            "sub_category_exists": "Selected sub-category does not exist.",
+            "translations_required": "At least one product translation is required.",
+            "translation_language_required": "Translation language is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Product name is required for each translation."
+        },
+        "medical_product_detail": {
+            "source_brand_required": "Source brand is required.",
+            "generic_name_required": "Generic name is required.",
+            "dosage_form_required": "Dosage form is required.",
+            "pack_text_required": "Pack description is required.",
+            "pack_unit_required_with": "Pack unit is required when pack quantity is provided.",
+            "reference_currency_required": "Reference currency code is required.",
+            "reference_currency_exists": "Selected reference currency code does not exist.",
+            "ingredients_present": "Ingredients list must be provided.",
+            "ingredient_name_required": "Ingredient name is required when no ingredient ID is selected.",
+            "strength_unit_required_with": "Strength unit is required when strength value is provided."
+        },
+        "media_photo": {
+            "photo_required": "Photo file is required.",
+            "photo_image": "Uploaded file must be a valid image.",
+            "photo_mimes": "Photo must be a file of type: :values.",
+            "photo_max": "Photo may not be greater than :max kilobytes.",
+            "category_required": "Photo category is required.",
+            "category_in": "Selected photo category is invalid.",
+            "url_required": "Photo URL is required.",
+            "folder_required": "Model folder name is required.",
+            "folder_alpha_num": "Model folder name may only contain letters and numbers.",
+            "image_required": "Image path is required."
+        },
+        "employee": {
+            "id_required": "Employee ID is required.",
+            "id_exists": "Selected employee does not belong to this branch.",
+            "username_required": "Username is required.",
+            "email_required": "Email address is required.",
+            "email_invalid": "Email address must be valid.",
+            "gender_required": "Gender is required.",
+            "department_required": "Department is required.",
+            "department_exists": "Selected department does not exist.",
+            "phone_required": "Phone number is required.",
+            "role_exists": "Selected role does not belong to this business.",
+            "role_distinct": "Duplicate roles are not allowed.",
+            "personal_email_invalid": "Personal email must be a valid email address."
+        },
+        "employee_guarantor": {
+            "employee_required": "Employee is required.",
+            "employee_exists": "Selected employee does not belong to this branch.",
+            "first_name_required": "Guarantor first name is required.",
+            "email_invalid": "Guarantor email must be a valid email address."
+        },
+        "business_catalog": {
+            "business_type_required": "Business type is required.",
+            "business_type_exists": "Selected business type does not exist.",
+            "code_required": "Business code is required.",
+            "code_unique": "This business code is already taken.",
+            "translations_required": "At least one business translation is required.",
+            "translation_language_required": "Translation language is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Business name is required for each translation.",
+            "contact_email_invalid": "Contact email must be a valid email address.",
+            "image_required": "Business image is required."
         }
     }
 }

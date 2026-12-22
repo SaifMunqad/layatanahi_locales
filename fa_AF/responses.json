@@ -911,6 +911,79 @@
             "field_in": "فیلد وضعیت انتخاب‌شده نامعتبر است.",
             "value_required": "مقدار وضعیت الزامی است.",
             "value_boolean": "مقدار وضعیت باید درست یا نادرست باشد."
+        },
+        "product": {
+            "model_required": "مدل محصول الزامی است.",
+            "model_unique": "این مدل محصول قبلاً ثبت شده است.",
+            "code_required": "کد محصول الزامی است.",
+            "code_unique": "این کد محصول قبلاً ثبت شده است.",
+            "brand_required": "انتخاب برند الزامی است.",
+            "brand_exists": "برند انتخاب‌شده وجود ندارد.",
+            "type_in": "نوع محصول باید عادی یا طبی باشد.",
+            "generic_medicine_required": "انتخاب داروی جنریک برای محصولات طبی الزامی است.",
+            "generic_medicine_exists": "داروی جنریک انتخاب‌شده وجود ندارد.",
+            "sub_category_required": "انتخاب زیردسته‌بندی الزامی است.",
+            "sub_category_exists": "زیردسته‌بندی انتخاب‌شده وجود ندارد.",
+            "translations_required": "حداقل یک ترجمه برای محصول الزامی است.",
+            "translation_language_required": "زبان ترجمه الزامی است.",
+            "translation_language_distinct": "زبان هر ترجمه باید یکتا باشد.",
+            "translation_name_required": "نام محصول برای هر ترجمه الزامی است."
+        },
+        "medical_product_detail": {
+            "source_brand_required": "برند منبع الزامی است.",
+            "generic_name_required": "نام جنریک الزامی است.",
+            "dosage_form_required": "شکل دارویی الزامی است.",
+            "pack_text_required": "توضیحات بسته‌بندی الزامی است.",
+            "pack_unit_required_with": "هنگام وارد کردن مقدار بسته‌بندی، واحد آن الزامی است.",
+            "reference_currency_required": "کد ارز مرجع الزامی است.",
+            "reference_currency_exists": "کد ارز مرجع انتخاب‌شده وجود ندارد.",
+            "ingredients_present": "لیست ترکیبات باید ارسال شود.",
+            "ingredient_name_required": "وقتی شناسه ترکیب انتخاب نشده، نام ترکیب الزامی است.",
+            "strength_unit_required_with": "هنگام وارد کردن مقدار دوز، واحد آن الزامی است."
+        },
+        "media_photo": {
+            "photo_required": "فایل تصویر الزامی است.",
+            "photo_image": "فایل آپلود‌شده باید یک تصویر معتبر باشد.",
+            "photo_mimes": "تصویر باید از نوع: :values باشد.",
+            "photo_max": "حجم تصویر نباید بیشتر از :max کیلوبایت باشد.",
+            "category_required": "دسته‌بندی تصویر الزامی است.",
+            "category_in": "دسته‌بندی تصویر انتخاب‌شده نامعتبر است.",
+            "url_required": "نشانی تصویر الزامی است.",
+            "folder_required": "نام پوشه مدل الزامی است.",
+            "folder_alpha_num": "نام پوشه مدل فقط می‌تواند شامل حروف و اعداد باشد.",
+            "image_required": "مسیر تصویر الزامی است."
+        },
+        "employee": {
+            "id_required": "شناسه کارمند الزامی است.",
+            "id_exists": "کارمند انتخاب‌شده متعلق به این شعبه نیست.",
+            "username_required": "نام کاربری الزامی است.",
+            "email_required": "آدرس ایمیل الزامی است.",
+            "email_invalid": "آدرس ایمیل باید معتبر باشد.",
+            "gender_required": "جنسیت الزامی است.",
+            "department_required": "انتخاب بخش الزامی است.",
+            "department_exists": "بخش انتخاب‌شده وجود ندارد.",
+            "phone_required": "شماره تماس الزامی است.",
+            "role_exists": "نقش انتخاب‌شده متعلق به این تجارت نیست.",
+            "role_distinct": "نقش‌های تکراری مجاز نیستند.",
+            "personal_email_invalid": "ایمیل شخصی باید معتبر باشد."
+        },
+        "employee_guarantor": {
+            "employee_required": "انتخاب کارمند الزامی است.",
+            "employee_exists": "کارمند انتخاب‌شده متعلق به این شعبه نیست.",
+            "first_name_required": "نام ضامن الزامی است.",
+            "email_invalid": "ایمیل ضامن باید معتبر باشد."
+        },
+        "business_catalog": {
+            "business_type_required": "نوع تجارت الزامی است.",
+            "business_type_exists": "نوع تجارت انتخاب‌شده وجود ندارد.",
+            "code_required": "کد تجارت الزامی است.",
+            "code_unique": "این کد تجارت قبلاً ثبت شده است.",
+            "translations_required": "حداقل یک ترجمه برای تجارت الزامی است.",
+            "translation_language_required": "زبان ترجمه الزامی است.",
+            "translation_language_distinct": "زبان هر ترجمه باید یکتا باشد.",
+            "translation_name_required": "نام تجارت برای هر ترجمه الزامی است.",
+            "contact_email_invalid": "ایمیل تماس باید معتبر باشد.",
+            "image_required": "تصویر تجارت الزامی است."
         }
     }
 }

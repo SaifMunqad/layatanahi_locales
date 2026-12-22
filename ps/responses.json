@@ -877,6 +877,79 @@
             "field_in": "ټاکل شوې د حالت ساحه ناسمه ده.",
             "value_required": "د حالت ارزښت اړین دی.",
             "value_boolean": "د حالت ارزښت باید سم یا ناسم وي."
+        },
+        "product": {
+            "model_required": "د محصول ماډل اړین دی.",
+            "model_unique": "دا د محصول ماډل دمخه ثبت شوی دی.",
+            "code_required": "د محصول کوډ اړین دی.",
+            "code_unique": "دا د محصول کوډ دمخه ثبت شوی دی.",
+            "brand_required": "د برنډ ټاکل اړین دي.",
+            "brand_exists": "ټاکل شوی برنډ شتون نه لري.",
+            "type_in": "د محصول ډول باید عادي یا طبي وي.",
+            "generic_medicine_required": "د طبي محصولاتو لپاره جنریک درمل اړین دي.",
+            "generic_medicine_exists": "ټاکل شوي جنریک درمل شتون نه لري.",
+            "sub_category_required": "فرعي کټګوري اړینه ده.",
+            "sub_category_exists": "ټاکل شوې فرعي کټګوري شتون نه لري.",
+            "translations_required": "د محصول لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_language_required": "د ژباړې ژبه اړینه ده.",
+            "translation_language_distinct": "د هرې ژباړې ژبه باید بېله وي.",
+            "translation_name_required": "د هرې ژباړې لپاره د محصول نوم اړین دی."
+        },
+        "medical_product_detail": {
+            "source_brand_required": "د سرچینې برنډ اړین دی.",
+            "generic_name_required": "جنریک نوم اړین دی.",
+            "dosage_form_required": "د درملو بڼه اړینه ده.",
+            "pack_text_required": "د بستې توضیحات اړین دي.",
+            "pack_unit_required_with": "کله چې د بستې مقدار ورکول کېږي، واحد یې اړین دی.",
+            "reference_currency_required": "د مرجع اسعارو کوډ اړین دی.",
+            "reference_currency_exists": "ټاکل شوی د مرجع اسعارو کوډ شتون نه لري.",
+            "ingredients_present": "د اجزاوو لیست باید وړاندې شي.",
+            "ingredient_name_required": "کله چې د جزء پېژند نه وي ټاکل شوی، نوم یې اړین دی.",
+            "strength_unit_required_with": "کله چې د ځواک/ډوز مقدار ورکول کېږي، واحد یې اړین دی."
+        },
+        "media_photo": {
+            "photo_required": "د انځور فایل اړین دی.",
+            "photo_image": "پورته شوی فایل باید باوري انځور وي.",
+            "photo_mimes": "انځور باید له دې ډولونو څخه وي: :values.",
+            "photo_max": "د انځور اندازه باید له :max کیلوبایټو څخه زیاته نه وي.",
+            "category_required": "د انځور کټګوري اړینه ده.",
+            "category_in": "ټاکل شوې د انځور کټګوري ناسمه ده.",
+            "url_required": "د انځور لینک اړین دی.",
+            "folder_required": "د ماډل د پوښۍ نوم اړین دی.",
+            "folder_alpha_num": "د ماډل د پوښۍ نوم یوازې توري او عددونه لرلای شي.",
+            "image_required": "د انځور لار اړینه ده."
+        },
+        "employee": {
+            "id_required": "د کارمند پېژند اړین دی.",
+            "id_exists": "ټاکل شوی کارمند دې څانګې پورې اړه نه لري.",
+            "username_required": "کارن‌نوم اړین دی.",
+            "email_required": "د برېښنالیک پته اړینه ده.",
+            "email_invalid": "برېښنالیک باید باوري وي.",
+            "gender_required": "جنسیت اړین دی.",
+            "department_required": "څانګه/ډیپارټمنټ اړین دی.",
+            "department_exists": "ټاکل شوی ډیپارټمنټ شتون نه لري.",
+            "phone_required": "د ټیلیفون شمېره اړینه ده.",
+            "role_exists": "ټاکل شوی رول دې سوداګرۍ پورې اړه نه لري.",
+            "role_distinct": "تکراري رولونه اجازه نه لري.",
+            "personal_email_invalid": "شخصي برېښنالیک باید باوري وي."
+        },
+        "employee_guarantor": {
+            "employee_required": "د کارمند ټاکل اړین دي.",
+            "employee_exists": "ټاکل شوی کارمند دې څانګې پورې اړه نه لري.",
+            "first_name_required": "د ضامن لومړی نوم اړین دی.",
+            "email_invalid": "د ضامن برېښنالیک باید باوري وي."
+        },
+        "business_catalog": {
+            "business_type_required": "د سوداګرۍ ډول اړین دی.",
+            "business_type_exists": "ټاکل شوی د سوداګرۍ ډول شتون نه لري.",
+            "code_required": "د سوداګرۍ کوډ اړین دی.",
+            "code_unique": "دا د سوداګرۍ کوډ دمخه ثبت شوی دی.",
+            "translations_required": "د سوداګرۍ لپاره لږ تر لږه یوه ژباړه اړینه ده.",
+            "translation_language_required": "د ژباړې ژبه اړینه ده.",
+            "translation_language_distinct": "د هرې ژباړې ژبه باید بېله وي.",
+            "translation_name_required": "د هرې ژباړې لپاره د سوداګرۍ نوم اړین دی.",
+            "contact_email_invalid": "د اړیکې برېښنالیک باید باوري وي.",
+            "image_required": "د سوداګرۍ انځور اړین دی."
         }
     }
 }
