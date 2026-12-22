@@ -704,5 +704,92 @@
         },
         "track_cta": "Track Your Order",
         "footer": "Thank you for shopping with :app_name."
+    },
+    "validation": {
+        "supplier": {
+            "name_required": "Supplier name is required.",
+            "name_string": "Supplier name must be a string.",
+            "name_max": "Supplier name may not be greater than :max characters.",
+            "type_integer": "Supplier type must be a valid identifier.",
+            "type_exists": "Selected supplier type does not exist.",
+            "city_integer": "Supplier city must be a valid identifier.",
+            "city_exists": "Selected city does not exist.",
+            "district_integer": "Supplier district must be a valid identifier.",
+            "district_min": "Supplier district must be at least :min.",
+            "address_string": "Supplier address must be a string.",
+            "address_max": "Supplier address may not be greater than :max characters.",
+            "email_invalid": "Supplier email must be a valid email address.",
+            "email_max": "Supplier email may not be greater than :max characters.",
+            "website_url": "Supplier website must be a valid URL.",
+            "website_max": "Supplier website may not be greater than :max characters.",
+            "idempotency_key_string": "Idempotency key must be a string.",
+            "idempotency_key_max": "Idempotency key may not be greater than :max characters."
+        },
+        "customer": {
+            "name_required": "Customer name is required.",
+            "name_string": "Customer name must be a string.",
+            "name_max": "Customer name may not be greater than :max characters.",
+            "phone_numeric": "Customer phone must contain only numbers.",
+            "phone_digits_between": "Customer phone must be between :min and :max digits.",
+            "phone_unique": "This customer phone number is already registered.",
+            "email_invalid": "Customer email must be a valid email address.",
+            "email_max": "Customer email may not be greater than :max characters.",
+            "organization_name_string": "Organization name must be a string.",
+            "organization_name_max": "Organization name may not be greater than :max characters."
+        },
+        "branch": {
+            "username_required": "Branch username is required.",
+            "username_string": "Branch username must be a string.",
+            "username_max": "Branch username may not be greater than :max characters.",
+            "username_unique": "This branch username is already taken.",
+            "business_type_required": "Business type is required.",
+            "business_type_exists": "Selected business type does not exist.",
+            "email_invalid": "Branch email must be a valid email address.",
+            "calendar_type_required": "Calendar type is required.",
+            "calendar_type_in": "Selected calendar type is invalid.",
+            "translations_required": "At least one branch translation is required.",
+            "translation_language_required": "Translation language is required.",
+            "translation_language_distinct": "Each translation language must be unique.",
+            "translation_name_required": "Branch name is required for each translation.",
+            "translation_address_required": "Branch address is required for each translation.",
+            "inventory_exists": "Selected inventory branch does not belong to this business."
+        },
+        "role": {
+            "id_required": "Role ID is required.",
+            "id_integer": "Role ID must be a valid identifier.",
+            "name_required": "Role name is required.",
+            "name_string": "Role name must be a string.",
+            "name_max": "Role name may not be greater than :max characters.",
+            "code_regex": "Role code may only contain lowercase letters, numbers, dots, underscores, and hyphens.",
+            "scope_required": "Role scope is required.",
+            "scope_in": "Role scope must be either business or branch.",
+            "permissions_present": "Permissions list must be provided.",
+            "permissions_array": "Permissions must be an array.",
+            "permission_string": "Each permission must be a string.",
+            "employee_id_required": "Employee is required.",
+            "role_id_required": "Role is required."
+        },
+        "shipment_info": {
+            "city_required": "City is required.",
+            "city_exists": "Selected city does not exist.",
+            "address_required": "Address is required.",
+            "address_string": "Address must be a string.",
+            "address_max": "Address may not be greater than :max characters.",
+            "instructions_max": "Delivery instructions may not be greater than :max characters.",
+            "latitude_between": "Latitude must be between :min and :max.",
+            "longitude_between": "Longitude must be between :min and :max."
+        },
+        "api_integration": {
+            "name_required": "Integration name is required.",
+            "name_string": "Integration name must be a string.",
+            "name_max": "Integration name may not be greater than :max characters.",
+            "abilities_required": "At least one ability is required.",
+            "abilities_array": "Abilities must be an array.",
+            "ability_in": "Selected ability is invalid.",
+            "business_wide_required": "Please specify whether access is business-wide.",
+            "branch_ids_array": "Branch IDs must be an array.",
+            "branch_id_distinct": "Branch IDs must not contain duplicates.",
+            "redirect_uri_max": "Redirect URI may not be greater than :max characters."
+        }
     }
 }
