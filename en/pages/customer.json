@@ -852,6 +852,28 @@
                     "delivered_at": "Delivered At",
                     "delivery_fee": "Delivery Fee"
                 }
+            },
+            "mcp_oauth": {
+                "tab": "AI Agents (MCP)",
+                "title": "Customer AI Agent Connections (MCP)",
+                "description": "Create OAuth 2.0 credentials to connect personal AI agents to your customer account only. These credentials never grant access to business or employee data.",
+                "create_title": "New OAuth Application",
+                "name_label": "Application name",
+                "name_placeholder": "e.g. My Personal Assistant",
+                "redirect_label": "Redirect URI",
+                "create_button": "Create OAuth Client",
+                "creating": "Creating...",
+                "credentials_title": "Save these credentials now",
+                "credentials_warning": "The client secret is shown only once.",
+                "mcp_url": "MCP Server URL",
+                "discovery_url": "Discovery URL",
+                "client_id": "Client ID",
+                "client_secret": "Client Secret",
+                "active_clients": "Active OAuth Applications",
+                "empty": "No customer MCP OAuth applications created yet.",
+                "revoke": "Revoke",
+                "revoked": "Application revoked.",
+                "error_generic": "Something went wrong. Please try again."
             }
         }
     },
