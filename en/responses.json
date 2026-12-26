@@ -1303,6 +1303,11 @@
         "support_contact": {
             "status_required": "Contact request status is required.",
             "message_required": "Reply message is required."
+        },
+        "live_chat": {
+            "name_required": "Tool name is required.",
+            "session_uuid_required": "Chat session identifier is required.",
+            "text_required": "Transcript message text is required."
         }
     }
 }

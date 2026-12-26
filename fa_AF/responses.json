@@ -1261,6 +1261,11 @@
         "support_contact": {
             "status_required": "وضعیت درخواست تماس الزامی است.",
             "message_required": "متن پاسخ الزامی است."
+        },
+        "live_chat": {
+            "name_required": "نام ابزار الزامی است.",
+            "session_uuid_required": "شناسه نشست گفتگو الزامی است.",
+            "text_required": "متن پیام الزامی است."
         }
     }
 }

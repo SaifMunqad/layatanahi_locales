@@ -1227,6 +1227,11 @@
         "support_contact": {
             "status_required": "د اړیکې غوښتنې حالت اړین دی.",
             "message_required": "د ځواب پیغام اړین دی."
+        },
+        "live_chat": {
+            "name_required": "د وسیلې نوم اړین دی.",
+            "session_uuid_required": "د خبرو ناستې پېژندنه اړینه ده.",
+            "text_required": "د پیغام متن اړین دی."
         }
     }
 }
