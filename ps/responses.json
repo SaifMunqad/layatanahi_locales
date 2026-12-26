@@ -1169,6 +1169,37 @@
             "account_type_in": "د حساب ډول باید نغدي، بانکي، ډیجیټل والټ یا کارت وي.",
             "currency_id_required": "مهرباني وکړئ اسعار وټاکئ.",
             "currency_id_exists": "ټاکل شوي اسعار باوري نه دي."
+        },
+        "tax": {
+            "tax_category_id_required": "مهرباني وکړئ د مالیې کټګورۍ وټاکئ.",
+            "tax_category_id_exists": "ټاکل شوې د مالیې کټګورۍ باوري نه ده.",
+            "from_date_required": "د پیل نېټه اړینه ده.",
+            "to_date_required": "د پای نېټه اړینه ده.",
+            "to_date_after_or_equal": "د پای نېټه باید د پیل له نېټې سره برابره یا وروسته وي.",
+            "base_currency_id_required": "مهرباني وکړئ بنسټیز اسعار وټاکئ.",
+            "tax_invoice_amount_required": "د مالیې فاکتور اندازه اړینه ده.",
+            "tax_id_required": "مهرباني وکړئ د مالیې ریکارډ وټاکئ.",
+            "tax_id_exists": "ټاکل شوی د مالیې ریکارډ د دې څانګې لپاره باوري نه دی.",
+            "amount_required": "د تادیې اندازه اړینه ده.",
+            "branch_account_id_required": "مهرباني وکړئ یو فعال د څانګې حساب وټاکئ.",
+            "branch_account_id_exists": "ټاکل شوی د څانګې حساب د دې څانګې لپاره باوري یا فعال نه دی."
+        },
+        "payment_request": {
+            "request_id_required": "د تادیې غوښتنې پېژندنه اړینه ده.",
+            "request_id_exists": "ټاکل شوې د تادیې غوښتنه شتون نه لري.",
+            "direction_required": "د تادیې غوښتنې لوری اړین دی.",
+            "branch_account_id_required": "مهرباني وکړئ یو فعال د څانګې حساب وټاکئ.",
+            "branch_account_id_exists": "ټاکل شوی د څانګې حساب د دې څانګې لپاره باوري یا فعال نه دی."
+        },
+        "asset": {
+            "category_id_required": "مهرباني وکړئ د شتمنۍ کټګورۍ وټاکئ.",
+            "category_id_exists": "ټاکل شوې د شتمنۍ کټګورۍ باوري نه ده.",
+            "date_required": "د شتمنۍ د پېرود نېټه اړینه ده.",
+            "currency_id_required": "مهرباني وکړئ اسعار وټاکئ.",
+            "branch_account_id_required": "مهرباني وکړئ د څانګې حساب وټاکئ.",
+            "branch_account_id_exists": "ټاکل شوی د څانګې حساب د دې څانګې لپاره باوري نه دی.",
+            "assets_required": "لږ تر لږه یو د شتمنۍ توکی اړین دی.",
+            "assets_min": "لږ تر لږه یو د شتمنۍ توکی اړین دی."
         }
     }
 }

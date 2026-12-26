@@ -1203,6 +1203,37 @@
             "account_type_in": "نوع حساب باید نقدی، بانکی، کیف پول دیجیتال یا کارت باشد.",
             "currency_id_required": "لطفاً یک اسعار انتخاب کنید.",
             "currency_id_exists": "اسعار انتخاب‌شده معتبر نیست."
+        },
+        "tax": {
+            "tax_category_id_required": "لطفاً یک دسته‌بندی مالیات انتخاب کنید.",
+            "tax_category_id_exists": "دسته‌بندی مالیات انتخاب‌شده معتبر نیست.",
+            "from_date_required": "تاریخ شروع الزامی است.",
+            "to_date_required": "تاریخ پایان الزامی است.",
+            "to_date_after_or_equal": "تاریخ پایان باید برابر یا بعد از تاریخ شروع باشد.",
+            "base_currency_id_required": "لطفاً اسعار پایه را انتخاب کنید.",
+            "tax_invoice_amount_required": "مبلغ فاکتور مالیات الزامی است.",
+            "tax_id_required": "لطفاً یک ریکارد مالیات انتخاب کنید.",
+            "tax_id_exists": "ریکارد مالیات انتخاب‌شده برای این شعبه معتبر نیست.",
+            "amount_required": "مبلغ پرداخت الزامی است.",
+            "branch_account_id_required": "لطفاً یک حساب فعال شعبه انتخاب کنید.",
+            "branch_account_id_exists": "حساب شعبه انتخاب‌شده برای این شعبه نامعتبر یا غیرفعال است."
+        },
+        "payment_request": {
+            "request_id_required": "شناسه درخواست پرداخت الزامی است.",
+            "request_id_exists": "درخواست پرداخت انتخاب‌شده وجود ندارد.",
+            "direction_required": "جهت درخواست پرداخت الزامی است.",
+            "branch_account_id_required": "لطفاً یک حساب فعال شعبه انتخاب کنید.",
+            "branch_account_id_exists": "حساب شعبه انتخاب‌شده برای این شعبه نامعتبر یا غیرفعال است."
+        },
+        "asset": {
+            "category_id_required": "لطفاً یک دسته‌بندی دارایی انتخاب کنید.",
+            "category_id_exists": "دسته‌بندی دارایی انتخاب‌شده معتبر نیست.",
+            "date_required": "تاریخ خرید دارایی الزامی است.",
+            "currency_id_required": "لطفاً یک اسعار انتخاب کنید.",
+            "branch_account_id_required": "لطفاً یک حساب شعبه انتخاب کنید.",
+            "branch_account_id_exists": "حساب شعبه انتخاب‌شده برای این شعبه معتبر نیست.",
+            "assets_required": "حداقل یک قلم دارایی الزامی است.",
+            "assets_min": "حداقل یک قلم دارایی الزامی است."
         }
     }
 }

@@ -1245,6 +1245,37 @@
             "account_type_in": "Account type must be cash, bank, digital wallet, or card.",
             "currency_id_required": "Please select a currency.",
             "currency_id_exists": "The selected currency is invalid."
+        },
+        "tax": {
+            "tax_category_id_required": "Please select a tax category.",
+            "tax_category_id_exists": "The selected tax category is invalid.",
+            "from_date_required": "Start date is required.",
+            "to_date_required": "End date is required.",
+            "to_date_after_or_equal": "End date must be on or after the start date.",
+            "base_currency_id_required": "Please select a base currency.",
+            "tax_invoice_amount_required": "Tax invoice amount is required.",
+            "tax_id_required": "Please select a tax record.",
+            "tax_id_exists": "The selected tax record is invalid for this branch.",
+            "amount_required": "Payment amount is required.",
+            "branch_account_id_required": "Please select an active branch account.",
+            "branch_account_id_exists": "The selected branch account is invalid or inactive for this branch."
+        },
+        "payment_request": {
+            "request_id_required": "Payment request ID is required.",
+            "request_id_exists": "The selected payment request does not exist.",
+            "direction_required": "Payment request direction is required.",
+            "branch_account_id_required": "Please select an active branch account.",
+            "branch_account_id_exists": "The selected branch account is invalid or inactive for this branch."
+        },
+        "asset": {
+            "category_id_required": "Please select an asset category.",
+            "category_id_exists": "The selected asset category is invalid.",
+            "date_required": "Asset purchase date is required.",
+            "currency_id_required": "Please select a currency.",
+            "branch_account_id_required": "Please select a branch account.",
+            "branch_account_id_exists": "The selected branch account is invalid for this branch.",
+            "assets_required": "At least one asset item is required.",
+            "assets_min": "At least one asset item is required."
         }
     }
 }
