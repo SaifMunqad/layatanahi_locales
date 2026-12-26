@@ -1119,6 +1119,56 @@
         "user_request": {
             "id_required": "د غوښتنې پېژند اړین دی.",
             "id_exists": "ټاکل شوې غوښتنه شتون نه لري."
+        },
+        "expense": {
+            "expense_category_id_required": "مهرباني وکړئ د لګښت کټګورۍ وټاکئ.",
+            "expense_category_id_exists": "ټاکل شوې د لګښت کټګورۍ باوري نه ده.",
+            "amount_required": "د لګښت اندازه اړینه ده.",
+            "amount_min": "د لګښت اندازه باید لږ تر لږه 0.01 وي.",
+            "currency_id_required": "مهرباني وکړئ اسعار وټاکئ.",
+            "currency_id_exists": "ټاکل شوي اسعار باوري نه دي.",
+            "branch_account_id_required": "مهرباني وکړئ د څانګې حساب وټاکئ.",
+            "branch_account_id_exists": "ټاکل شوی د څانګې حساب د دې څانګې لپاره باوري نه دی.",
+            "has_bill_required": "مهرباني وکړئ مشخص کړئ چې دا لګښت بل لري که نه."
+        },
+        "income": {
+            "income_category_id_required": "مهرباني وکړئ د عوایدو کټګورۍ وټاکئ.",
+            "income_category_id_exists": "ټاکل شوې د عوایدو کټګورۍ باوري نه ده.",
+            "amount_required": "د عوایدو اندازه اړینه ده.",
+            "amount_min": "د عوایدو اندازه باید لږ تر لږه 0.01 وي.",
+            "currency_id_required": "مهرباني وکړئ اسعار وټاکئ.",
+            "currency_id_exists": "ټاکل شوي اسعار باوري نه دي.",
+            "branch_account_id_required": "مهرباني وکړئ یو فعال د څانګې حساب وټاکئ.",
+            "branch_account_id_exists": "ټاکل شوی د څانګې حساب د دې څانګې لپاره باوري یا فعال نه دی."
+        },
+        "sale_return": {
+            "sale_id_required": "د پلور پېژندنه اړینه ده.",
+            "sale_id_exists": "ټاکل شوی پلور د دې څانګې لپاره باوري نه دی.",
+            "total_refund_amount_required": "د بېرته ورکولو ټول مبلغ اړین دی.",
+            "items_required": "لږ تر لږه یو بېرته راګرځول شوی توکی اړین دی.",
+            "items_min": "لږ تر لږه یو بېرته راګرځول شوی توکی اړین دی.",
+            "item_id_exists": "یو یا څو ټاکل شوي د فاکتور توکي شتون نه لري.",
+            "item_quantity_min": "د بېرته راګرځولو شمېر باید لږ تر لږه 1 وي.",
+            "branch_account_id_exists": "ټاکل شوی د څانګې حساب د دې څانګې لپاره باوري نه دی."
+        },
+        "warehouse": {
+            "name_required": "د ګدام نوم اړین دی.",
+            "address_required": "د ګدام پته اړینه ده.",
+            "code_required": "د ګدام کوډ اړین دی.",
+            "code_unique": "دا د ګدام کوډ مخکې کارول شوی دی.",
+            "city_id_required": "مهرباني وکړئ یو ښار وټاکئ.",
+            "city_id_exists": "ټاکل شوی ښار باوري نه دی.",
+            "image_max": "د ګدام انځور باید له 500 تورو زیات نه وي.",
+            "image_invalid": "د ګدام انځور باید یو باوري انځور یا لینک وي."
+        },
+        "branch_account": {
+            "account_id_required": "د حساب پېژندنه اړینه ده.",
+            "account_id_exists": "ټاکل شوی د څانګې حساب شتون نه لري.",
+            "account_name_required": "د حساب نوم اړین دی.",
+            "account_type_required": "د حساب ډول اړین دی.",
+            "account_type_in": "د حساب ډول باید نغدي، بانکي، ډیجیټل والټ یا کارت وي.",
+            "currency_id_required": "مهرباني وکړئ اسعار وټاکئ.",
+            "currency_id_exists": "ټاکل شوي اسعار باوري نه دي."
         }
     }
 }

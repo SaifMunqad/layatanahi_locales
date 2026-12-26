@@ -1195,6 +1195,56 @@
         "user_request": {
             "id_required": "Request ID is required.",
             "id_exists": "Selected request does not exist."
+        },
+        "expense": {
+            "expense_category_id_required": "Please select an expense category.",
+            "expense_category_id_exists": "The selected expense category is invalid.",
+            "amount_required": "Expense amount is required.",
+            "amount_min": "Expense amount must be at least 0.01.",
+            "currency_id_required": "Please select a currency.",
+            "currency_id_exists": "The selected currency is invalid.",
+            "branch_account_id_required": "Please select a branch account.",
+            "branch_account_id_exists": "The selected branch account is invalid for this branch.",
+            "has_bill_required": "Please specify whether this expense has an attached bill."
+        },
+        "income": {
+            "income_category_id_required": "Please select an income category.",
+            "income_category_id_exists": "The selected income category is invalid.",
+            "amount_required": "Income amount is required.",
+            "amount_min": "Income amount must be at least 0.01.",
+            "currency_id_required": "Please select a currency.",
+            "currency_id_exists": "The selected currency is invalid.",
+            "branch_account_id_required": "Please select an active branch account.",
+            "branch_account_id_exists": "The selected branch account is invalid or inactive for this branch."
+        },
+        "sale_return": {
+            "sale_id_required": "A sale ID is required.",
+            "sale_id_exists": "The selected sale is invalid for this branch.",
+            "total_refund_amount_required": "Total refund amount is required.",
+            "items_required": "At least one return item is required.",
+            "items_min": "At least one return item is required.",
+            "item_id_exists": "One or more selected invoice items do not exist.",
+            "item_quantity_min": "Return quantity must be at least 1.",
+            "branch_account_id_exists": "The selected branch account is invalid for this branch."
+        },
+        "warehouse": {
+            "name_required": "Warehouse name is required.",
+            "address_required": "Warehouse address is required.",
+            "code_required": "Warehouse code is required.",
+            "code_unique": "This warehouse code is already in use.",
+            "city_id_required": "Please select a city.",
+            "city_id_exists": "The selected city is invalid.",
+            "image_max": "The inventory image field must not be greater than 500 characters.",
+            "image_invalid": "The inventory image must be a valid image upload or URL."
+        },
+        "branch_account": {
+            "account_id_required": "Account ID is required.",
+            "account_id_exists": "The selected branch account does not exist.",
+            "account_name_required": "Account name is required.",
+            "account_type_required": "Account type is required.",
+            "account_type_in": "Account type must be cash, bank, digital wallet, or card.",
+            "currency_id_required": "Please select a currency.",
+            "currency_id_exists": "The selected currency is invalid."
         }
     }
 }

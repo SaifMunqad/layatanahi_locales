@@ -1153,6 +1153,56 @@
         "user_request": {
             "id_required": "شناسه درخواست الزامی است.",
             "id_exists": "درخواست انتخاب‌شده وجود ندارد."
+        },
+        "expense": {
+            "expense_category_id_required": "لطفاً یک دسته‌بندی مصرف انتخاب کنید.",
+            "expense_category_id_exists": "دسته‌بندی مصرف انتخاب‌شده معتبر نیست.",
+            "amount_required": "مبلغ مصرف الزامی است.",
+            "amount_min": "مبلغ مصرف باید حداقل 0.01 باشد.",
+            "currency_id_required": "لطفاً یک اسعار انتخاب کنید.",
+            "currency_id_exists": "اسعار انتخاب‌شده معتبر نیست.",
+            "branch_account_id_required": "لطفاً یک حساب شعبه انتخاب کنید.",
+            "branch_account_id_exists": "حساب شعبه انتخاب‌شده برای این شعبه معتبر نیست.",
+            "has_bill_required": "لطفاً مشخص کنید که آیا این مصرف دارای بل است یا خیر."
+        },
+        "income": {
+            "income_category_id_required": "لطفاً یک دسته‌بندی عواید انتخاب کنید.",
+            "income_category_id_exists": "دسته‌بندی عواید انتخاب‌شده معتبر نیست.",
+            "amount_required": "مبلغ عواید الزامی است.",
+            "amount_min": "مبلغ عواید باید حداقل 0.01 باشد.",
+            "currency_id_required": "لطفاً یک اسعار انتخاب کنید.",
+            "currency_id_exists": "اسعار انتخاب‌شده معتبر نیست.",
+            "branch_account_id_required": "لطفاً یک حساب فعال شعبه انتخاب کنید.",
+            "branch_account_id_exists": "حساب شعبه انتخاب‌شده برای این شعبه نامعتبر یا غیرفعال است."
+        },
+        "sale_return": {
+            "sale_id_required": "شناسه فروش الزامی است.",
+            "sale_id_exists": "فروش انتخاب‌شده برای این شعبه معتبر نیست.",
+            "total_refund_amount_required": "مبلغ مجموعی بازگشت الزامی است.",
+            "items_required": "حداقل یک قلم بازگشتی الزامی است.",
+            "items_min": "حداقل یک قلم بازگشتی الزامی است.",
+            "item_id_exists": "یک یا چند قلم انتخاب‌شده در فاکتور وجود ندارد.",
+            "item_quantity_min": "تعداد بازگشت باید حداقل 1 باشد.",
+            "branch_account_id_exists": "حساب شعبه انتخاب‌شده برای این شعبه معتبر نیست."
+        },
+        "warehouse": {
+            "name_required": "نام گدام الزامی است.",
+            "address_required": "آدرس گدام الزامی است.",
+            "code_required": "کد گدام الزامی است.",
+            "code_unique": "این کد گدام قبلاً استفاده شده است.",
+            "city_id_required": "لطفاً یک شهر انتخاب کنید.",
+            "city_id_exists": "شهر انتخاب‌شده معتبر نیست.",
+            "image_max": "فیلد تصویر گدام نباید بیشتر از 500 حرف باشد.",
+            "image_invalid": "تصویر گدام باید یک فایل تصویری معتبر یا لینک باشد."
+        },
+        "branch_account": {
+            "account_id_required": "شناسه حساب الزامی است.",
+            "account_id_exists": "حساب شعبه انتخاب‌شده وجود ندارد.",
+            "account_name_required": "نام حساب الزامی است.",
+            "account_type_required": "نوع حساب الزامی است.",
+            "account_type_in": "نوع حساب باید نقدی، بانکی، کیف پول دیجیتال یا کارت باشد.",
+            "currency_id_required": "لطفاً یک اسعار انتخاب کنید.",
+            "currency_id_exists": "اسعار انتخاب‌شده معتبر نیست."
         }
     }
 }
