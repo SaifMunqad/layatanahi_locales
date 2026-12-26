@@ -1283,6 +1283,26 @@
             "image_url_required": "An ad slide image URL is required.",
             "status_required": "Please select an ad slide status.",
             "ad_ids_required": "Please provide the ordered list of ad slide IDs."
+        },
+        "two_factor": {
+            "code_required": "Verification code is required.",
+            "password_required": "Current password is required to confirm this action.",
+            "device_uuid_required": "Device identifier is required.",
+            "device_name_required": "Device name is required."
+        },
+        "oauth": {
+            "email_invalid": "Please provide a valid email address."
+        },
+        "subscription": {
+            "business_id_required": "Please select a business.",
+            "plan_type_required": "Please select a subscription plan type.",
+            "amount_required": "Subscription amount is required.",
+            "starts_at_required": "Subscription start date is required.",
+            "expires_at_after_or_equal": "Expiry date must be on or after the start date."
+        },
+        "support_contact": {
+            "status_required": "Contact request status is required.",
+            "message_required": "Reply message is required."
         }
     }
 }

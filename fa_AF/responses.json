@@ -1241,6 +1241,26 @@
             "image_url_required": "آدرس تصویر اسلاید تبلیغاتی الزامی است.",
             "status_required": "لطفاً وضعیت اسلاید تبلیغاتی را انتخاب کنید.",
             "ad_ids_required": "لطفاً لیست مرتب‌شده شناسه‌های اسلاید را ارسال کنید."
+        },
+        "two_factor": {
+            "code_required": "کد تایید الزامی است.",
+            "password_required": "رمز عبور فعلی برای تایید این عملیات الزامی است.",
+            "device_uuid_required": "شناسه دستگاه الزامی است.",
+            "device_name_required": "نام دستگاه الزامی است."
+        },
+        "oauth": {
+            "email_invalid": "لطفاً یک آدرس ایمیل معتبر وارد کنید."
+        },
+        "subscription": {
+            "business_id_required": "لطفاً یک کسب‌وکار انتخاب کنید.",
+            "plan_type_required": "لطفاً نوع پلان اشتراک را انتخاب کنید.",
+            "amount_required": "مبلغ اشتراک الزامی است.",
+            "starts_at_required": "تاریخ شروع اشتراک الزامی است.",
+            "expires_at_after_or_equal": "تاریخ انقضا باید برابر یا بعد از تاریخ شروع باشد."
+        },
+        "support_contact": {
+            "status_required": "وضعیت درخواست تماس الزامی است.",
+            "message_required": "متن پاسخ الزامی است."
         }
     }
 }

@@ -1207,6 +1207,26 @@
             "image_url_required": "د اعلان سلایډ انځور لینک اړین دی.",
             "status_required": "مهرباني وکړئ د اعلان سلایډ حالت وټاکئ.",
             "ad_ids_required": "مهرباني وکړئ د اعلان سلایډونو منظم لېست ولېږئ."
+        },
+        "two_factor": {
+            "code_required": "د تایید کوډ اړین دی.",
+            "password_required": "د دې عمل د تایید لپاره اوسنی پټنوم اړین دی.",
+            "device_uuid_required": "د وسیلې پېژندنه اړینه ده.",
+            "device_name_required": "د وسیلې نوم اړین دی."
+        },
+        "oauth": {
+            "email_invalid": "مهرباني وکړئ یو باوري برېښنالیک ولیکئ."
+        },
+        "subscription": {
+            "business_id_required": "مهرباني وکړئ یو کاروبار وټاکئ.",
+            "plan_type_required": "مهرباني وکړئ د ګډون پلان ډول وټاکئ.",
+            "amount_required": "د ګډون اندازه اړینه ده.",
+            "starts_at_required": "د ګډون د پیل نېټه اړینه ده.",
+            "expires_at_after_or_equal": "د پای نېټه باید د پیل له نېټې سره برابره یا وروسته وي."
+        },
+        "support_contact": {
+            "status_required": "د اړیکې غوښتنې حالت اړین دی.",
+            "message_required": "د ځواب پیغام اړین دی."
         }
     }
 }
