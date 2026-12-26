@@ -1276,6 +1276,13 @@
             "branch_account_id_exists": "The selected branch account is invalid for this branch.",
             "assets_required": "At least one asset item is required.",
             "assets_min": "At least one asset item is required."
+        },
+        "ad_slide": {
+            "stock_id_required": "Please select a global product stock.",
+            "stock_id_exists": "The selected stock must be an available global product.",
+            "image_url_required": "An ad slide image URL is required.",
+            "status_required": "Please select an ad slide status.",
+            "ad_ids_required": "Please provide the ordered list of ad slide IDs."
         }
     }
 }
