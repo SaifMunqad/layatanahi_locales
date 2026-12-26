@@ -304,7 +304,8 @@
         "marketplace": "Marketplace",
         "products": "Products",
         "go_to_login_page": "Go to login page",
-        "my_orders": "My Orders"
+        "my_orders": "My Orders",
+        "settings": "Settings"
     },
     "daily_activity": "Daily User Activity",
     "daily_sales": "Daily Sales Chart",

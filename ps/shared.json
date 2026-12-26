@@ -304,7 +304,8 @@
         "marketplace": "بازار",
         "products": "محصولات",
         "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ",
-        "my_orders": "زما امرونه"
+        "my_orders": "زما امرونه",
+        "settings": "تنظیمات"
     },
     "daily_activity": "ورځني فعالیتونه",
     "daily_sales": "ورځني پلور",

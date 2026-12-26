@@ -304,7 +304,8 @@
         "marketplace": "بازار",
         "products": "محصولات",
         "go_to_login_page": "رفتن به صفحه ورود",
-        "my_orders": "سفارش‌های من"
+        "my_orders": "سفارش‌های من",
+        "settings": "تنظیمات"
     },
     "daily_activity": "فعالیت های روزانه",
     "daily_sales": "فروشات روزانه",

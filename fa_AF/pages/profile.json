@@ -167,7 +167,7 @@
                     "office": "محل کار",
                     "other": "دیگر"
                 },
-                "address_type_label": "Address Type",
+                "address_type_label": "نوع آدرس",
                 "city": "شهر",
                 "default": "پیش‌فرض",
                 "delivery_instructions": "دستورالعمل تحویل",
@@ -190,6 +190,7 @@
                 "more_settings": "تنظیمات بیشتر",
                 "orders": "سفارش‌ها",
                 "privacy": "حریم خصوصی",
+                "purchases": "خریدها",
                 "requests": "درخواست‌ها",
                 "security": "امنیت",
                 "shipment_infos": "اطلاعات ارسال"
