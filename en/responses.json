@@ -706,6 +706,15 @@
         "footer": "Thank you for shopping with :app_name."
     },
     "validation": {
+        "privacy_mode": {
+            "cannot_enable_with_existing_records": "Privacy mode cannot be enabled after operational records have been created.",
+            "immutable": "Privacy mode cannot be disabled after it is enabled.",
+            "operation_local_only": "This operation is available only in the local system.",
+            "orders_disabled_for_protected_branch": "Purchase orders are not available for protected branches.",
+            "request_already_processed": "This request has already been processed.",
+            "variant_invalid": "One or more selected product variants are invalid for this branch.",
+            "variant_required": "Select at least one product variant."
+        },
         "supplier": {
             "name_required": "Supplier name is required.",
             "name_string": "Supplier name must be a string.",

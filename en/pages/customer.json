@@ -244,6 +244,12 @@
                         "resource_name": "Branches"
                     },
                     "view": {
+                        "protected_notice": {
+                            "badge": "Protected branch",
+                            "title": "Privacy-protected business branch",
+                            "description": "This branch keeps operational data private, so public activity, products, and transactions are unavailable here.",
+                            "docs_cta": "Learn about privacy mode"
+                        },
                         "browse_branches": "Browse Branches",
                         "columns": {
                             "amount": "Amount",

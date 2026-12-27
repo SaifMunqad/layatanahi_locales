@@ -630,6 +630,15 @@
         "footer": "له :app_name څخه د پیرود مننه."
     },
     "validation": {
+        "privacy_mode": {
+            "cannot_enable_with_existing_records": "د محرمیت حالت د عملیاتي ریکارډونو له جوړېدو وروسته نه شي فعالېدای.",
+            "immutable": "د محرمیت حالت له فعالېدو وروسته نه شي غیرفعال کېدای.",
+            "operation_local_only": "دا کړنه یوازې په محلي سیسټم کې شتون لري.",
+            "orders_disabled_for_protected_branch": "د خوندي څانګو لپاره د پیرود امرونه شتون نه لري.",
+            "request_already_processed": "دا غوښتنه لا دمخه پروسس شوې ده.",
+            "variant_invalid": "د محصول ټاکل شوي یو یا څو ډولونه د دې څانګې لپاره معتبر نه دي.",
+            "variant_required": "لږ تر لږه د محصول یو ډول وټاکئ."
+        },
         "supplier": {
             "name_required": "د عرضه کوونکي نوم اړین دی.",
             "name_string": "د عرضه کوونکي نوم باید متن وي.",

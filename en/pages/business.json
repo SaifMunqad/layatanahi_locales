@@ -874,6 +874,12 @@
         "branch_view": {
           "edit_branch": "Edit Branch",
           "set_managing": "Set as Managing Branch",
+          "protected_notice": {
+            "badge": "Protected branch",
+            "title": "Privacy-protected business branch",
+            "description": "This branch keeps operational data private, so public activity, products, and transactions are unavailable here.",
+            "docs_cta": "Learn about privacy mode"
+          },
           "branch_identity": "Branch Identity",
           "branch_username": "Branch Username",
           "branch_name": "Branch Name",
