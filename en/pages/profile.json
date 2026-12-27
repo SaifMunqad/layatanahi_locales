@@ -45,6 +45,9 @@
                 "spanish": "Spanish",
                 "system_default": "System Default",
                 "system_mode": "System Mode",
+                "business_layout": "Business Layout",
+                "business_layout_basic": "Basic",
+                "business_layout_static": "Static",
                 "theme": "Theme",
                 "theme_preferences": "Theme Preferences"
             },

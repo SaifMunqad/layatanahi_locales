@@ -217,7 +217,8 @@
             "uploading": "Uploading..."
         },
         "sidebar": {
-            "hide": "Hide"
+            "hide": "Hide",
+            "show": "Show"
         },
         "tabs": {
             "more": "More"

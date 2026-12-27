@@ -45,6 +45,9 @@
                 "spanish": "اسپانیایی",
                 "system_default": "پیش‌فرض سیستم",
                 "system_mode": "حالت سیستم",
+                "business_layout": "چیدمان کسب‌وکار",
+                "business_layout_basic": "ساده",
+                "business_layout_static": "ثابت",
                 "theme": "تم",
                 "theme_preferences": "ترجیحات تم"
             },

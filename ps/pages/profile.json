@@ -45,6 +45,9 @@
                 "spanish": "هسپانوي",
                 "system_default": "د سیسټم تلواله",
                 "system_mode": "د سیسټم بڼه",
+                "business_layout": "د سوداګرۍ بڼه",
+                "business_layout_basic": "بنسټیز",
+                "business_layout_static": "ثابت",
                 "theme": "بڼه",
                 "theme_preferences": "د بڼې غوره توبونه"
             },
