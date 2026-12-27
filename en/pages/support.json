@@ -1700,6 +1700,152 @@
                     "linked_delete_warning": "This formulation is linked to trading presentations and cannot be deleted.",
                     "unused_delete_warning": "Deleting this formulation removes it and its ingredient composition."
                 }
+            },
+            "system_ops": {
+                "nav_title": "System Ops",
+                "page_title": "System Ops & Release Control",
+                "page_subtitle": "Run allowlisted maintenance tasks, preview database migrations, and switch or roll back releases safely without shell or raw database access.",
+                "summary": {
+                    "active_release": "Active Release",
+                    "none": "None",
+                    "lock_state": "Execution Lock",
+                    "locked": "Locked (Running)",
+                    "unlocked": "Unlocked (Ready)",
+                    "runner_status": "Ops Runner",
+                    "configured": "Configured",
+                    "not_configured": "Not Configured",
+                    "recent_runs": "Recent Runs"
+                },
+                "categories": {
+                    "read_only": "Read-Only & Diagnostics",
+                    "cache": "Cache & Queue Optimization",
+                    "database": "Database Migrations",
+                    "seeders": "Curated Idempotent Seeders",
+                    "build": "Runner Actions (Build & Restarts)"
+                },
+                "badges": {
+                    "auto_backup": "Auto Backup"
+                },
+                "buttons": {
+                    "run": "Run",
+                    "running": "Running...",
+                    "preview": "Preview (--pretend)",
+                    "close": "Close",
+                    "switch": "Switch",
+                    "rollback_previous": "Rollback to :version",
+                    "view_log": "View Log"
+                },
+                "pretend": {
+                    "title": "Dry-Run Preview: :action",
+                    "empty": "No pending migrations or SQL output."
+                },
+                "modals": {
+                    "confirm_action_title": "Confirm System Operation",
+                    "confirm_action_message": "Are you sure you want to execute :action?",
+                    "backup_warning": "An automatic backup (ops:backup --force) will be created before executing this database operation. Do you want to proceed?",
+                    "switch_title": "Switch Release to :version",
+                    "switch_message": "This will switch the active application release to :version, refresh caches, and run health checks. Database migrations are not rolled back automatically.",
+                    "rollback_title": "Rollback to Previous Release",
+                    "rollback_message": "Are you sure you want to roll back to :version? Database migrations are not rolled back automatically — ensure schema compatibility before proceeding."
+                },
+                "releases": {
+                    "title": "Version Control & Release Rollback",
+                    "subtitle": "Switch between known releases or roll back to the previous known-good version.",
+                    "empty_title": "No releases registered",
+                    "empty_description": "Releases reported by the ops runner will appear here.",
+                    "active_badge": "Active",
+                    "columns": {
+                        "version": "Version",
+                        "commit": "Commit",
+                        "status": "Status",
+                        "health": "Health",
+                        "action": "Action"
+                    }
+                },
+                "history": {
+                    "title": "Run History Ledger",
+                    "empty_title": "No operations recorded",
+                    "empty_description": "Triggered maintenance actions and release switches will appear here.",
+                    "log_title": "Log Output: :action (Run #:id)",
+                    "no_output": "No output captured.",
+                    "columns": {
+                        "action": "Action",
+                        "status": "Status",
+                        "actor": "Triggered By",
+                        "duration": "Duration",
+                        "output": "Output"
+                    }
+                },
+                "actions": {
+                    "diag_migrate_status": {
+                        "label": "Migration Status",
+                        "description": "Show which migrations have been run and which are pending."
+                    },
+                    "diag_health_check": {
+                        "label": "System Health Check",
+                        "description": "Run the application health diagnostics check."
+                    },
+                    "diag_check_ssr": {
+                        "label": "Check Inertia SSR",
+                        "description": "Verify the Inertia server-side rendering service is reachable."
+                    },
+                    "cache_optimize_clear": {
+                        "label": "Clear All Caches",
+                        "description": "Clear config, route, view, event, and application caches."
+                    },
+                    "cache_optimize": {
+                        "label": "Optimize Application",
+                        "description": "Cache config, routes, views, and events for better performance."
+                    },
+                    "cache_view_cache": {
+                        "label": "Cache Views",
+                        "description": "Compile all Blade templates for faster rendering."
+                    },
+                    "cache_event_cache": {
+                        "label": "Cache Events",
+                        "description": "Cache the application's event listener mappings."
+                    },
+                    "queue_horizon_terminate": {
+                        "label": "Terminate Horizon",
+                        "description": "Gracefully terminate Horizon workers so the supervisor restarts them."
+                    },
+                    "db_migrate": {
+                        "label": "Run Migrations",
+                        "description": "Take an automatic backup and run pending database migrations."
+                    },
+                    "db_shard_migrate": {
+                        "label": "Run Shard Migrations",
+                        "description": "Take an automatic backup and run pending shard database migrations."
+                    },
+                    "frontend_build": {
+                        "label": "Build Frontend Assets",
+                        "description": "Compile client and SSR frontend bundles via the signed ops runner."
+                    },
+                    "composer_install": {
+                        "label": "Composer Install",
+                        "description": "Install optimized production PHP dependencies via the signed ops runner."
+                    },
+                    "ssr_restart": {
+                        "label": "Restart SSR Service",
+                        "description": "Gracefully restart the Inertia SSR server via the signed ops runner."
+                    },
+                    "queue_restart": {
+                        "label": "Restart Queue Workers",
+                        "description": "Gracefully restart background queue workers via the signed ops runner."
+                    },
+                    "deploy_full": {
+                        "label": "Full Deploy Chain",
+                        "description": "Run the full release build and restart chain via the signed ops runner."
+                    },
+                    "release_switch": {
+                        "label": "Switch Release",
+                        "description": "Switch the active release version to a selected known release."
+                    },
+                    "release_rollback": {
+                        "label": "Rollback Release",
+                        "description": "Revert to the immediately preceding known-good release."
+                    }
+                }
             }
         }
     }
