@@ -664,6 +664,15 @@
         "footer": "سپاس از خرید شما از :app_name."
     },
     "validation": {
+        "privacy_mode": {
+            "cannot_enable_with_existing_records": "پس از ایجاد سوابق عملیاتی، حالت حریم خصوصی قابل فعال‌سازی نیست.",
+            "immutable": "پس از فعال‌سازی، حالت حریم خصوصی را نمی‌توان غیرفعال کرد.",
+            "operation_local_only": "این عملیات فقط در سیستم محلی در دسترس است.",
+            "orders_disabled_for_protected_branch": "ثبت سفارش خرید برای شعبه‌های محافظت‌شده در دسترس نیست.",
+            "request_already_processed": "این درخواست قبلاً پردازش شده است.",
+            "variant_invalid": "یک یا چند نوع محصول انتخاب‌شده برای این شعبه معتبر نیست.",
+            "variant_required": "حداقل یک نوع محصول را انتخاب کنید."
+        },
         "supplier": {
             "name_required": "نام تأمین‌کننده الزامی است.",
             "name_string": "نام تأمین‌کننده باید متن باشد.",
