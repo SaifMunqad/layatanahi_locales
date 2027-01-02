@@ -903,5 +903,21 @@
     },
     "customer": {
         "go_to_login_page": "رفتن به صفحه ورود"
+    },
+    "portal": {
+        "medical": {
+            "brand_name": "لایتناهی طب",
+            "badge": "طب",
+            "description": "فروشگاه اختصاصی دوا و محصولات طبی در لایتناهی.",
+            "search_placeholder": "جستجوی دوا، نام جنریک یا ترکیب فعال...",
+            "visit_main_marketplace": "بازگشت به بازار اصلی لایتناهی",
+            "visit_medical_storefront": "بازدید از بخش دوا و درملتون لایتناهی",
+            "medical_info_title": "مشخصات دوا",
+            "generic_name": "نام جنریک",
+            "dosage_form": "شکل دوایی",
+            "pack_size": "بسته‌بندی",
+            "active_ingredients": "ترکیبات فعال",
+            "disclaimer": "معلومات دواها صرفاً برای آگاهی عمومی است. پیش از مصرف، همیشه با داکتر یا فارمسیست مجاز مشوره نمایید."
+        }
     }
 }

@@ -863,5 +863,21 @@
     },
     "customer": {
         "go_to_login_page": "د ننوتلو پاڼې ته لاړ شئ"
+    },
+    "portal": {
+        "medical": {
+            "brand_name": "لایتناهي طب",
+            "badge": "طب",
+            "description": "په لایتناهي کې د درملو او طبي محصولاتو ځانګړې هټۍ.",
+            "search_placeholder": "د درملو، جنریک نوم یا فعالې مادې لټون...",
+            "visit_main_marketplace": "د لایتناهي اصلي بازار ته لاړ شئ",
+            "visit_medical_storefront": "د لایتناهي درملتون برخې ته لاړ شئ",
+            "medical_info_title": "د درملو معلومات",
+            "generic_name": "جنریک نوم",
+            "dosage_form": "د درمل بڼه",
+            "pack_size": "بسته‌بندي",
+            "active_ingredients": "فعالې مادې",
+            "disclaimer": "د درملو معلومات یوازې د عمومي پوهاوي لپاره دي. د کارولو دمخه تل له مجاز ډاکټر یا فارمسسټ سره مشوره وکړئ."
+        }
     }
 }

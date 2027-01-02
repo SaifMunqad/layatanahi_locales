@@ -927,5 +927,21 @@
     },
     "customer": {
         "go_to_login_page": "Go to login page"
+    },
+    "portal": {
+        "medical": {
+            "brand_name": "Layatanahi Med",
+            "badge": "Med",
+            "description": "Dedicated pharmacy & medicines storefront on Layatanahi.",
+            "search_placeholder": "Search medicines, generics, or active ingredients...",
+            "visit_main_marketplace": "Visit Layatanahi Marketplace",
+            "visit_medical_storefront": "Visit Layatanahi Med (Pharmacy)",
+            "medical_info_title": "Medicine Information",
+            "generic_name": "Generic Name",
+            "dosage_form": "Dosage Form",
+            "pack_size": "Pack Size",
+            "active_ingredients": "Active Ingredients",
+            "disclaimer": "Medicine details are provided for informational purposes only. Always consult a licensed doctor or pharmacist before use."
+        }
     }
 }
